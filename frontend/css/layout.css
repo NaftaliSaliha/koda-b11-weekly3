@@ -1,10 +1,24 @@
 /* =============================================== */
+.container {
+  padding: 0 42.5px;
+}
+
+header {
+  height: 72px;
+  border-bottom: 1px solid rgba(220, 215, 201, 0.16);
+}
+
+header .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
 /* LOGO */
 .brand {
   display: flex;
   align-items: center;
   gap: 10px;
-  text-decoration: none;
   color: #D9C8B5;
 }
 
@@ -27,3 +41,7 @@
   width: 30.16px;
   height: 30.16px;
 }
+/* =============================================== */
+
+/* =============================================== */
+/*  */

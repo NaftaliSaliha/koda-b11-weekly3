@@ -1,5 +1,9 @@
 body{
-  background-color: #2C3639;
+  background-color: rgba(44, 54, 57, 0.97);
   font-family: 'Baloo 2', sans-serif;
-  padding: 15.5px 42.5px;
+  margin: 0;
+}
+
+a{
+  text-decoration: none;
 }
