@@ -13,3 +13,35 @@
 .justify-center{
   justify-content: center
 }
+
+.flex-col{
+  flex-direction: column;
+}
+
+.ml-auto{
+  margin-left: auto;
+}
+
+.text-cream{
+  color: rgba(220, 215, 201, 1);
+}
+
+.text-sage-gray{
+  color: rgba(220, 215, 201, 1);
+}
+
+.text-brown{
+  color: rgba(111, 82, 58, 1);
+}
+
+.text-charcoal{
+  color: rgba(44, 54, 57, 1);
+}
+
+.text-slate{
+  color: rgba(78, 91, 91, 1);
+}
+
+.bg-dark-teal{
+  background-color: rgba(63, 78, 79, 1);
+}
