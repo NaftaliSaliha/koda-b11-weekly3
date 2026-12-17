@@ -1,0 +1,29 @@
+/* =============================================== */
+/* LOGO */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #D9C8B5;
+}
+
+.brand span{
+  font-weight: 800;
+  font-size: 23.2px;
+}
+
+.logo {
+  background-color: #A27B5C;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo img {
+  width: 30.16px;
+  height: 30.16px;
+}
