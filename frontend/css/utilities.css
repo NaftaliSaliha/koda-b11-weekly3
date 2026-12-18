@@ -49,9 +49,13 @@
   padding: 20px;
 }
 
-/* TEXT COLOR */
+/* FONT COLOR */
 .text-cream{
   color: rgba(220, 215, 201, 1);
+}
+
+.text-silver{
+  color: rgba(217, 200, 181, 1);
 }
 
 .text-sage-gray{
@@ -72,6 +76,10 @@
 
 .text-slate{
   color: rgba(78, 91, 91, 1);
+}
+
+.text-dark-gray{
+  color: rgba(157, 165, 160, 1);
 }
 
 /* BACKGROUND COLOR */

@@ -80,7 +80,41 @@ header .container{
 }
 
 footer{
-  padding: 45px 0 0 42px;
+  padding: 45px 42px 0 42px;
   background-color: rgba(32, 40, 42, 1);
+}
+
+footer>div{
   display: flex;
+  border-bottom: 1px solid rgba(220, 215, 201, 0.16);
+}
+
+footer>div:first-child>div{
+  flex-grow: 1;
+}
+
+footer>div:first-child>div:first-child{
+  flex-grow: 2;
+}
+
+footer a{
+  color: rgba(193, 196, 188, 1);
+  font-size: 14px;
+}
+
+footer li{
+  margin-top: 11px;
+}
+
+footer ul{
+  margin-bottom: 30px;
+}
+
+footer>div:first-child>div:first-child>span:last-child{
+  display: block;
+  margin-top: 14px;
+}
+
+footer>div:last-child{
+  padding-block: 18px 24px;
 }
