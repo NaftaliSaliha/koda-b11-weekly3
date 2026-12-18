@@ -44,7 +44,7 @@
 .ticket-box{
   display: flex;
   align-self: flex-start;
-  margin-block: 10px;
+  margin-block: 14px;
 }
 
 .ticket-box-column1{
@@ -54,11 +54,13 @@
   padding: 20px;
   border-radius: 18px 0 0 18px;
   position: relative;
+  border-right: 1px dashed rgba(44, 54, 57, 0.32);
 }
 
 .ticket-box-column1 span:first-child {
   color: rgba(111, 82, 58, 1);
   font-weight: bold;
+  letter-spacing: 1.5px;
 }
 
 .ticket-box-column1>span:nth-child(2) {
@@ -150,4 +152,20 @@
   background-color: rgba(220, 215, 201, 0.08);
   border: 1px solid rgba(220, 215, 201, 0.16);
   border-radius: 10px;
+}
+
+input{
+  background-color: rgba(233, 229, 220, 1);
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+
+.brown-btn{
+  background-color: rgba(162, 123, 92, 1);
+  border: none;
+  border-radius: 999px;
+  padding-block: 12px;
+  font-weight: 600;
+  color: rgba(32, 40, 42, 1);
 }

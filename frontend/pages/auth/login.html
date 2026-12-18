@@ -50,8 +50,8 @@
     </div>
   </header>
 
-  <main class="flex mx-42 my-40">
-    <aside class="container flex-1 flex flex-col gap-10 py-40 bg-dark-teal rounded-l-28 relative overflow-hidden">
+  <main class="auth-container">
+    <aside>
       <div class="brown-border"></div>
       <div class="brown-pill">
         <img src="../../assets/icons/film-brown.svg" alt="film">
@@ -96,18 +96,20 @@
       </ul>
     </aside>
 
-    <section class="container flex-1 bg-cream rounded-r-28">
-      <span class="text-brown">MEMBER ACCESS</span>
+    <section>
+      <span class="text-brown font-bold uppercase">Member access</span>
       <h1 class="text-charcoal">Log in</h1>
       <span class="text-slate">Good to see you again. Enter your details to continue.</span>
       <form>
-        <label for="email" class="text-charcoal">Email address</label>
+        <label for="email" class="text-charcoal font-semibold">Email address</label>
         <input type="email" name="email" id="email" placeholder="you@example.com">
-        <label for="password" class="text-charcoal">Password</label>
-        <input type="password" name="password" id="password">
-        <button type="submit">Log in</button>
+        <label for="password" class="text-charcoal font-semibold">Password</label>
+        <input type="password" name="password" id="password" placeholder="Your password">
+        <button type="submit" class="brown-btn">Log in</button>
       </form>
-      <span class="text-slate">New to CinePop?</span><a href="#" class="text-brown">Create a free account</a>
+      <span class="text-slate">New to CinePop?
+        <a href="#" class="text-brown"> Create a free account</a>
+      </span>
     </section>
   </main>
 </body>
