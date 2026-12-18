@@ -2,45 +2,39 @@
   padding: 0 42px;
 }
 
-header{
+header {
   height: 72px;
   border-bottom: 1px solid rgba(220, 215, 201, 0.16);
 }
 
-header .container{
+header .container {
   height: 100%;
 }
 
-.brand{
+.brand {
+  display: flex;
+  align-items: center;
   gap: 10px;
   color: #D9C8B5;
 }
 
-.brand span{
+.brand span {
   font-weight: 800;
   font-size: 23.2px;
 }
 
-.logo{
-  background-color: #A27B5C;
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-}
-
-.logo img{
-  width: 30.16px;
-  height: 30.16px;
-}
-
-.auth-container{
+/* AUTH PAGE */
+.auth-container {
   display: flex;
   margin: 40px 42px;
 }
 
-.auth-container > aside{
-  padding: 40px 42px;
+.auth-container > aside, .auth-container > section {
   flex: 1;
+  padding: 40px 42px;
+}
+
+.auth-container > aside {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -50,71 +44,70 @@ header .container{
   overflow: hidden;
 }
 
-.auth-container > section{
-  padding: 40px 42px;
-  flex: 1;
-  background-color: rgba(220, 215, 201, 1);
-  border-radius: 0 28px 28px 0;
+.auth-container > section {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  background-color: rgba(220, 215, 201, 1);
+  border-radius: 0 28px 28px 0;
 }
 
-.auth-container > section > form{
+.auth-container > section > form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.auth-container > section > form > button{
+.auth-container > section > form > button {
   margin-block: 22px 20px;
 }
 
-.auth-container > section > span:last-child{
+.auth-container > section > span:last-child {
   text-align: center;
 }
 
-.auth-container > section > span:last-child > a{
+.auth-container > section > span:last-child > a {
   text-decoration: underline;
   font-weight: 600;
 }
 
-footer{
-  padding: 45px 42px 0 42px;
+/* FOOTER */
+footer {
+  padding: 45px 42px 0;
   background-color: rgba(32, 40, 42, 1);
 }
 
-footer>div{
+footer > div {
   display: flex;
   border-bottom: 1px solid rgba(220, 215, 201, 0.16);
 }
 
-footer>div:first-child>div{
+footer > div:first-child > div {
   flex-grow: 1;
 }
 
-footer>div:first-child>div:first-child{
+footer > div:first-child > div:first-child {
   flex-grow: 2;
 }
 
-footer a{
+footer a {
   color: rgba(193, 196, 188, 1);
   font-size: 14px;
 }
 
-footer li{
+footer li {
   margin-top: 11px;
 }
 
-footer ul{
+footer ul {
   margin-bottom: 30px;
 }
 
-footer>div:first-child>div:first-child>span:last-child{
+footer > div:first-child > div:first-child > span:last-child {
   display: block;
   margin-top: 14px;
 }
 
-footer>div:last-child{
+footer > div:last-child {
   padding-block: 18px 24px;
 }

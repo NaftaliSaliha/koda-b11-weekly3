@@ -1,155 +1,156 @@
+
 /* FLEX */
-.flex{
+.flex {
   display: flex;
 }
 
-.flex-1{
+.flex-1 {
   flex: 1;
 }
 
-.items-center{
+.items-center {
   align-items: center;
 }
 
-.justify-center{
-  justify-content: center
+.justify-center {
+  justify-content: center;
 }
 
-.flex-col{
+.flex-col {
   flex-direction: column;
 }
 
-.self-start{
+.self-start {
   align-self: flex-start;
 }
 
-.gap-10{
+.gap-10 {
   gap: 10px;
 }
 
 /* MARGIN */
-.ml-auto{
+.ml-auto {
   margin-left: auto;
 }
 
-.mx-42{
+.mx-42 {
   margin-inline: 42px;
 }
 
-.my-40{
+.my-40 {
   margin-block: 40px;
 }
 
 /* PADDING */
-.py-40{
+.py-40 {
   padding-block: 40px;
 }
 
-.p-20{
+.p-20 {
   padding: 20px;
 }
 
-/* FONT COLOR */
-.text-cream{
+/* TEXT COLOR */
+.text-cream {
   color: rgba(220, 215, 201, 1);
 }
 
-.text-silver{
+.text-silver {
   color: rgba(217, 200, 181, 1);
 }
 
-.text-sage-gray{
-  color: rgba(193, 196, 188, 1)
+.text-sage-gray {
+  color: rgba(193, 196, 188, 1);
 }
 
-.text-brown{
+.text-brown {
   color: rgba(111, 82, 58, 1);
 }
 
-.text-charcoal{
+.text-charcoal {
   color: rgba(44, 54, 57, 1);
 }
 
-.text-dark-charcoal{
+.text-dark-charcoal {
   color: rgba(32, 40, 42, 1);
 }
 
-.text-slate{
+.text-slate {
   color: rgba(78, 91, 91, 1);
 }
 
-.text-dark-gray{
+.text-dark-gray {
   color: rgba(157, 165, 160, 1);
 }
 
 /* BACKGROUND COLOR */
-.bg-dark-teal{
+.bg-dark-teal {
   background-color: rgba(63, 78, 79, 1);
 }
 
-.bg-cream{
+.bg-cream {
   background-color: rgba(220, 215, 201, 1);
 }
 
-.bg-beige{
+.bg-beige {
   background-color: rgba(217, 200, 181, 1);
 }
 
 /* RADIUS */
-.rounded-l-28{
+.rounded-l-28 {
   border-radius: 28px 0 0 28px;
 }
 
-.rounded-r-28{
+.rounded-r-28 {
   border-radius: 0 28px 28px 0;
 }
 
 /* FONT WEIGHT */
-.font-medium{
+.font-medium {
   font-weight: 500;
 }
 
-.font-semibold{
+.font-semibold {
   font-weight: 600;
 }
 
-.font-bold{
+.font-bold {
   font-weight: bold;
 }
 
 /* FONT FAMILY */
-.baloo2{
+.baloo2 {
   font-family: 'Baloo 2', sans-serif;
 }
 
-.space-grotesk{
+.space-grotesk {
   font-family: 'Space Grotesk', sans-serif;
 }
 
-.cascadia-mono{
+.cascadia-mono {
   font-family: 'Cascadia Mono', sans-serif;
 }
 
 /* FONT SIZE */
-.text-xs{
+.text-xs {
   font-size: 12px;
 }
 
-.text-38{
+.text-38 {
   font-size: 38px;
 }
 
 /* TEXT TRANSFORM */
-.uppercase{
+.uppercase {
   text-transform: uppercase;
 }
 
 /* POSITION */
-.relative{
+.relative {
   position: relative;
 }
 
 /* OVERFLOW */
-.overflow-hidden{
+.overflow-hidden {
   overflow: hidden;
 }
