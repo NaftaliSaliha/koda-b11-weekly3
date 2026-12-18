@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register page for CinePop">
+  <title>Register</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="#" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="btn-black-transparant ml-auto">
+        <a href="#">
+          <img src="../../assets/icons/arrow-left.svg" alt="arrow-left">
+          Back to home
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-container">
+    <aside>
+      <div class="brown-border"></div>
+      <div class="brown-pill">
+        <img src="../../assets/icons/user-plus.svg" alt="film">
+        <span>Join CinePop</span>
+      </div>
+
+      <h2 class="text-cream text-38">Join the front row.</h2>
+      <span class="text-sage-gray">Create a free account and turn every movie night into a two-click ritual.</span>
+
+      <div class="ticket-box-wrapper">
+        <div class="ticket-box">
+          <div class="ticket-box-column1">
+            <span class="uppercase">CinePop membership</span>
+            <span>Admit one</span>
+            <div>
+              <img src="../../assets/icons/map-marker.svg" alt="map-marker">
+              <span class="text-slate font-medium">Your first show starts here</span>
+            </div>
+          </div>
+          <div class="ticket-box-column2">
+            <div>
+              <img src="../../assets/icons/user-plus.svg" alt="film">
+            </div>
+            <span>SEAT</span>
+            <span>B2</span>
+          </div>
+        </div>
+      </div>
+
+      <ul class="icon-box">
+        <li>
+          <img src="../../assets/icons/check-circle.svg" alt="check-circle">
+          Pick seats from a live seat map
+        </li>
+        <li>
+          <img src="../../assets/icons/percent.svg" alt="percent">
+          Apply promo codes at checkout
+        </li>
+        <li>
+          <img src="../../assets/icons/tag.svg" alt="tag">
+          Keep digital tickets handy
+        </li>
+      </ul>
+    </aside>
+
+    <section>
+      <span class="text-brown font-bold uppercase">New membership</span>
+      <h1 class="text-charcoal">Create your account</h1>
+      <span class="text-slate">It takes less than a minute. No credit card needed.</span>
+      <form>
+        <label for="full-name">Full name</label>
+        <input type="full-name" name="full-name" id="full-name" placeholder="e.g. Maya Putri">
+        <label for="email">Email address</label>
+        <input type="email" name="email" id="email" placeholder="you@example.com">
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" placeholder="Your password">
+        <label for="confirm-password">Confirm password</label>
+        <input type="password" name="confirm-password" id="confirm-password" placeholder="Repeat your password">
+        <button type="submit" class="brown-btn">Create account</button>
+      </form>
+      <span class="text-slate">Already have an account?
+        <a href="#" class="text-brown"> Log in instead</a>
+      </span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="#" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-silver text-xs">Explore</h2>
+        <ul>
+          <li><a href="#">Now Showing</a></li>
+          <li><a href="#">Browse all movies</a></li>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="register.html">Sign up</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-silver text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="#">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+</body>
+
+</html>

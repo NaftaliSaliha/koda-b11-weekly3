@@ -58,6 +58,7 @@
   font-size: 12px;
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 /* DECORATION */
@@ -71,9 +72,16 @@
 }
 
 /* TICKET */
+.ticket-box-wrapper {
+  flex-grow: 1;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+
 .ticket-box {
   display: flex;
-  align-self: flex-start;
+  align-items: stretch;
   margin-block: 14px;
 }
 
@@ -183,6 +191,11 @@
 }
 
 /* INPUTS */
+label{
+  color: rgba(44, 54, 57, 1);
+  font-weight: 600;
+}
+
 input {
   background-color: rgba(233, 229, 220, 1);
   border: 1px solid rgba(44, 54, 57, 0.22);
@@ -190,9 +203,13 @@ input {
   padding: 13px 15px;
 }
 
-input[type="password"] {
+input[type="password"]:not(input[name="confirm-password"]) {
   background-image: url(../assets/icons/eye.svg);
   background-repeat: no-repeat;
   background-position: right 15px center;
   background-color: rgba(233, 229, 220, 1);
+}
+
+input::placeholder{
+  font-family: 'Space Grotesk', sans-serif;
 }
