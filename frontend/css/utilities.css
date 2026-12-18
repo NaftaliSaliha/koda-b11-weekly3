@@ -27,7 +27,7 @@
 }
 
 .text-sage-gray{
-  color: rgba(220, 215, 201, 1);
+  color: rgba(193, 196, 188, 1)
 }
 
 .text-brown{
@@ -38,10 +38,22 @@
   color: rgba(44, 54, 57, 1);
 }
 
+.text-dark-charcoal{
+  color: rgba(32, 40, 42, 1);
+}
+
 .text-slate{
   color: rgba(78, 91, 91, 1);
 }
 
 .bg-dark-teal{
   background-color: rgba(63, 78, 79, 1);
+}
+
+.bg-cream{
+  background-color: rgba(220, 215, 201, 1);
+}
+
+.bg-beige{
+  background-color: rgba(217, 200, 181, 1);
 }

@@ -50,7 +50,7 @@
         one place.</span>
 
       <div>
-        <div>
+        <div class="bg-cream">
           <span class="text-brown">CINEPOP</span>
           <span class="text-charcoal">Admit one</span>
           <div>
@@ -58,7 +58,7 @@
             <span class="text-slate">Your next show is waiting</span>
           </div>
         </div>
-        <div>
+        <div class="bg-beige">
           <img src="../../assets/icons/film-brown.svg" alt="film">
           <span class="text-slate">SEAT</span>
           <span class="text-charcoal">A1</span>
@@ -80,8 +80,19 @@
         </li>
       </ul>
     </aside>
-    <section class="flex-1">
 
+    <section class="flex-1 bg-cream">
+      <span class="text-brown">MEMBER ACCESS</span>
+      <h1 class="text-charcoal">Log in</h1>
+      <span class="text-slate">Good to see you again. Enter your details to continue.</span>
+      <form>
+        <label for="email" class="text-charcoal">Email address</label>
+        <input type="email" name="email" id="email" placeholder="you@example.com">
+        <label for="password" class="text-charcoal">Password</label>
+        <input type="password" name="password" id="password">
+        <button type="submit">Log in</button>
+      </form>
+      <span class="text-slate">New to CinePop?</span><a href="#" class="text-brown">Create a free account</a>
     </section>
   </main>
 </body>
