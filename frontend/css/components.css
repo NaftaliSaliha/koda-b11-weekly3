@@ -169,3 +169,8 @@ input{
   font-weight: 600;
   color: rgba(32, 40, 42, 1);
 }
+
+input[type="password"]{
+  background: rgba(233, 229, 220, 1) url(../assets/icons/eye.svg) no-repeat;
+  background-position: right 15px center;
+}
