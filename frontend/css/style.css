@@ -1,6 +1,5 @@
 body{
   background-color: rgba(44, 54, 57, 0.97);
-  font-family: 'Baloo 2', sans-serif;
   margin: 0;
 }
 
@@ -15,4 +14,13 @@ ul{
 
 li{
   list-style-type: none;
+}
+
+h1, h2{
+  margin: 0;
+  font-family: 'Baloo 2', sans-serif;
+}
+
+span, li{
+  font-family: 'Space Grotesk', sans-serif;
 }

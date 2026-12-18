@@ -11,6 +11,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap" rel="stylesheet">
 
+  <!-- Font Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Cascadia Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
   <!-- My Styling -->
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="stylesheet" href="../../css/components.css">
@@ -20,7 +32,7 @@
 </head>
 
 <body>
-  <header>
+  <header class="baloo2">
     <div class="container flex items-center">
       <a href="#" class="brand flex items-center">
         <div class="logo flex justify-center items-center">
@@ -38,34 +50,37 @@
     </div>
   </header>
 
-  <main class="flex">
-    <aside class="flex-1 flex flex-col bg-dark-teal">
+  <main class="flex mx-42 my-40">
+    <aside class="container flex-1 flex flex-col gap-10 py-40 bg-dark-teal rounded-l-28 relative overflow-hidden">
+      <div class="brown-border"></div>
       <div class="brown-pill">
         <img src="../../assets/icons/film-brown.svg" alt="film">
-        <span>WELCOME BACK</span>
+        <span class="text-xs font-semibold uppercase">Welcome Back</span>
       </div>
 
-      <h2 class="text-cream">Your seat is still warm.</h2>
+      <h2 class="text-cream text-38">Your seat is still warm.</h2>
       <span class="text-sage-gray">Log in to grab tickets, pick your favorite spot, and keep every show in
         one place.</span>
 
-      <div>
-        <div class="bg-cream">
-          <span class="text-brown">CINEPOP</span>
-          <span class="text-charcoal">Admit one</span>
+      <div class="ticket-box">
+        <div class="ticket-box-column1">
+          <span>CINEPOP</span>
+          <span>Admit one</span>
           <div>
             <img src="../../assets/icons/map-marker.svg" alt="map-marker">
-            <span class="text-slate">Your next show is waiting</span>
+            <span class="text-slate font-medium">Your next show is waiting</span>
           </div>
         </div>
-        <div class="bg-beige">
-          <img src="../../assets/icons/film-brown.svg" alt="film">
-          <span class="text-slate">SEAT</span>
-          <span class="text-charcoal">A1</span>
+        <div class="ticket-box-column2">
+          <div>
+            <img src="../../assets/icons/film-brown.svg" alt="film">
+          </div>
+          <span>SEAT</span>
+          <span>A1</span>
         </div>
       </div>
 
-      <ul class="text-sage-gray">
+      <ul class="text-sage-gray icon-box">
         <li>
           <img src="../../assets/icons/check-circle.svg" alt="check-circle">
           Pick seats from a live seat map
@@ -81,7 +96,7 @@
       </ul>
     </aside>
 
-    <section class="flex-1 bg-cream">
+    <section class="container flex-1 bg-cream rounded-r-28">
       <span class="text-brown">MEMBER ACCESS</span>
       <h1 class="text-charcoal">Log in</h1>
       <span class="text-slate">Good to see you again. Enter your details to continue.</span>
