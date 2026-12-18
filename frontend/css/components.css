@@ -41,6 +41,34 @@
   cursor: pointer;
 }
 
+.brown-btn a{
+ color: rgba(32, 40, 42, 1); 
+}
+
+.nav-menu>ul>li {
+  padding: 10px 15px;
+}
+
+.nav-menu>ul>li>a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.nav-menu > ul > li:not(.active-btn):not(.brown-btn) > a {
+  color: rgba(193, 196, 188, 1);
+}
+
+.active-btn {
+  background-color: rgba(162, 123, 92, 0.26);
+  border-radius: 999px;
+}
+
+.active-btn a{
+  color: rgba(217, 200, 181, 1);
+}
+
 /* PILLS */
 .brown-pill {
   background-color: rgba(162, 123, 92, 0.18);

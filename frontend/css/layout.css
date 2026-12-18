@@ -23,6 +23,15 @@ header .container {
   font-size: 23.2px;
 }
 
+.nav-menu{
+  margin-left: auto;
+}
+
+.nav-menu ul{
+  display: flex;
+  gap: 8px;
+}
+
 /* AUTH PAGE */
 .auth-container {
   display: flex;
