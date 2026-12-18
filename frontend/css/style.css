@@ -25,7 +25,7 @@ h1, h2 {
   font-family: 'Baloo 2', sans-serif;
 }
 
-span, li, label, button {
+span, li, label, button, p {
   font-family: 'Space Grotesk', sans-serif;
 }
 
@@ -35,4 +35,8 @@ label {
 
 button{
   font-size: 15px;
+}
+
+strong{
+  font-family: 'Baloo 2', sans-serif;
 }

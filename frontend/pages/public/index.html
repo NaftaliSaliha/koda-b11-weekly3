@@ -62,42 +62,54 @@
     </div>
   </header>
 
-  <main>
+  <main class="container mt-64">
     <section class="flex">
-      <div class="flex">
+      <div class="flex flex-col flex-1">
         <div class="brown-pill">
           <img src="../../assets/icons/film-brown.svg" alt="film">
           <span>Now showing in town</span>
         </div>
 
-        <h1>Big screen. Bigger popcorn.</h1>
-        <p>Pick tonight's movie, choose your favorite seat from a live seat map, and walk in with a ticket that's
+        <h1 class="text-cream text-70 leading-70">Big screen. 
+          <span class="baloo2 text-beige">Bigger</span> 
+          <span class="baloo2 text-caramel">popcorn.</span>
+        </h1>
+        <p class="text-sage-gray">Pick tonight's movie, choose your favorite seat from a live seat map, and walk in with a ticket that's
           already in your pocket.</p>
 
-        <a href="#">
-          <img src="../../assets/icons/play-circle.svg" alt="play-circle">
-          Browse movies
-        </a>
+        <div class="flex gap-12">
+          <div class="brown-btn self-start px-20">
+            <a href="#">
+              <img src="../../assets/icons/play-circle.svg" alt="play-circle">
+              Browse movies
+            </a>
+          </div>
+          <div class="sand-btn">
+            <a href="#">
+              <img src="../../assets/icons/tag-black.svg" alt="tag">
+              How it works
+            </a>
+          </div>
+        </div>
 
-        <a href="#">
-          <img src="../../assets/icons/tag-black.svg" alt="tag">
-          How it works
-        </a>
-
-        <div>
-          <div>
+        <div class="flex gap-12">
+          <div class="box-black-transparant">
             <strong>50</strong>
             <span>movies on the marquee</span>
           </div>
-          <div>
+          <div class="box-black-transparant">
             <strong>38</strong>
             <span>upcoming showtimes</span>
           </div>
-          <div>
+          <div class="box-black-transparant">
             <strong>2</strong>
             <span>screens ready</span>
           </div>
         </div>
+      </div>
+
+      <div class="flex-1">
+
       </div>
     </section>
   </main>
@@ -115,16 +127,16 @@
           your pocket.</span>
       </div>
       <div>
-        <h2 class="uppercase text-silver text-xs">Explore</h2>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
         <ul>
           <li><a href="#">Now Showing</a></li>
           <li><a href="#">Browse all movies</a></li>
-          <li><a href="login.html">Log in</a></li>
-          <li><a href="register.html">Sign up</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
         </ul>
       </div>
       <div>
-        <h2 class="uppercase text-silver text-xs">Box Office</h2>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
         <ul>
           <li><a href="#">Admin Panel</a></li>
           <li><a href="#">Schedules</a></li>
