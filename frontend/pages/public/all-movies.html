@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Login</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="#" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="nav-menu">
+        <ul>
+          <li class="active-btn">
+            <a href="#">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li>
+            <a href="../auth/login.html">
+              <img src="../../assets/icons/sign-in.svg" alt="log-in">
+              Log in
+            </a>
+          </li>
+          <li class="brown-btn">
+            <a href="../auth/register.html">
+              <img src="../../assets/icons/user-plus-black.svg" alt="sign-up">
+              Sign up
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mt-64">
+    <div class="pill brown-pill uppercase">
+      <img src="../../assets/icons/sliders.svg" alt="movie finder">
+      <span>Movie Finder</span>
+    </div>
+
+    <div class="flex justify-between items-end section-header">
+      <div>
+        <h1 class="text-cream text-38">Browse all movies</h1>
+        <span class="text-sage-gray">Search every film in the catalog, combine filters, and sort the results. Pick a
+          movie to see its showtimes.</span>
+      </div>
+
+      <button type="button" class="btn-black-transparant clear-filters-btn space-grotesk">
+        <img src="../../assets/icons/repeat.svg" alt="clear filters">
+        Clear filters
+      </button>
+    </div>
+
+    <section class="browse-layout">
+      <aside class="filter-panel">
+        <div class="filter-header">
+          <div class="flex items-center gap-10">
+            <div class="step-icon filter-icon">
+              <img src="../../assets/icons/sliders.svg" alt="filters">
+            </div>
+            <h2 class="text-charcoal text-20">Filters</h2>
+          </div>
+
+          <button type="button" class="filter-collapse-btn" aria-expanded="true">
+            Collapse <span aria-hidden="true">^</span>
+          </button>
+        </div>
+
+        <p class="text-slate filter-note">
+          All active movies are included. Hidden movies never appear.
+        </p>
+
+        <form class="filter-form">
+          <div class="filter-group">
+            <label for="movie-search">Search movies</label>
+            <input id="movie-search" name="q" type="search" class="filter-search-input"
+              placeholder="Title, genre, or rating">
+          </div>
+
+          <div class="filter-group">
+            <label for="age-rating">Age rating</label>
+            <select id="age-rating" name="rating" class="filter-select">
+              <option value="">All ratings</option>
+              <option value="G">G</option>
+              <option value="PG">PG</option>
+              <option value="PG-13">PG-13</option>
+              <option value="R">R</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="runtime">Runtime</label>
+            <select id="runtime" name="runtime" class="filter-select">
+              <option value="">Any runtime</option>
+              <option value="under-2h">Under 2h</option>
+              <option value="2h-2h30">2h – 2h 30m</option>
+              <option value="over-2h30">Over 2h 30m</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="availability">Availability</label>
+            <select id="availability" name="availability" class="filter-select">
+              <option value="">Any availability</option>
+              <option value="today">Showing today</option>
+              <option value="upcoming">Upcoming showtimes</option>
+              <option value="none">No showtimes yet</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="max-price">Max price</label>
+            <select id="max-price" name="max_price" class="filter-select">
+              <option value="">Any price</option>
+              <option value="40000">Up to Rp 40.000</option>
+              <option value="50000">Up to Rp 50.000</option>
+              <option value="60000">Up to Rp 60.000</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sort-by">Sort by</label>
+            <select id="sort-by" name="sort" class="filter-select">
+              <option value="featured">Featured</option>
+              <option value="title-asc">Title (A–Z)</option>
+              <option value="price-asc">Price (Low to High)</option>
+              <option value="runtime-desc">Longest runtime</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-sublabel">Genres</span>
+            <div class="genre-list filter-genres">
+              <button type="button" class="pill is-active">
+                <img src="../../assets/icons/film-brown.svg" alt="movies">
+                <span>All genres</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/thunder.svg" alt="action">
+                <span>Action</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/smile.svg" alt="comedy">
+                <span>Comedy</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/chip.svg" alt="sci-fi">
+                <span>Sci-Fi</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/feather.svg" alt="drama">
+                <span>Drama</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/moon.svg" alt="horror">
+                <span>Horror</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/star.svg" alt="animation">
+                <span>Animation</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/compass.svg" alt="adventure">
+                <span>Adventure</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/love.svg" alt="romance">
+                <span>Romance</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/pulse.svg" alt="thriller">
+                <span>Thriller</span>
+              </button>
+              <button type="button" class="pill">
+                <img src="../../assets/icons/shield.svg" alt="crime">
+                <span>Crime</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="text-slate">
+            Select one or more genres. Results include movies that match any selected genre.
+          </p>
+        </form>
+      </aside>
+
+      <div class="browse-results">
+        <div class="movies-row browse-movies-row">
+          <article class="movie-card">
+            <div class="movie-poster-wrapper">
+              <img src="../../assets/images/doomsday.png" alt="Avengers: Doomsday" class="movie-poster-img">
+              <span class="rating-badge right-12">PG-13</span>
+              <div class="next-showtime-badge">
+                <img src="../../assets/icons/clock-brown.svg" alt="clock">
+                <span>Next: Tue, 22 Dec</span>
+              </div>
+            </div>
+
+            <div class="movie-card-body">
+              <div class="genre-list">
+                <div class="pill green-pill">
+                  <img src="../../assets/icons/chip.svg" alt="chip">
+                  <span>Sci-Fi</span>
+                </div>
+                <div class="pill beige-pill">
+                  <img src="../../assets/icons/thunder.svg" alt="thunder">
+                  <span>Action</span>
+                </div>
+                <div class="pill light-sand-pill">
+                  <span>+1</span>
+                </div>
+              </div>
+
+              <h3 class="text-charcoal text-20">Avengers: Doomsday</h3>
+
+              <div class="movie-duration">
+                <img src="../../assets/icons/clock-black.svg" alt="clock">
+                <span class="text-slate">2h 32m</span>
+              </div>
+
+              <p class="text-slate movie-synopsis">
+                Beloved heroes from three distinct universes are set on a deadly collision course and
+                face an existential threat unlike anything they've
+              </p>
+
+              <div class="movie-card-footer">
+                <div class="flex flex-col">
+                  <span>From</span>
+                  <strong class="text-charcoal">Rp 40.000</strong>
+                </div>
+                <div class="brown-btn self-start px-20">
+                  <a href="#" class="text-xs">
+                    Get tickets
+                    <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-poster-wrapper">
+              <img src="../../assets/images/dune.png" alt="Dune: Part Three" class="movie-poster-img">
+              <span class="rating-badge right-12">PG-13</span>
+              <div class="next-showtime-badge">
+                <img src="../../assets/icons/clock-brown.svg" alt="clock">
+                <span>Next: Tue, 22 Dec</span>
+              </div>
+            </div>
+
+            <div class="movie-card-body">
+              <div class="genre-list">
+                <div class="pill green-pill">
+                  <img src="../../assets/icons/chip.svg" alt="chip">
+                  <span>Sci-Fi</span>
+                </div>
+                <div class="pill mist-pill">
+                  <img src="../../assets/icons/compass.svg" alt="compass">
+                  <span>Adventure</span>
+                </div>
+              </div>
+
+              <h3 class="text-charcoal text-20">Dune: Part Three</h3>
+
+              <div class="movie-duration">
+                <img src="../../assets/icons/clock-black.svg" alt="clock">
+                <span class="text-slate">2h 31m</span>
+              </div>
+
+              <p class="text-slate movie-synopsis">
+                Nearly two decades after he seized control of the Imperium, Paul Atreides is
+                now a ruthless Emperor, and must face the consequences of
+              </p>
+
+              <div class="movie-card-footer">
+                <div class="flex flex-col">
+                  <span>From</span>
+                  <strong class="text-charcoal">Rp 40.000</strong>
+                </div>
+                <div class="brown-btn self-start px-20">
+                  <a href="#" class="text-xs">
+                    Get tickets
+                    <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-poster-wrapper">
+              <img src="../../assets/images/spider-man.png" alt="Spider-Man: Brand New Day" class="movie-poster-img">
+              <span class="rating-badge right-12">PG-13</span>
+              <div class="next-showtime-badge">
+                <img src="../../assets/icons/clock-brown.svg" alt="clock">
+                <span>No showtimes yet</span>
+              </div>
+            </div>
+
+            <div class="movie-card-body">
+              <div class="genre-list">
+                <div class="pill green-pill">
+                  <img src="../../assets/icons/chip.svg" alt="chip">
+                  <span>Sci-Fi</span>
+                </div>
+                <div class="pill beige-pill">
+                  <img src="../../assets/icons/thunder.svg" alt="thunder">
+                  <span>Action</span>
+                </div>
+                <div class="pill light-sand-pill">
+                  <span>+1</span>
+                </div>
+              </div>
+
+              <h3 class="text-charcoal text-20">Spider-Man: Brand New Day</h3>
+
+              <div class="movie-duration">
+                <img src="../../assets/icons/clock-black.svg" alt="clock">
+                <span class="text-slate">2h 25m</span>
+              </div>
+
+              <p class="text-slate movie-synopsis">
+                Fighting crime full-time as Spider-Man in a world that doesn't
+                remember him-and the pressure of seeing his old friends move on
+              </p>
+
+              <div class="movie-card-footer">
+                <div class="flex flex-col">
+                  <span>From</span>
+                  <strong class="text-charcoal">-</strong>
+                </div>
+                <div class="brown-btn self-start px-20">
+                  <a href="#" class="text-xs">
+                    Get tickets
+                    <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-poster-wrapper">
+              <img src="../../assets/images/hail-mary.png" alt="Project Hail Mary" class="movie-poster-img">
+              <span class="rating-badge right-12">PG-13</span>
+              <div class="next-showtime-badge">
+                <img src="../../assets/icons/clock-brown.svg" alt="clock">
+                <span>Next: Tue, 22 Dec</span>
+              </div>
+            </div>
+
+            <div class="movie-card-body">
+              <div class="genre-list">
+                <div class="pill green-pill">
+                  <img src="../../assets/icons/chip.svg" alt="chip">
+                  <span>Sci-Fi</span>
+                </div>
+                <div class="pill mist-pill">
+                  <img src="../../assets/icons/compass.svg" alt="compass">
+                  <span>Adventure</span>
+                </div>
+                <div class="pill light-sand-pill">
+                  <span>+1</span>
+                </div>
+              </div>
+
+              <h3 class="text-charcoal text-20">Project Hail Mary</h3>
+
+              <div class="movie-duration">
+                <img src="../../assets/icons/clock-black.svg" alt="clock">
+                <span class="text-slate">2h 37m</span>
+              </div>
+
+              <p class="text-slate movie-synopsis">
+                Science teacher Ryland Grace wakes up on a spaceship light years
+                from home with no recollection of who he is or how he got there.
+              </p>
+
+              <div class="movie-card-footer">
+                <div class="flex flex-col">
+                  <span>From</span>
+                  <strong class="text-charcoal">Rp 50.000</strong>
+                </div>
+                <div class="brown-btn self-start px-20">
+                  <a href="#" class="text-xs">
+                    Get tickets
+                    <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-poster-wrapper">
+              <img src="../../assets/images/odyssey.png" alt="The Odyssey" class="movie-poster-img">
+              <span class="rating-badge right-12">R</span>
+              <div class="next-showtime-badge">
+                <img src="../../assets/icons/clock-brown.svg" alt="clock">
+                <span>No showtimes yet</span>
+              </div>
+            </div>
+
+            <div class="movie-card-body">
+              <div class="genre-list">
+                <div class="pill mist-pill">
+                  <img src="../../assets/icons/compass.svg" alt="compass">
+                  <span>Adventure</span>
+                </div>
+                <div class="pill beige-pill">
+                  <img src="../../assets/icons/thunder.svg" alt="thunder">
+                  <span>Action</span>
+                </div>
+              </div>
+
+              <h3 class="text-charcoal text-20">The Odyssey</h3>
+
+              <div class="movie-duration">
+                <img src="../../assets/icons/clock-black.svg" alt="clock">
+                <span class="text-slate">2h 58m</span>
+              </div>
+
+              <p class="text-slate movie-synopsis">
+                Odysseus, the legendary King of Ithaca, embarks on a long and
+                perilous journey home following the
+              </p>
+
+              <div class="movie-card-footer">
+                <div class="flex flex-col">
+                  <span>From</span>
+                  <strong class="text-charcoal">-</strong>
+                </div>
+                <div class="brown-btn self-start px-20">
+                  <a href="#" class="text-xs">
+                    Get tickets
+                    <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-poster-wrapper">
+              <img src="../../assets/images/wildwood.png" alt="Wildwood" class="movie-poster-img">
+              <span class="rating-badge right-12">PG-13</span>
+              <div class="next-showtime-badge">
+                <img src="../../assets/icons/clock-brown.svg" alt="clock">
+                <span>1 show today</span>
+              </div>
+            </div>
+
+            <div class="movie-card-body">
+              <div class="genre-list">
+                <div class="pill green-pill">
+                  <img src="../../assets/icons/star.svg" alt="star">
+                  <span>Animation</span>
+                </div>
+                <div class="pill mist-pill">
+                  <img src="../../assets/icons/compass.svg" alt="compass">
+                  <span>Adventure</span>
+                </div>
+              </div>
+
+              <h3 class="text-charcoal text-20">Wildwood</h3>
+
+              <div class="movie-duration">
+                <img src="../../assets/icons/clock-black.svg" alt="clock">
+                <span class="text-slate">2h 12m</span>
+              </div>
+
+              <p class="text-slate movie-synopsis">
+                Prue and her classmate Curtis are drawn into a magical forest filled with
+                enchanted creatures, loyal allies, and
+              </p>
+
+              <div class="movie-card-footer">
+                <div class="flex flex-col">
+                  <span>From</span>
+                  <strong class="text-charcoal">Rp 55.000</strong>
+                </div>
+                <div class="brown-btn self-start px-20">
+                  <a href="#" class="text-xs">
+                    Get tickets
+                    <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <nav class="pagination-bar" aria-label="Pagination">
+          <button type="button" class="page-btn" aria-label="Previous page">&larr;</button>
+          <button type="button" class="page-btn is-active" aria-current="page">1</button>
+          <button type="button" class="page-btn">2</button>
+          <span class="page-ellipsis">&hellip;</span>
+          <button type="button" class="page-btn">9</button>
+          <button type="button" class="page-btn" aria-label="Next page">&rarr;</button>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="#" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="#">Now Showing</a></li>
+          <li><a href="#">Browse all movies</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="#">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+</body>
+
+</html>
