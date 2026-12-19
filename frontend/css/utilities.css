@@ -35,6 +35,10 @@
   gap: 12px;
 }
 
+.gap-18 {
+  gap: 18px;
+}
+
 /* MARGIN */
 .ml-auto {
   margin-left: auto;

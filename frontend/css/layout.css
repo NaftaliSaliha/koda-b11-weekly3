@@ -36,6 +36,7 @@ header .container {
 .auth-container {
   display: flex;
   margin: 40px 42px;
+  box-shadow: 0 16px 36px rgba(32, 40, 42, 0.3);
 }
 
 .auth-container > aside, .auth-container > section {
@@ -126,7 +127,7 @@ footer > div:last-child {
   display: flex;
   align-items: stretch;
   gap: 32px;
-  margin-bottom: 120px;
+  margin-bottom: 100px;
 }
 
 .hero-section>div:first-child {
@@ -188,4 +189,25 @@ footer > div:last-child {
   top: 45px;
   rotate: 6deg;
   z-index: 1;
+}
+
+/* STEPS SECTION */
+.steps-section {
+  margin-bottom: 120px;
+}
+
+.steps-section > span:first-of-type {
+  display: block;
+  margin-top: 8px;
+}
+
+.steps-grid {
+  display: flex;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.steps-grid > div {
+  flex: 1 1 0;
+  min-width: 0;
 }
