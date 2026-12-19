@@ -65,7 +65,7 @@
   <main class="container mt-64">
     <section class="flex hero-section">
       <div class="flex flex-col flex-1 justify-between">
-        <div class="brown-pill">
+        <div class="pill brown-pill uppercase">
           <img src="../../assets/icons/film-brown.svg" alt="film">
           <span>Now showing in town</span>
         </div>
@@ -114,7 +114,7 @@
         <div class="hero-poster">
           <div class="poster-wrapper">
             <img src="../../assets/images/doomsday.png" alt="Avenger: Doomsday" class="poster-img">
-            <span class="rating-badge">PG-13</span>
+            <span class="rating-badge left-12">PG-13</span>
           </div>
 
           <div class="poster-info">
@@ -129,7 +129,7 @@
         <div class="hero-poster">
           <div class="poster-wrapper">
             <img src="../../assets/images/dune.png" alt="Dune: Part Three" class="poster-img">
-            <span class="rating-badge">PG-13</span>
+            <span class="rating-badge left-12">PG-13</span>
           </div>
 
           <div class="poster-info">
@@ -144,7 +144,7 @@
         <div class="hero-poster">
           <div class="poster-wrapper">
             <img src="../../assets/images/hail-mary.png" alt="Project Hail Mary" class="poster-img">
-            <span class="rating-badge">PG-13</span>
+            <span class="rating-badge left-12">PG-13</span>
           </div>
 
           <div class="poster-info">
@@ -159,7 +159,7 @@
       </div>
     </section>
 
-    <section class="steps-section mt-64">
+    <section class="steps-section">
       <h2 class="text-cream text-38">Three taps to showtime</h2>
       <span class="text-sage-gray">No queues, no printing, no stress.</span>
 
@@ -200,8 +200,8 @@
           <span class="text-sage-gray">Fresh picks on the marquee. Tap a movie for details and showtimes.</span>
         </div>
 
-        <div class="btn-black-transparant">
-          <a href="#">
+        <div class="btn-black-transparant mt-64">
+          <a href="#" class="space-grotesk">
             <img src="../../assets/icons/sliders.svg" alt="filter">
             Show all movies
           </a>
@@ -212,7 +212,7 @@
         <div class="movie-card">
           <div class="movie-poster-wrapper">
             <img src="../../assets/images/doomsday.png" alt="Avengers: Doomsday" class="movie-poster-img">
-            <span class="movie-rating-badge">PG-13</span>
+            <span class="rating-badge right-12">PG-13</span>
             <div class="next-showtime-badge">
               <img src="../../assets/icons/clock-brown.svg" alt="clock">
               <span>Next: Tue, 22 Dec</span>
@@ -221,18 +221,20 @@
 
           <div class="movie-card-body">
             <div class="genre-list">
-              <div class="genre-pill">
+              <div class="pill green-pill">
                 <img src="../../assets/icons/chip.svg" alt="chip">
                 <span>Sci-Fi</span>
               </div>
-              <div class="genre-pill">
+              <div class="pill beige-pill">
                 <img src="../../assets/icons/thunder.svg" alt="thunder">
                 <span>Action</span>
               </div>
-              <span class="genre-pill">+1</span>
+              <div class="pill light-sand-pill">
+                <span>+1</span>
+              </div>
             </div>
 
-            <h3 class="text-charcoal movie-title">Avengers: Doomsday</h3>
+            <h3 class="text-charcoal text-20">Avengers: Doomsday</h3>
 
             <div class="movie-duration">
               <img src="../../assets/icons/clock-black.svg" alt="clock">
@@ -240,18 +242,21 @@
             </div>
 
             <p class="text-slate movie-synopsis">
-              Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat…
+              Beloved heroes from three distinct universes are set on a deadly collision course and 
+              face an existential threat unlike anything they've
             </p>
 
             <div class="movie-card-footer">
-              <div class="movie-price">
-                <span class="text-slate uppercase">From</span>
+              <div class="flex flex-col">
+                <span>From</span>
                 <strong class="text-charcoal">Rp 40.000</strong>
               </div>
-              <a href="#" class="movie-ticket-btn">
-                Get tickets
-                <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
-              </a>
+              <div class="brown-btn self-start px-20">
+                <a href="#" class="text-xs">
+                  Get tickets
+                  <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -259,7 +264,7 @@
         <div class="movie-card">
           <div class="movie-poster-wrapper">
             <img src="../../assets/images/dune.png" alt="Dune: Part Three" class="movie-poster-img">
-            <span class="movie-rating-badge">PG-13</span>
+            <span class="rating-badge right-12">PG-13</span>
             <div class="next-showtime-badge">
               <img src="../../assets/icons/clock-brown.svg" alt="clock">
               <span>Next: Tue, 22 Dec</span>
@@ -268,17 +273,17 @@
 
           <div class="movie-card-body">
             <div class="genre-list">
-              <div class="genre-pill">
+              <div class="pill green-pill">
                 <img src="../../assets/icons/chip.svg" alt="chip">
                 <span>Sci-Fi</span>
               </div>
-              <div class="genre-pill">
+              <div class="pill mist-pill">
                 <img src="../../assets/icons/compass.svg" alt="compass">
                 <span>Adventure</span>
               </div>
             </div>
 
-            <h3 class="text-charcoal movie-title">Dune: Part Three</h3>
+            <h3 class="text-charcoal text-20">Dune: Part Three</h3>
 
             <div class="movie-duration">
               <img src="../../assets/icons/clock-black.svg" alt="clock">
@@ -286,18 +291,21 @@
             </div>
 
             <p class="text-slate movie-synopsis">
-              Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must…
+              Nearly two decades after he seized control of the Imperium, Paul Atreides is 
+              now a ruthless Emperor, and must face the consequences of
             </p>
 
             <div class="movie-card-footer">
-              <div class="movie-price">
-                <span class="text-slate uppercase">From</span>
+              <div class="flex flex-col">
+                <span>From</span>
                 <strong class="text-charcoal">Rp 40.000</strong>
               </div>
-              <a href="#" class="movie-ticket-btn">
-                Get tickets
-                <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
-              </a>
+              <div class="brown-btn self-start px-20">
+                <a href="#" class="text-xs">
+                  Get tickets
+                  <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -305,7 +313,7 @@
         <div class="movie-card">
           <div class="movie-poster-wrapper">
             <img src="../../assets/images/spider-man.png" alt="Spider-Man: Brand New Day" class="movie-poster-img">
-            <span class="movie-rating-badge">PG-13</span>
+            <span class="rating-badge right-12">PG-13</span>
             <div class="next-showtime-badge">
               <img src="../../assets/icons/clock-brown.svg" alt="clock">
               <span>No showtimes yet</span>
@@ -314,18 +322,20 @@
 
           <div class="movie-card-body">
             <div class="genre-list">
-              <div class="genre-pill">
+              <div class="pill green-pill">
                 <img src="../../assets/icons/chip.svg" alt="chip">
                 <span>Sci-Fi</span>
               </div>
-              <div class="genre-pill">
+              <div class="pill beige-pill">
                 <img src="../../assets/icons/thunder.svg" alt="thunder">
                 <span>Action</span>
               </div>
-              <span class="genre-pill">+1</span>
+              <div class="pill light-sand-pill">
+                <span>+1</span>
+              </div>
             </div>
 
-            <h3 class="text-charcoal movie-title">Spider-Man: Brand New Day</h3>
+            <h3 class="text-charcoal text-20">Spider-Man: Brand New Day</h3>
 
             <div class="movie-duration">
               <img src="../../assets/icons/clock-black.svg" alt="clock">
@@ -333,18 +343,21 @@
             </div>
 
             <p class="text-slate movie-synopsis">
-              Fighting crime full-time as Spider-Man in a world that doesn't remember him-and the pressure of seeing his old
+              Fighting crime full-time as Spider-Man in a world that doesn't 
+              remember him-and the pressure of seeing his old friends move on
             </p>
 
             <div class="movie-card-footer">
-              <div class="movie-price">
-                <span class="text-slate uppercase">From</span>
+              <div class="flex flex-col">
+                <span>From</span>
                 <strong class="text-charcoal">-</strong>
               </div>
-              <a href="#" class="movie-ticket-btn">
-                Get tickets
-                <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
-              </a>
+              <div class="brown-btn self-start px-20">
+                <a href="#" class="text-xs">
+                  Get tickets
+                  <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -352,7 +365,7 @@
         <div class="movie-card">
           <div class="movie-poster-wrapper">
             <img src="../../assets/images/hail-mary.png" alt="Project Hail Mary" class="movie-poster-img">
-            <span class="movie-rating-badge">PG-13</span>
+            <span class="rating-badge right-12">PG-13</span>
             <div class="next-showtime-badge">
               <img src="../../assets/icons/clock-brown.svg" alt="clock">
               <span>Next: Tue, 22 Dec</span>
@@ -361,18 +374,20 @@
 
           <div class="movie-card-body">
             <div class="genre-list">
-              <div class="genre-pill">
+              <div class="pill green-pill">
                 <img src="../../assets/icons/chip.svg" alt="chip">
                 <span>Sci-Fi</span>
               </div>
-              <div class="genre-pill">
+              <div class="pill mist-pill">
                 <img src="../../assets/icons/compass.svg" alt="compass">
                 <span>Adventure</span>
               </div>
-              <span class="genre-pill">+1</span>
+              <div class="pill light-sand-pill">
+                <span>+1</span>
+              </div>
             </div>
 
-            <h3 class="text-charcoal movie-title">Project Hail Mary</h3>
+            <h3 class="text-charcoal text-20">Project Hail Mary</h3>
 
             <div class="movie-duration">
               <img src="../../assets/icons/clock-black.svg" alt="clock">
@@ -380,18 +395,21 @@
             </div>
 
             <p class="text-slate movie-synopsis">
-              Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he…
+              Science teacher Ryland Grace wakes up on a spaceship light years 
+              from home with no recollection of who he is or how he got there.
             </p>
 
             <div class="movie-card-footer">
-              <div class="movie-price">
-                <span class="text-slate uppercase">From</span>
+              <div class="flex flex-col">
+                <span>From</span>
                 <strong class="text-charcoal">Rp 50.000</strong>
               </div>
-              <a href="#" class="movie-ticket-btn">
-                Get tickets
-                <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
-              </a>
+              <div class="brown-btn self-start px-20">
+                <a href="#" class="text-xs">
+                  Get tickets
+                  <img src="../../assets/icons/arrow-right.svg" alt="arrow-right">
+                </a>
+              </div>
             </div>
           </div>
         </div>

@@ -211,3 +211,28 @@ footer > div:last-child {
   flex: 1 1 0;
   min-width: 0;
 }
+
+/* NOW SHOWING SECTION */
+.now-showing-section {
+  margin-bottom: 120px;
+}
+
+.section-header {
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.section-header > div:first-child > span {
+  display: block;
+  margin-top: 6px;
+}
+
+.movies-row {
+  display: flex;
+  gap: 20px;
+}
+
+.movies-row > .movie-card {
+  flex: 1 1 0;
+  min-width: 0;
+}

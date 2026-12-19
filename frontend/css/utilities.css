@@ -143,6 +143,10 @@
   font-size: 12px;
 }
 
+.text-20 {
+  font-size: 20px;
+}
+
 .text-38 {
   font-size: 38px;
 }
@@ -159,6 +163,14 @@
 /* POSITION */
 .relative {
   position: relative;
+}
+
+.left-12{
+  left: 12px;
+}
+
+.right-12{
+  right: 12px;
 }
 
 /* OVERFLOW */
