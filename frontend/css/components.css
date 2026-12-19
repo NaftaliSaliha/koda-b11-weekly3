@@ -335,3 +335,48 @@ input::placeholder{
   inset: 0;
   background-color: rgba(32, 40, 42, 0.14);
 }
+
+.hero-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex: 1;
+  padding-bottom: 56px;
+}
+
+.hero-container > .hero-poster:nth-child(2) {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-container > .hero-poster:first-child {
+  position: absolute;
+  left: 15%;
+  top: 8%;
+  rotate: -6deg;
+  z-index: 1;
+}
+
+.hero-container > .hero-poster:last-child {
+  position: absolute;
+  right: 16%;
+  top: 10%;
+  rotate: 6deg;
+  z-index: 1;
+}
+
+.hero-section {
+  display: flex;
+  align-items: stretch;
+  gap: 32px;
+  margin-bottom: 120px;
+}
+
+.hero-section > div:first-child {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  min-height: 100%;
+}
