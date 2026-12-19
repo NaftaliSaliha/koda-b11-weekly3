@@ -20,10 +20,10 @@
   border-radius: 999px;
   background-color: rgba(220, 215, 201, 0.08);
   border: 1px solid rgba(220, 215, 201, 0.28);
-  padding: 2px 10px;
+  padding: 5px 10px;
 }
 
-.btn-black-transparant a {
+.btn-black-transparant a, .clear-filters-btn {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -121,6 +121,12 @@
   border: 1px solid rgba(44, 54, 57, 0.16);
 }
 
+.cream-pill {
+  background-color: rgba(233, 229, 220, 1);
+  color: rgba(44, 54, 57, 1);
+  border: 1px solid rgba(44, 54, 57, 0.18);
+}
+
 .beige-pill {
   background-color: rgba(217, 200, 181, 1);
   color: rgba(44, 54, 57, 1);
@@ -133,10 +139,22 @@
   border: 1px solid rgba(44, 54, 57, 0.16);
 }
 
+.pink-pill {
+  background-color: rgba(231, 215, 207, 1);
+  color: rgba(44, 54, 57, 1);
+  border: 1px solid rgba(44, 54, 57, 0.16);
+}
+
 .mist-pill {
   background-color: rgba(216, 221, 215, 1);
   color: rgba(44, 54, 57, 1);
   border: 1px solid rgba(44, 54, 57, 0.16);
+}
+
+.dark-green-pill {
+  background-color: rgba(44, 54, 57, 1);
+  color: rgba(220, 215, 201, 1);
+  border: 1px solid rgba(0, 0, 0, 0);
 }
 
 /* DECORATION */
@@ -348,13 +366,6 @@ input::placeholder {
   font-weight: bold;
 }
 
-.poster-wrapper::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: rgba(32, 40, 42, 0.14);
-}
-
 /* STEP CARDS */
 .step-card {
   background-color: rgba(220, 215, 201, 1);
@@ -400,14 +411,6 @@ input::placeholder {
   width: 100%;
   aspect-ratio: 3 / 4;
   overflow: hidden;
-}
-
-.movie-poster-wrapper::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: rgba(32, 40, 42, 0.14);
-  z-index: 1;
 }
 
 .movie-poster-img {
@@ -478,4 +481,124 @@ input::placeholder {
   text-transform: uppercase;
   font-weight: 600;
   font-size: 10px;
+}
+
+/* FILTER SIDEBAR */
+.filter-panel {
+  background-color: rgba(220, 215, 201, 1);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 12px 28px rgba(32, 40, 42, 0.26);
+}
+
+.filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.filter-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  margin-bottom: 0;
+}
+
+.filter-collapse-btn {
+  background-color: rgba(233, 229, 220, 1);
+  color: rgba(44, 54, 57, 1);
+  border: 1px solid rgba(44, 54, 57, 0.18);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.filter-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 6px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-group > label, .filter-sublabel {
+  margin-top: 14px;
+  margin-bottom: 6px;
+  color: rgba(44, 54, 57, 1);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.filter-group fieldset {
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  border-radius: 14px;
+  margin-top: 14px;
+}
+
+.filter-search-input {
+  width: 100%;
+  background: url("../assets/icons/search-gray.svg") no-repeat;
+  background-position: left 13px center;
+  background-size: 15px 15px;
+  padding-left: 38px;
+  background-color: rgba(233, 229, 220, 1);
+}
+
+.filter-select {
+  appearance: none;
+  width: 100%;
+  background-color: rgba(233, 229, 220, 1);
+  background-image: url("../assets/icons/arrow-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  color: rgba(44, 54, 57, 1);
+  border: 1px solid rgba(44, 54, 57, 0.22);
+  border-radius: 10px;
+  padding: 11px 38px 11px 14px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+}
+
+/* PAGINATION */
+.pagination-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.page-btn {
+  width: 38px;
+  height: 38px;
+  padding-inline: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(220, 215, 201, 0.2);
+  background-color: rgba(220, 215, 201, 0.06);
+  color: rgba(220, 215, 201, 1);
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-btn.is-active {
+  background-color: rgba(162, 123, 92, 1);
+  border-color: rgba(162, 123, 92, 1);
+  color: rgba(32, 40, 42, 1);
+}
+
+.page-ellipsis {
+  color: rgba(193, 196, 188, 1);
+  padding-inline: 4px;
 }

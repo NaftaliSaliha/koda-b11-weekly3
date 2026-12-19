@@ -236,3 +236,22 @@ footer > div:last-child {
   flex: 1 1 0;
   min-width: 0;
 }
+
+/* BROWSE ALL MOVIES */
+.browse-layout {
+  display: grid;
+  grid-template-columns: 272px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  margin-bottom: 120px;
+}
+
+.browse-results {
+  min-width: 0;
+}
+
+.browse-movies-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
