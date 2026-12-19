@@ -60,7 +60,7 @@
   font-weight: 600;
 }
 
-.nav-menu > ul > li:not(.active-btn):not(.brown-btn) > a {
+.nav-menu>ul>li:not(.active-btn):not(.brown-btn)>a {
   color: rgba(193, 196, 188, 1);
 }
 
@@ -69,7 +69,7 @@
   border-radius: 999px;
 }
 
-.active-btn a{
+.active-btn a {
   color: rgba(217, 200, 181, 1);
 }
 
@@ -145,20 +145,20 @@
   border-right: 1px dashed rgba(44, 54, 57, 0.32);
 }
 
-.ticket-box-column1 > span:first-child {
+.ticket-box-column1>span:first-child {
   color: rgba(111, 82, 58, 1);
   font-weight: bold;
   letter-spacing: 1.5px;
 }
 
-.ticket-box-column1 > span:nth-child(2) {
+.ticket-box-column1>span:nth-child(2) {
   color: rgba(44, 54, 57, 1);
   font-weight: 800;
   font-family: 'Baloo 2', sans-serif;
   font-size: 30px;
 }
 
-.ticket-box-column1 > div {
+.ticket-box-column1>div {
   display: flex;
   align-items: center;
   gap: 5px;
@@ -176,7 +176,7 @@
   padding-inline: 35px;
 }
 
-.ticket-box-column2 > div {
+.ticket-box-column2>div {
   background-color: rgba(44, 54, 57, 1);
   border-radius: 17px;
   width: 34px;
@@ -186,22 +186,23 @@
   justify-content: center;
 }
 
-.ticket-box-column2 > div > img {
+.ticket-box-column2>div>img {
   width: 17.6px;
   height: 17.6px;
 }
 
-.ticket-box-column2 > span:first-of-type {
+.ticket-box-column2>span:first-of-type {
   color: rgba(78, 91, 91, 1);
   font-size: 10px;
 }
 
-.ticket-box-column2 > span:last-child {
+.ticket-box-column2>span:last-child {
   color: rgba(44, 54, 57, 1);
   font-family: 'Cascadia Mono', sans-serif;
 }
 
-.ticket-box-column1::before, .ticket-box-column1::after {
+.ticket-box-column1::before,
+.ticket-box-column1::after {
   content: "";
   display: block;
   position: absolute;
@@ -221,7 +222,7 @@
 }
 
 /* ICON LIST */
-.icon-box > li {
+.icon-box>li {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -229,7 +230,7 @@
   color: rgba(193, 196, 188, 1);
 }
 
-.icon-box > li > img {
+.icon-box>li>img {
   width: 30px;
   height: 30px;
   box-sizing: border-box;
@@ -241,7 +242,7 @@
 }
 
 /* INPUTS */
-label{
+label {
   color: rgba(44, 54, 57, 1);
   font-weight: 600;
 }
@@ -260,12 +261,12 @@ input[type="password"]:not(input[name="confirm-password"]) {
   background-color: rgba(233, 229, 220, 1);
 }
 
-input::placeholder{
+input::placeholder {
   font-family: 'Space Grotesk', sans-serif;
 }
 
 /* BOX */
-.box-black-transparant{
+.box-black-transparant {
   background-color: rgba(220, 215, 201, 0.06);
   border: 1px solid rgba(220, 215, 201, 0.16);
   border-radius: 14px;
@@ -275,7 +276,7 @@ input::placeholder{
   padding: 10px 20px;
 }
 
-.box-black-transparant strong{
+.box-black-transparant strong {
   color: rgba(217, 200, 181, 1);
   font-size: 24px;
 }
@@ -345,23 +346,46 @@ input::placeholder{
   padding-bottom: 56px;
 }
 
-.hero-container > .hero-poster:nth-child(2) {
+.hero-container > .hero-star:first-child {
+  position: absolute;
+  left: 15%;
+  width: 42px;
+  height: 42px;
+  background-color: rgba(162, 123, 92, 1);
+  --star-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='41' height='39' viewBox='0 0 41 39' fill='none'%3E%3Cpath d='M20.16 0L24.78 14.7H40.32L27.72 23.94L32.34 38.22L20.16 29.4L7.98 38.22L12.6 23.94L0 14.7H15.54L20.16 0Z' fill='%23000'/%3E%3C/svg%3E");
+  mask-image: var(--star-mask);
+  mask-repeat: no-repeat;
+}
+
+.hero-container > .hero-star:last-child {
+  position: absolute;
+  bottom: 35px;
+  right: 80px;
+  width: 42px;
+  height: 42px;
+  background-color: rgba(201, 194, 179, 1);
+  --star-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='41' height='39' viewBox='0 0 41 39' fill='none'%3E%3Cpath d='M20.16 0L24.78 14.7H40.32L27.72 23.94L32.34 38.22L20.16 29.4L7.98 38.22L12.6 23.94L0 14.7H15.54L20.16 0Z' fill='%23000'/%3E%3C/svg%3E");
+  mask-image: var(--star-mask);
+  mask-repeat: no-repeat;
+}
+
+.hero-container>.hero-poster:nth-child(3) {
   position: relative;
   z-index: 2;
 }
 
-.hero-container > .hero-poster:first-child {
+.hero-container>.hero-poster:nth-child(2) {
   position: absolute;
-  left: 15%;
-  top: 8%;
+  left: 100px;
+  top: 35px;
   rotate: -6deg;
   z-index: 1;
 }
 
-.hero-container > .hero-poster:last-child {
+.hero-container>.hero-poster:nth-child(4) {
   position: absolute;
-  right: 16%;
-  top: 10%;
+  right: 105px;
+  top: 45px;
   rotate: 6deg;
   z-index: 1;
 }
@@ -373,7 +397,7 @@ input::placeholder{
   margin-bottom: 120px;
 }
 
-.hero-section > div:first-child {
+.hero-section>div:first-child {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
