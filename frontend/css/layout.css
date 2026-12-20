@@ -197,11 +197,6 @@ footer > div:last-child {
   margin-bottom: 120px;
 }
 
-.steps-section > span:first-of-type {
-  display: block;
-  margin-top: 8px;
-}
-
 .steps-grid {
   display: flex;
   gap: 24px;
@@ -221,11 +216,6 @@ footer > div:last-child {
 .section-header {
   gap: 16px;
   margin-bottom: 28px;
-}
-
-.section-header > div:first-child > span {
-  display: block;
-  margin-top: 6px;
 }
 
 .movies-row {
@@ -279,7 +269,7 @@ footer > div:last-child {
 }
 
 .admin-nav {
-  margin-top: 22px;
+  margin-top: 20px;
 }
 
 .admin-nav ul {

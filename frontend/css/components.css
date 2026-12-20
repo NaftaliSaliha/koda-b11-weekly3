@@ -601,8 +601,8 @@ input::placeholder {
 
 .filter-search-input {
   width: 100%;
-  background-color: rgba(233, 229, 220, 1);
   background: url("../assets/icons/search-gray.svg") no-repeat;
+  background-color: rgba(233, 229, 220, 1);
   background-position: left 13px center;
   background-size: 15px 15px;
   padding-left: 38px;
@@ -611,8 +611,8 @@ input::placeholder {
 .filter-select {
   appearance: none;
   width: 100%;
-  background-color: rgba(233, 229, 220, 1);
   background: url("../assets/icons/arrow-down-black.svg") no-repeat;
+  background-color: rgba(233, 229, 220, 1);
   background-position: right 18px center;
   color: rgba(44, 54, 57, 1);
   border: 1px solid rgba(44, 54, 57, 0.22);
@@ -661,7 +661,8 @@ input::placeholder {
 .admin-brand {
   display: flex;
   flex-direction: column;
-  padding-inline: 8px;
+  padding: 0 8px 15px 8px;
+  border-bottom: 1px dashed rgba(220, 215, 201, 0.18);
 }
 
 .admin-eyebrow {
@@ -682,8 +683,8 @@ input::placeholder {
 }
 
 .admin-nav-link.is-active {
-  background-color: rgba(162, 123, 92, 0.34);
-  color: rgba(220, 215, 201, 1);
+  background-color: rgba(162, 123, 92, 1);
+  color: rgba(32, 40, 42, 1);
   font-weight: 600;
 }
 
@@ -697,9 +698,9 @@ input::placeholder {
   font-weight: 600;
 }
 
-.admin-nav-link.is-active .admin-count {
-  background-color: rgba(162, 123, 92, 0.55);
-  color: rgba(233, 229, 220, 1);
+.admin-nav-link.is-active .admin-count{
+  background-color: rgba(44, 54, 57, 0.16);
+  color: rgba(32, 40, 42, 1);
 }
 
 .admin-footer-note {
@@ -710,6 +711,7 @@ input::placeholder {
   gap: 8px;
   color: rgba(193, 196, 188, 0.75);
   font-size: 12px;
+  border-top: 1px dashed rgba(220, 215, 201, 0.18);
 }
 
 /* SCHEDULES PANEL & FILTERS */
@@ -720,12 +722,6 @@ input::placeholder {
 
 .schedules-filter-field label {
   margin-top: 0;
-}
-
-.schedules-select {
-  height: 39px;
-  padding-block: 8px;
-  background-position: right 14px center;
 }
 
 .action-btn, .schedules-clear-btn {
@@ -741,7 +737,7 @@ input::placeholder {
   height: 39px;
   padding: 0 16px;
   border: 1px solid rgba(44, 54, 57, 0.2);
-  background-color: rgba(233, 229, 220, 1);
+  background-color: inherit;
   color: rgba(44, 54, 57, 1);
   font-size: 13px;
 }
