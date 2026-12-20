@@ -952,3 +952,21 @@ dialog{
 .showtime-submit-btn {
   padding-inline: 20px;
 }
+
+/* TOAST */
+.toast-success {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  width: 380px;
+  height: 46px;
+  border-radius: 14px;
+  border: none;
+  border-left: 4px solid rgba(61, 86, 70, 1);
+  color: rgba(44, 54, 57, 1);
+  box-shadow: 0 8px 20px rgba(32, 40, 42, 0.22);
+}
