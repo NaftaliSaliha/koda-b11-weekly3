@@ -99,8 +99,12 @@
 }
 
 /* BACKGROUND COLOR */
-.bg-dark-teal {
-  background-color: rgba(63, 78, 79, 1);
+.bg-ivory {
+  background-color: rgba(233, 229, 220, 1);
+}
+
+.bg-rose {
+  background-color: rgba(231, 215, 207, 1);
 }
 
 .bg-cream {
@@ -109,6 +113,34 @@
 
 .bg-beige {
   background-color: rgba(217, 200, 181, 1);
+}
+
+.bg-mist {
+  background-color: rgba(216, 221, 215, 1);
+}
+
+.bg-pale-sage {
+  background-color: rgba(210, 219, 210, 1);
+}
+
+.bg-warm-beige {
+  background-color: rgba(207, 198, 182, 1);
+}
+
+.bg-light-sand {
+  background-color: rgba(201, 194, 179, 1);
+}
+
+.bg-tan {
+  background-color: rgba(196, 161, 132, 1);
+}
+
+.bg-soft-sage {
+  background-color: rgba(185, 194, 188, 1);
+}
+
+.bg-dark-teal {
+  background-color: rgba(63, 78, 79, 1);
 }
 
 /* RADIUS */

@@ -160,6 +160,7 @@
   border-radius: 999px;
   padding: 5px 10px;
   border: 1px solid rgba(44, 54, 57, 0.16);
+  color: rgba(44, 54, 57, 1);
 }
 
 .pill span {
@@ -174,41 +175,16 @@
   border-color: rgba(162, 123, 92, 0.44);
 }
 
-.green-pill {
-  background-color: rgba(210, 219, 210, 1);
-  color: rgba(44, 54, 57, 1);
-}
-
-.cream-pill {
-  background-color: rgba(233, 229, 220, 1);
-  color: rgba(44, 54, 57, 1);
-  border-color: rgba(44, 54, 57, 0.18);
-}
-
-.beige-pill {
-  background-color: rgba(217, 200, 181, 1);
-  color: rgba(44, 54, 57, 1);
-}
-
-.light-sand-pill {
-  background-color: rgba(201, 194, 179, 1);
-  color: rgba(44, 54, 57, 1);
-}
-
-.pink-pill {
-  background-color: rgba(231, 215, 207, 1);
-  color: rgba(44, 54, 57, 1);
-}
-
-.mist-pill {
-  background-color: rgba(216, 221, 215, 1);
-  color: rgba(44, 54, 57, 1);
-}
-
 .dark-green-pill {
   background-color: rgba(44, 54, 57, 1);
   color: rgba(220, 215, 201, 1);
   border-color: rgba(0, 0, 0, 0);
+}
+
+.brown-fill-pill {
+  background-color: rgba(217, 200, 181, 1);
+  color: rgba(111, 82, 58, 1);
+  border: none;
 }
 
 /* DECORATION */
@@ -664,7 +640,7 @@ input[type="password"]:not(input[name="confirm-password"]) {
 .admin-eyebrow {
   font-size: 10px;
   letter-spacing: 1.6px;
-  color: rgba(193, 196, 188, 0.78);
+  color: rgba(217, 200, 181, 1);
 }
 
 .admin-nav-link {
@@ -682,6 +658,11 @@ input[type="password"]:not(input[name="confirm-password"]) {
   background-color: rgba(162, 123, 92, 1);
   color: rgba(32, 40, 42, 1);
   font-weight: 600;
+}
+
+.admin-nav img {
+  width: 15px;
+  height: 15px;
 }
 
 .admin-count {
@@ -705,7 +686,7 @@ input[type="password"]:not(input[name="confirm-password"]) {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: rgba(193, 196, 188, 0.75);
+  color: rgba(157, 165, 160, 1);
   font-size: 12px;
   border-top: 1px dashed rgba(220, 215, 201, 0.18);
 }
