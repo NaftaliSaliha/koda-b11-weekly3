@@ -139,6 +139,10 @@
   background-color: rgba(185, 194, 188, 1);
 }
 
+.bg-brown {
+  background-color: rgba(138, 75, 60, 1);
+}
+
 .bg-dark-teal {
   background-color: rgba(63, 78, 79, 1);
 }

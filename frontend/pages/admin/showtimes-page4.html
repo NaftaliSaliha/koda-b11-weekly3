@@ -559,7 +559,8 @@
                       <img src="../../assets/icons/pencil.svg" alt="edit">
                       <span>Edit</span>
                     </button>
-                    <button type="button" class="action-btn action-delete-btn">
+                    <button type="button" class="action-btn action-delete-btn" commandfor="delete-schedule"
+                      command="show-modal">
                       <img src="../../assets/icons/trash-bin.svg" alt="delete">
                       <span>Delete</span>
                     </button>
@@ -679,9 +680,36 @@
 
       <div class="showtime-modal-footer">
         <button type="submit" class="action-btn action-edit-btn">Cancel</button>
-        <button type="submit" class="brown-btn showtime-submit-btn" disabled>
-          <img src="../../assets/icons/save.svg" alt="">
+        <button type="submit" class="brown-btn showtime-submit-btn opacity-5 bg-brown">
+          <img src="../../assets/icons/save.svg" alt="save">
           <span>Add showtime</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="delete-schedule" class="overlay-dialog">
+    <form method="dialog" class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/trash-bin.svg" alt="calendar">
+          <span>Delete showtime?</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <p>
+        Delete <span class="font-bold">Avengers: Doomsday</span> at <span class="font-bold">18:00</span> on Wed, 30 Dec
+        2026 (Studio 1 - Popcorn Hall)? This cannot be undone. Past
+        cancelled bookings keep their ticket history.
+      </p>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn">Cancel</button>
+        <button type="submit" class="brown-btn showtime-submit-btn bg-brown">
+          <span class="text-cream">Delete showtime</span>
         </button>
       </div>
     </form>
