@@ -799,7 +799,7 @@ input[type="password"]:not(input[name="confirm-password"]) {
 
 .occupancy-bar {
   flex: 1;
-  height: 7px;
+  height: 10px;
   border-radius: 999px;
   background-color: rgba(201, 194, 179, 1);
   overflow: hidden;
@@ -809,10 +809,6 @@ input[type="password"]:not(input[name="confirm-password"]) {
   height: 100%;
   border-radius: 999px;
   background-color: rgba(162, 123, 92, 1);
-}
-
-.occupancy-fill-0 {
-  width: 0;
 }
 
 .occupancy-ratio {

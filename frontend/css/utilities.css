@@ -143,6 +143,10 @@
   background-color: rgba(63, 78, 79, 1);
 }
 
+.bg-green {
+  background-color: rgba(61, 86, 70, 1);
+}
+
 /* RADIUS */
 .rounded-l-28 {
   border-radius: 28px 0 0 28px;
@@ -231,4 +235,21 @@
 /* LINE HEIGHT */
 .leading-70 {
   line-height: 70px;
+}
+
+/* WIDTH */
+.w-0 {
+  width: 0%;
+}
+
+.w-3 {
+  width: 3%;
+}
+
+.w-5 {
+  width: 5%;
+}
+
+.w-7 {
+  width: 7%;
 }
