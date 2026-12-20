@@ -65,6 +65,10 @@
   padding-inline: 20px;
 }
 
+.py-12 {
+  padding-block: 12px;
+}
+
 /* TEXT COLOR */
 .text-cream {
   color: rgba(220, 215, 201, 1);

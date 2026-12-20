@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Login</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="#" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="nav-menu">
+        <ul>
+          <li>
+            <a href="../public/index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li class="active-btn">
+            <a href="#">
+              <img src="../../assets/icons/layout.svg" alt="log-in">
+              Admin panel
+            </a>
+          </li>
+          <li class="user-menu">
+            <button type="button" class="user-pill">
+              <span class="user-avatar baloo2">A</span>
+              <span class="user-meta">
+                <strong class="user-name">Administrator</strong>
+                <span class="user-role cascadia-mono">ADMIN</span>
+              </span>
+              <img src="../../assets/icons/arrow-down-brown.svg" alt="" class="user-chevron">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <span class="admin-eyebrow uppercase cascadia-mono">Box Office</span>
+        <strong class="text-cream text-20">CinePop</strong>
+      </div>
+
+      <nav class="admin-nav">
+        <ul>
+          <li>
+            <a href="dashboard.html" class="admin-nav-link">
+              <img src="../../assets/icons/layout.svg" alt="dashboard">
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="movies.html" class="admin-nav-link">
+              <img src="../../assets/icons/film-brown.svg" alt="movies">
+              <span>Movies</span>
+              <span class="admin-count">51</span>
+            </a>
+          </li>
+          <li>
+            <a href="categories.html" class="admin-nav-link">
+              <img src="../../assets/icons/grid-brown.svg" alt="categories">
+              <span>Categories</span>
+              <span class="admin-count">10</span>
+            </a>
+          </li>
+          <li>
+            <a href="studios.html" class="admin-nav-link">
+              <img src="../../assets/icons/television-brown.svg" alt="studios">
+              <span>Studios</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+          <li>
+            <a href="showtimes.html" class="admin-nav-link">
+              <img src="../../assets/icons/calendar-brown.svg" alt="schedules">
+              <span>Schedules</span>
+              <span class="admin-count">42</span>
+            </a>
+          </li>
+          <li>
+            <a href="promos.html" class="admin-nav-link">
+              <img src="../../assets/icons/percent-brown.svg" alt="promos">
+              <span>Promos</span>
+              <span class="admin-count">3</span>
+            </a>
+          </li>
+          <li>
+            <a href="bookings.html" class="admin-nav-link is-active">
+              <img src="../../assets/icons/tag-black.svg" alt="bookings">
+              <span>Bookings</span>
+              <span class="admin-count">4</span>
+            </a>
+          </li>
+          <li>
+            <a href="users.html" class="admin-nav-link">
+              <img src="../../assets/icons/users.svg" alt="users">
+              <span>Users</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="admin-footer-note">
+        <img src="../../assets/icons/shield-brown.svg" alt="admin">
+        <span>Signed in as admin</span>
+      </div>
+    </aside>
+
+    <section class="admin-main">
+      <div class="flex justify-between items-center section-header admin-header">
+        <div>
+          <h1 class="text-cream text-38">Bookings</h1>
+          <span class="text-sage-gray">Review every ticket, inspect seats and totals, or cancel a booking to release its
+            seats.</span>
+        </div>
+
+        <button type="button" class="btn-black-transparant px-20 mt-40 py-12">
+          <img src="../../assets/icons/calendar-brown.svg" alt="calendar">
+          <span class="text-cream">Schedules</span>
+        </button>
+      </div>
+
+      <div class="schedules-panel">
+        <form class="schedules-filters">
+          <div class="schedules-filter-field">
+            <label for="search">Search</label>
+            <input type="text" name="search" id="search" placeholder="Code, customer, movie…">
+          </div>
+
+          <div class="schedules-filter-field">
+            <label for="status">Status</label>
+            <select id="status" class="filter-select">
+              <option value="">All statuses</option>
+            </select>
+          </div>
+
+          <div class="schedules-filter-field">
+            <label for="movie">Movie</label>
+            <select id="movie" class="filter-select">
+              <option value="upcoming">All movies</option>
+            </select>
+          </div>
+
+          <div class="schedules-filter-field">
+            <label for="period">Show period</label>
+            <select id="period" class="filter-select">
+              <option value="upcoming">All dates</option>
+            </select>
+          </div>
+
+          <button type="reset" class="schedules-clear-btn">
+            <img src="../../assets/icons/repeat-black.svg" alt="clear">
+            <span>Clear</span>
+          </button>
+        </form>
+
+        <div class="schedules-filters flex">
+          <div class="schedules-filter-field">
+            <span class="text-slate">Showing 4 of 4 bookings · 4 confirmed · Rp 362.000 confirmed value</span>
+          </div>
+        </div>
+
+        <div class="schedules-table-wrap">
+          <table class="schedules-table">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Customer</th>
+                <th>Movie & show</th>
+                <th>Seats</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">CP-DNKMN9</strong>
+                      <span class="text-slate">Thu, 17 Dec 2026</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Bruce</strong>
+                      <span class="text-slate">bruce@cinepop.net</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Avengers: Doomsday</strong>
+                      <span class="text-slate">Tue, 22 Dec · 12:30 · Studio 2</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">2 seats</strong>
+                      <span class="text-slate">D4, D5</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Rp 72.000</strong>
+                      <span class="text-slate">POPCORN10 - Rp 8.000</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="pill green-fill-pill">
+                    <img src="../../assets/icons/check.svg" alt="check">
+                    <span>Confirmed</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/tag-black.svg" alt="tag">
+                      <span>Ticket</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/times-circle.svg" alt="cancel">
+                      <span>Cancel</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">CP-KDZPUK</strong>
+                      <span class="text-slate">Thu, 17 Dec 2026</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Bruce</strong>
+                      <span class="text-slate">bruce@cinepop.net</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Avengers: Doomsday</strong>
+                      <span class="text-slate">Tue, 22 Dec · 12:30 · Studio 2</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">2 seats</strong>
+                      <span class="text-slate">A5, A6</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Rp 80.000</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="pill green-fill-pill">
+                    <img src="../../assets/icons/check.svg" alt="check">
+                    <span>Confirmed</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/tag-black.svg" alt="tag">
+                      <span>Ticket</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/times-circle.svg" alt="cancel">
+                      <span>Cancel</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">CP-69V36P</strong>
+                      <span class="text-slate">Thu, 17 Dec 2026</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Bruce</strong>
+                      <span class="text-slate">bruce@cinepop.net</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Dune: Part Three</strong>
+                      <span class="text-slate">Tue, 22 Dec · 16:00 · Studio 2</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">3 seats</strong>
+                      <span class="text-slate">B4, B5, C4</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Rp 120.000</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="pill green-fill-pill">
+                    <img src="../../assets/icons/check.svg" alt="check">
+                    <span>Confirmed</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/tag-black.svg" alt="tag">
+                      <span>Ticket</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/times-circle.svg" alt="cancel">
+                      <span>Cancel</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">CP-86EWNG</strong>
+                      <span class="text-slate">Thu, 17 Dec 2026</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Bruce</strong>
+                      <span class="text-slate">bruce@cinepop.net</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Project Hail Mary</strong>
+                      <span class="text-slate">Tue, 22 Dec · 19:30 · Studio 2</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">2 seats</strong>
+                      <span class="text-slate">E7, E8</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Rp 90.000</strong>
+                      <span class="text-slate">POPCORN10 - Rp 10.000</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="pill green-fill-pill">
+                    <img src="../../assets/icons/check.svg" alt="check">
+                    <span>Confirmed</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/tag-black.svg" alt="tag">
+                      <span>Ticket</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/times-circle.svg" alt="cancel">
+                      <span>Cancel</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="../public/index.html" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="../public/all-movies.html">Browse all movies</a></li>
+          <li><a href="#">Admin dashboard</a></li>
+          <li><a href="#">Bookings</a></li>
+          <li><a href="#">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+</body>
+
+</html>
