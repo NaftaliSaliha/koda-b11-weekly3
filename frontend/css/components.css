@@ -63,6 +63,8 @@
 
 .brown-btn a,
 .sand-btn a {
+  display: inline-flex;
+  gap: 8px;
   color: inherit;
 }
 
@@ -161,6 +163,7 @@
   padding: 5px 10px;
   border: 1px solid rgba(44, 54, 57, 0.16);
   color: rgba(44, 54, 57, 1);
+  flex-shrink: 0
 }
 
 .pill span {
@@ -184,6 +187,18 @@
 .brown-fill-pill {
   background-color: rgba(217, 200, 181, 1);
   color: rgba(111, 82, 58, 1);
+  border: none;
+}
+
+.green-fill-pill {
+  background-color: rgba(210, 219, 210, 1);
+  color: rgba(61, 86, 70, 1);
+  border: none;
+}
+
+.gray-fill-pill {
+  background-color: rgba(44, 54, 57, 0.1);
+  color: rgba(78, 91, 91, 1);
   border: none;
 }
 
@@ -331,7 +346,7 @@ input {
 }
 
 input[type="password"]:not(input[name="confirm-password"]) {
-  background-image: url(../assets/icons/eye.svg) no-repeat;
+  background: url(../assets/icons/eye.svg) no-repeat;
   background-position: right 15px center;
   background-color: rgba(233, 229, 220, 1);
 }
@@ -738,7 +753,6 @@ input[type="password"]:not(input[name="confirm-password"]) {
   padding: 12px 16px;
   background-color: rgba(201, 194, 179, 1);
   color: rgba(78, 91, 91, 1);
-  border: 1 px solid rgba(44, 54, 57, 0.16);
   font-family: 'Space Grotesk', sans-serif;
   font-size: 11px;
   font-weight: 700;
