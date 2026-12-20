@@ -25,7 +25,7 @@ h1, h2, h3 {
   font-family: 'Baloo 2', sans-serif;
 }
 
-span, li, label, button, p {
+span, li, label, button, p, ::placeholder, input {
   font-family: 'Space Grotesk', sans-serif;
 }
 

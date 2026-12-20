@@ -147,7 +147,7 @@
             automatically.</span>
         </div>
 
-        <button type="button" class="brown-btn px-20 mt-40">
+        <button type="button" class="brown-btn px-20 mt-40" commandfor="add-schedule" command="show-modal">
           <img src="../../assets/icons/plus.svg" alt="plus">
           <span>Add schedule</span>
         </button>
@@ -569,7 +569,7 @@
             </tbody>
           </table>
         </div>
-        
+
         <nav class="pagination-bar">
           <button type="button" class="page-btn border-charcoal text-charcoal opacity-5">
             <img src="../../assets/icons/arrow-left-black.svg" alt="arrow-left">
@@ -620,6 +620,70 @@
       <span class="text-dark-gray">&copy; 2026 CinePop.</span>
     </div>
   </footer>
+
+  <dialog id="add-schedule" class="overlay-dialog">
+    <form method="dialog" class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/calendar.svg" alt="">
+          <span>Add showtime</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <div class="showtime-alert pink-pill">
+        <img src="../../assets/icons/warning.svg" alt="warning">
+        <p>
+          Overlaps with Clayface at 18:00 (Fri, 18 Dec) in this studio. Pick another time or studio.
+        </p>
+      </div>
+
+      <div class="showtime-grid">
+        <div class="showtime-field">
+          <label for="showtime-movie">Movie</label>
+          <select id="showtime-movie" name="movie" class="filter-select">
+            <option value="avengers-doomsday" selected>Avengers: Doomsday</option>
+          </select>
+        </div>
+
+        <div class="showtime-field">
+          <label for="showtime-studio">Studio</label>
+          <select id="showtime-studio" name="studio" class="filter-select">
+            <option value="studio-1" selected>Studio 1 - Popcorn Hall (8×12)</option>
+          </select>
+        </div>
+
+        <div class="showtime-field">
+          <label for="showtime-date">Date</label>
+          <input id="showtime-date" name="date" type="date" value="2026-12-18">
+        </div>
+
+        <div class="showtime-field">
+          <label for="showtime-time">Start time</label>
+          <input id="showtime-time" name="start_time" type="time" value="18:00">
+        </div>
+
+        <div class="showtime-field showtime-field-full">
+          <label for="showtime-price">Ticket price (Rp)</label>
+          <input id="showtime-price" name="ticket_price" type="number" value="50000" class="showtime-price-input">
+        </div>
+      </div>
+
+      <p class="showtime-note">
+        A showtime blocks its studio for the movie's full duration. Slots may run back-to-back, but may not overlap.
+      </p>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn">Cancel</button>
+        <button type="submit" class="brown-btn showtime-submit-btn" disabled>
+          <img src="../../assets/icons/save.svg" alt="">
+          <span>Add showtime</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
 </body>
 
 </html>

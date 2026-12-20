@@ -360,10 +360,6 @@ input[type="password"]:not(input[name="confirm-password"]) {
   background-color: rgba(233, 229, 220, 1);
 }
 
-input::placeholder {
-  font-family: 'Space Grotesk', sans-serif;
-}
-
 /* BOX */
 .box-black-transparant {
   background-color: rgba(220, 215, 201, 0.06);
@@ -866,4 +862,117 @@ input::placeholder {
   color: rgba(233, 229, 220, 1);
   border: 1px solid rgba(0, 0, 0, 0);
   box-shadow: 0 2px 6px rgba(32, 40, 42, 0.18);
+}
+
+/* MODAL */
+dialog{
+  padding: 0;
+}
+
+.overlay-dialog {
+  width: 100%;
+  max-width: 560px;
+  background-color: rgba(220, 215, 201, 1);
+  border-radius: 28px;
+  box-shadow: 0 16px 36px rgba(32, 40, 42, 0.3);
+  border: none;
+}
+
+.overlay-dialog::backdrop {
+  background-color: rgba(32, 40, 42, 0.8);
+}
+
+.overlay-dialog h2 > img {
+  width: 24px;
+  height: 24px;
+  margin-right: 9px;
+}
+
+.overlay-dialog > div > button{
+  height: 36px;
+  width: 36px;
+  padding-inline: 10px;
+}
+
+.showtime-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 24px;
+}
+
+.showtime-modal-form > *:not(.showtime-modal-footer) {
+  margin-inline: 22px;
+}
+
+.showtime-modal-form > div:first-child {
+  border-bottom: 1px solid rgba(44, 54, 57, 0.16);
+  padding-bottom: 20px;
+}
+
+.showtime-modal-form label {
+  margin-top: 0;
+}
+
+.showtime-close-btn {
+  width: 36px;
+  height: 36px;
+  padding-left: 10px;
+}
+
+.showtime-alert {
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 10px;
+  padding: 10px 16px 10px 18px;
+  border-radius: 10px;
+  border-left: 3px solid rgba(138, 75, 60, 1);
+  color: rgba(94, 46, 36, 1);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.showtime-alert p {
+  margin: 0;
+}
+
+.showtime-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 16px;
+}
+
+.showtime-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.showtime-price-input {
+  border: 1px solid rgba(111, 82, 58, 1);
+  background-color: inherit;
+  box-shadow: 0 0 0 3px rgba(162, 123, 92, 0.32);
+}
+
+.showtime-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(78, 91, 91, 1);
+}
+
+.showtime-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 14px 22px;
+  border-top: 1px solid rgba(44, 54, 57, 0.16);
+  background-color: rgba(233, 229, 220, 1);
+}
+
+.showtime-submit-btn {
+  padding-inline: 20px;
+  opacity: 50%;
 }
