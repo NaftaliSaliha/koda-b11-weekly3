@@ -66,13 +66,284 @@
     </div>
   </header>
 
-  <main>
+  <main class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <span class="admin-eyebrow uppercase cascadia-mono">Box Office</span>
+        <strong class="text-cream text-20">CinePop</strong>
+      </div>
+
+      <nav class="admin-nav">
+        <ul>
+          <li>
+            <a href="dashboard.html" class="admin-nav-link">
+              <img src="../../assets/icons/layout.svg" alt="dashboard">
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="movies.html" class="admin-nav-link">
+              <img src="../../assets/icons/film-brown.svg" alt="movies">
+              <span>Movies</span>
+              <span class="admin-count">51</span>
+            </a>
+          </li>
+          <li>
+            <a href="categories.html" class="admin-nav-link">
+              <img src="../../assets/icons/grid.svg" alt="categories">
+              <span>Categories</span>
+              <span class="admin-count">10</span>
+            </a>
+          </li>
+          <li>
+            <a href="studios.html" class="admin-nav-link">
+              <img src="../../assets/icons/television.svg" alt="studios">
+              <span>Studios</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+          <li>
+            <a href="schedules.html" class="admin-nav-link is-active">
+              <img src="../../assets/icons/calendar.svg" alt="schedules">
+              <span>Schedules</span>
+              <span class="admin-count">42</span>
+            </a>
+          </li>
+          <li>
+            <a href="promos.html" class="admin-nav-link">
+              <img src="../../assets/icons/percent.svg" alt="promos">
+              <span>Promos</span>
+              <span class="admin-count">3</span>
+            </a>
+          </li>
+          <li>
+            <a href="bookings.html" class="admin-nav-link">
+              <img src="../../assets/icons/tag-brown.svg" alt="bookings">
+              <span>Bookings</span>
+              <span class="admin-count">4</span>
+            </a>
+          </li>
+          <li>
+            <a href="users.html" class="admin-nav-link">
+              <img src="../../assets/icons/users.svg" alt="users">
+              <span>Users</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="admin-footer-note">
+        <img src="../../assets/icons/shield-brown.svg" alt="admin">
+        <span>Signed in as admin</span>
+      </div>
+    </aside>
+
+    <section class="admin-main">
+      <div class="flex justify-between items-center section-header admin-header">
+        <div>
+          <h1 class="text-cream text-38">Schedules</h1>
+          <span class="text-sage-gray">Plan showtimes across studios. Overlapping slots in the same studio are blocked
+            automatically.</span>
+        </div>
+
+        <button type="button" class="brown-btn px-20">
+          <img src="../../assets/icons/plus.svg" alt="plus">
+          <span>Add schedule</span>
+        </button>
+      </div>
+
+      <div class="schedules-panel">
+        <form class="schedules-filters">
+          <div class="schedules-filter-field">
+            <label for="schedule-movie">Movie</label>
+            <select id="schedule-movie" class="filter-select schedules-select">
+              <option value="">All movies</option>
+            </select>
+          </div>
+
+          <div class="schedules-filter-field">
+            <label for="schedule-studio">Studio</label>
+            <select id="schedule-studio" class="filter-select schedules-select">
+              <option value="">All studios</option>
+            </select>
+          </div>
+
+          <div class="schedules-filter-field">
+            <label for="schedule-period">Period</label>
+            <select id="schedule-period" class="filter-select schedules-select">
+              <option value="upcoming">Upcoming only</option>
+            </select>
+          </div>
+
+          <div class="schedules-filter-field">
+            <label for="schedule-date">Exact date</label>
+            <input id="schedule-date" type="date" class="filter-select schedules-select">
+          </div>
+
+          <button type="reset" class="schedules-clear-btn">
+            <img src="../../assets/icons/repeat-black.svg" alt="clear">
+            <span>Clear</span>
+          </button>
+        </form>
+
+        <div class="schedules-table-wrap">
+          <table class="schedules-table">
+            <thead>
+              <tr>
+                <th>Movie</th>
+                <th>When</th>
+                <th>Occupancy</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <img src="../../assets/images/wildwood.png" alt="Wildwood" class="schedule-thumb">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Wildwood</strong>
+                      <span class="text-slate">Studio 1 - Popcorn Hall · 2h 12m</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-cell-stack">
+                    <strong class="text-charcoal">Today · 18:00</strong>
+                    <span class="text-slate">Thu, 17 Dec 2026 · Rp 55.000</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="occupancy-cell">
+                    <div class="occupancy-top">
+                      <div class="occupancy-bar">
+                        <div class="occupancy-fill occupancy-fill-0"></div>
+                      </div>
+                      <span class="occupancy-ratio">0/96</span>
+                    </div>
+                    <span class="text-slate">96 seats left</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-actions">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <img src="../../assets/images/steps.png" alt="Steps" class="schedule-thumb">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Steps</strong>
+                      <span class="text-slate">Studio 1 - Popcorn Hall · 1h 47m</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-cell-stack">
+                    <strong class="text-charcoal">Today · 21:00</strong>
+                    <span class="text-slate">Thu, 17 Dec 2026 · Rp 55.000</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="occupancy-cell">
+                    <div class="occupancy-top">
+                      <div class="occupancy-bar">
+                        <div class="occupancy-fill occupancy-fill-0"></div>
+                      </div>
+                      <span class="occupancy-ratio">0/96</span>
+                    </div>
+                    <span class="text-slate">96 seats left</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-actions">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <img src="../../assets/images/recep.png" alt="Recep Ivedik 8" class="schedule-thumb">
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Recep Ivedik 8 - Part 1: On Tab</strong>
+                      <span class="text-slate">Studio 2 - Velvet Room · 1h 28m</span>
+                    </div>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-cell-stack">
+                    <strong class="text-charcoal">Today · 19:30</strong>
+                    <span class="text-slate">Thu, 17 Dec 2026 · Rp 50.000</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="occupancy-cell">
+                    <div class="occupancy-top">
+                      <div class="occupancy-bar">
+                        <div class="occupancy-fill occupancy-fill-0"></div>
+                      </div>
+                      <span class="occupancy-ratio">0/60</span>
+                    </div>
+                    <span class="text-slate">60 seats left</span>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-actions">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <nav class="pagination-bar">
+        <button type="button" class="page-btn">
+          <img src="../../assets/icons/arrow-left-brown.svg" alt="arrow-left">
+        </button>
+        <button type="button" class="page-btn is-active">1</button>
+        <button type="button" class="page-btn">2</button>
+        <button type="button" class="page-btn">3</button>
+        <button type="button" class="page-btn">4</button>
+        <button type="button" class="page-btn">
+          <img src="../../assets/icons/arrow-right-black.svg" alt="arrow-right">
+        </button>
+      </nav>
+    </section>
   </main>
 
   <footer>
     <div>
       <div>
-        <a href="#" class="brand flex items-center">
+        <a href="../public/index.html" class="brand flex items-center">
           <div class="logo">
             <img src="../../assets/icons/film-black.svg" alt="film">
           </div>
@@ -85,7 +356,7 @@
         <h2 class="uppercase text-beige text-xs">Explore</h2>
         <ul>
           <li><a href="index.html">Now Showing</a></li>
-          <li><a href="all-movies.html">Browse all movies</a></li>
+          <li><a href="../public/all-movies.html">Browse all movies</a></li>
           <li><a href="#">Admin dashboard</a></li>
           <li><a href="#">Bookings</a></li>
           <li><a href="#">Profile</a></li>
