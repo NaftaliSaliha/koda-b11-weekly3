@@ -34,7 +34,7 @@
       <div class="nav-menu">
         <ul>
           <li>
-            <a href="#">
+            <a href="../public/index.html">
               <img src="../../assets/icons/film-brown.svg" alt="film">
               Now Showing
             </a>
@@ -97,13 +97,13 @@
           </li>
           <li>
             <a href="studios.html" class="admin-nav-link">
-              <img src="../../assets/icons/television.svg" alt="studios">
+              <img src="../../assets/icons/television-brown.svg" alt="studios">
               <span>Studios</span>
               <span class="admin-count">2</span>
             </a>
           </li>
           <li>
-            <a href="schedules.html" class="admin-nav-link">
+            <a href="showtimes.html" class="admin-nav-link">
               <img src="../../assets/icons/calendar-brown.svg" alt="schedules">
               <span>Schedules</span>
               <span class="admin-count">42</span>
@@ -155,10 +155,8 @@
       <div class="schedules-panel">
         <form class="schedules-filters">
           <div class="schedules-filter-field">
-            <label for="schedule-movie">Movie</label>
-            <select id="schedule-movie" class="filter-select">
-              <option value="">All movies</option>
-            </select>
+            <h2 class="text-charcoal">All categories</h2>
+            <span class="text-slate">10 categories</span>
           </div>
         </form>
 
@@ -512,6 +510,34 @@
       <span class="text-dark-gray">&copy; 2026 CinePop.</span>
     </div>
   </footer>
+
+  <dialog id="add-schedule" class="overlay-dialog">
+    <form method="dialog" class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/grid-black.svg" alt="grid">
+          <span>Add category</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <div class="showtime-field">
+        <label for="category-name">Name</label>
+        <input id="category-name" name="category-name" type="text" class="showtime-price-input"
+          placeholder="e.g. Documentary">
+      </div>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn">Cancel</button>
+        <button type="submit" class="brown-btn showtime-submit-btn">
+          <img src="../../assets/icons/save.svg" alt="">
+          <span>Add category</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
 </body>
 
 </html>
