@@ -178,6 +178,12 @@
   border-color: rgba(162, 123, 92, 0.44);
 }
 
+.pale-green-pill {
+  background-color: rgba(63, 78, 79, 1);
+  color: rgba(220, 215, 201, 1);
+  border: none;
+}
+
 .dark-green-pill {
   background-color: rgba(44, 54, 57, 1);
   color: rgba(220, 215, 201, 1);
