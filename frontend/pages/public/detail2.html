@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Spider-Man: Brand New Day</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="index.html" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="nav-menu">
+        <ul>
+          <li class="active-btn">
+            <a href="index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li>
+            <a href="../auth/login.html">
+              <img src="../../assets/icons/sign-in.svg" alt="log-in">
+              Log in
+            </a>
+          </li>
+          <li class="brown-btn">
+            <a href="../auth/register.html">
+              <img src="../../assets/icons/user-plus-black.svg" alt="sign-up">
+              Sign up
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mt-40">
+    <section class="movie-detail-hero flex">
+      <div class="movie-detail-poster">
+        <div class="poster-wrapper">
+          <img src="../../assets/images/spider-man.png" alt="spider-man" class="movie-poster-img">
+          <span class="rating-badge right-12">PG-13</span>
+        </div>
+      </div>
+
+      <div class="movie-detail-info flex-1">
+        <a href="index.html" class="back-link text-sage-gray">
+          <img src="../../assets/icons/arrow-left-brown.svg" alt="back">
+          <span>Now Showing</span>
+        </a>
+
+        <div class="genre-list">
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/chip.svg" alt="sci-fi">
+            <span>Sci-Fi</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/thunder.svg" alt="action">
+            <span>Action</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/compass.svg" alt="adventure">
+            <span>Adventure</span>
+          </div>
+        </div>
+
+        <h1 class="text-cream movie-detail-title">Spider-Man: Brand New Day</h1>
+
+        <div class="genre-list">
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/star.svg" alt="rated">
+            <span>Rated PG-13</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/clock-brown.svg" alt="duration">
+            <span>2h 25m</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/calendar-brown.svg" alt="showtime">
+            <span>0 upcoming showtime</span>
+          </div>
+        </div>
+
+        <p class="text-sage-gray movie-detail-synopsis">
+          Fighting crime full-time as Spider-Man in a world that doesn't remember
+          him-and the pressure of seeing his old friends move on without him-sparks
+          a change in Peter Parker he may not have the power to control. But that
+          transformation might also be the only thing that can stop a shocking new
+          threat to the city and those he loves - a powerful villain no one can even
+          see.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-12">
+          <a href="all-movies.html" class="brown-btn px-20">
+            <img src="../../assets/icons/film-black.svg" alt="calendar">
+            <span>Browse movies</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="showtimes" class="movie-detail-section">
+      <div class="flex justify-between items-center section-header">
+        <div>
+          <h2 class="text-cream text-38">Showtimes</h2>
+          <span class="text-sage-gray">Upcoming screenings for this film.</span>
+        </div>
+      </div>
+
+      <div class="showtimes-box bg-cream empty-showtimes">
+        <div class="empty-showtimes-icon">
+          <img src="../../assets/icons/calendar-black.svg" alt="calendar">
+        </div>
+        <h3 class="text-charcoal text-20">No upcoming showtimes</h3>
+        <span class="text-slate empty-showtimes-text">This movie has no scheduled screenings right now. Check back soon
+          or explore another film.</span>
+        <div class="flex flex-wrap items-center gap-12">
+          <a href="all-movies.html" class="brown-btn px-20">
+            <img src="../../assets/icons/film-black.svg" alt="calendar">
+            <span>Browse movies</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="movie-detail-section">
+      <div class="section-header">
+        <h2 class="text-cream text-38">More on the marquee</h2>
+        <span class="text-sage-gray">Other films playing at the palace.</span>
+      </div>
+
+      <div class="marquee-grid">
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/infinity-war.png" alt="Avengers: Infinity War" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <strong class="text-cream">Avengers: Infinity War</strong>
+              <span class="text-sage-gray">2h 29m · PG-13 · From Rp 55.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/avengers.png" alt="The Avengers" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <strong class="text-cream">The Avengers</strong>
+              <span class="text-sage-gray">2h 23m · PG-13 · From Rp 50.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/f4.png" alt="The Fantastic 4: First Steps" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <strong class="text-cream">The Fantastic 4: First Steps</strong>
+              <span class="text-sage-gray">1h 55m · PG-13 · From Rp 50.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/endgame.png" alt="Avengers: Endgame" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <strong class="text-cream">Avengers: Endgame</strong>
+              <span class="text-sage-gray">3h 1m · PG-13 · No showtimes</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="#" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="all-movies.html">Browse all movies</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="../admin/showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+</body>
+
+</html>

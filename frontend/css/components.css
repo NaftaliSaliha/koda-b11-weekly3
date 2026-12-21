@@ -1011,7 +1011,6 @@ dialog{
 }
 
 .movie-detail-synopsis {
-  max-width: 560px;
   margin: 4px 0 8px;
   font-size: 14px;
   line-height: 1.6;
@@ -1083,4 +1082,34 @@ dialog{
   align-items: center;
   gap: 4px;
   font-weight: 600;
+}
+
+.empty-showtimes {
+  align-items: center;
+  text-align: center;
+  padding-block: 44px;
+  gap: 10px;
+}
+
+.empty-showtimes-icon {
+  background-color: rgba(162, 123, 92, 1);
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.empty-showtimes-icon img {
+  width: 30px;
+  height: 30px;
+}
+
+.empty-showtimes-text {
+  max-width: 380px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 8px;
 }
