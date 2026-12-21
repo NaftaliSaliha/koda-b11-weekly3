@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Login page for CinePop">
-  <title>Login</title>
+  <title>Studios</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -242,7 +242,7 @@
                 </td>
                 <td>
                   <div class="schedule-actions">
-                    <button type="button" class="action-btn action-edit-btn">
+                    <button type="button" class="action-btn action-edit-btn" commandfor="edit-studio" command="show-modal">
                       <img src="../../assets/icons/pencil.svg" alt="edit">
                       <span>Edit</span>
                     </button>
@@ -313,15 +313,259 @@
           placeholder="e.g. Studio 3 - Rooftop">
       </div>
 
+      <div class="studio-grid">
+        <div class="showtime-field">
+          <label for="studio-row">Rows</label>
+          <input id="studio-row" name="studio-row" type="number" value="8">
+        </div>
+
+        <div class="showtime-field">
+          <label for="seat-row">Seats per row</label>
+          <input id="seat-row" name="seat-row" type="number" value="10">
+        </div>
+
+        <div class="showtime-field">
+          <label for="studio-aisle">Aisle after seat #</label>
+          <input id="studio-aisle" name="studio-aisle" type="number" value="0">
+          <span class="text-slate text-xs">0 = no aisle</span>
+        </div>
+      </div>
+
+      <div class="seat-grid">
+        <span>Seat layout preview</span>
+        <div class="studio-seat">
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">A</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">B</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">C</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">D</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">E</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">F</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+        </div>
+      </div>
+
+      <span class="text-slate text-xs">8 rows × 10 seats = 80 seats total · no aisle</span>
+
       <div class="showtime-modal-footer">
         <button type="submit" class="action-btn action-edit-btn">Cancel</button>
-        <button type="submit" class="brown-btn showtime-submit-btn bg-brown">
+        <button type="submit" class="brown-btn showtime-submit-btn bg-brown" form="add-studio">
           <img src="../../assets/icons/save.svg" alt="save">
           <span>Add studio</span>
         </button>
       </div>
     </form>
   </dialog>
+
+  <dialog id="edit-studio" class="overlay-dialog">
+    <form method="dialog" class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/television-black.svg" alt="grid">
+          <span>Edit studio</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <div class="showtime-field">
+        <label for="studio-name">Studio name</label>
+        <input id="studio-name" name="studio-name" type="text" class="showtime-price-input"
+          value="Studio 2 - Velvet Room">
+      </div>
+
+      <div class="studio-grid">
+        <div class="showtime-field">
+          <label for="studio-row">Rows</label>
+          <input id="studio-row" name="studio-row" type="number" value="6">
+        </div>
+
+        <div class="showtime-field">
+          <label for="seat-row">Seats per row</label>
+          <input id="seat-row" name="seat-row" type="number" value="10">
+        </div>
+
+        <div class="showtime-field">
+          <label for="studio-aisle">Aisle after seat #</label>
+          <input id="studio-aisle" name="studio-aisle" type="number" value="5">
+          <span class="text-slate text-xs">0 = no aisle</span>
+        </div>
+      </div>
+
+      <div class="seat-grid">
+        <span>Seat layout preview</span>
+        <div class="studio-seat">
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">A</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <span class="seat-aisle"></span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">B</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <span class="seat-aisle"></span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">C</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <span class="seat-aisle"></span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">D</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <span class="seat-aisle"></span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">E</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <span class="seat-aisle"></span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">F</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <span class="seat-aisle"></span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+        </div>
+      </div>
+
+      <span class="text-slate text-xs">6 rows &times; 10 seats = 60 seats total · aisle after seat 5</span>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn">Cancel</button>
+        <button type="submit" class="brown-btn showtime-submit-btn bg-brown" form="add-studio">
+          <img src="../../assets/icons/save.svg" alt="save">
+          <span>Add studio</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+  <form action="add-studios.html" id="add-studio"></form>
 </body>
 
 </html>

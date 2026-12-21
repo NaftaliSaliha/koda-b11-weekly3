@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Studios</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <div class="toast-success pill bg-warm-beige">
+    <img src="../../assets/icons/check.svg" alt="success">
+    <span>Studio deleted.</span>
+  </div>
+
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="#" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="nav-menu">
+        <ul>
+          <li>
+            <a href="../public/index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li class="active-btn">
+            <a href="#">
+              <img src="../../assets/icons/layout.svg" alt="log-in">
+              Admin panel
+            </a>
+          </li>
+          <li class="user-menu">
+            <button type="button" class="user-pill">
+              <span class="user-avatar baloo2">A</span>
+              <span class="user-meta">
+                <strong class="user-name">Administrator</strong>
+                <span class="user-role cascadia-mono">ADMIN</span>
+              </span>
+              <img src="../../assets/icons/arrow-down-brown.svg" alt="" class="user-chevron">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <span class="admin-eyebrow uppercase cascadia-mono">Box Office</span>
+        <strong class="text-cream text-20">CinePop</strong>
+      </div>
+
+      <nav class="admin-nav">
+        <ul>
+          <li>
+            <a href="dashboard.html" class="admin-nav-link">
+              <img src="../../assets/icons/layout.svg" alt="dashboard">
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="movies.html" class="admin-nav-link">
+              <img src="../../assets/icons/film-brown.svg" alt="movies">
+              <span>Movies</span>
+              <span class="admin-count">51</span>
+            </a>
+          </li>
+          <li>
+            <a href="categories.html" class="admin-nav-link">
+              <img src="../../assets/icons/grid-brown.svg" alt="categories">
+              <span>Categories</span>
+              <span class="admin-count">10</span>
+            </a>
+          </li>
+          <li>
+            <a href="studios.html" class="admin-nav-link is-active">
+              <img src="../../assets/icons/television-black.svg" alt="studios">
+              <span>Studios</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+          <li>
+            <a href="showtimes.html" class="admin-nav-link">
+              <img src="../../assets/icons/calendar-brown.svg" alt="schedules">
+              <span>Schedules</span>
+              <span class="admin-count">42</span>
+            </a>
+          </li>
+          <li>
+            <a href="promos.html" class="admin-nav-link">
+              <img src="../../assets/icons/percent-brown.svg" alt="promos">
+              <span>Promos</span>
+              <span class="admin-count">3</span>
+            </a>
+          </li>
+          <li>
+            <a href="bookings.html" class="admin-nav-link">
+              <img src="../../assets/icons/tag-brown.svg" alt="bookings">
+              <span>Bookings</span>
+              <span class="admin-count">4</span>
+            </a>
+          </li>
+          <li>
+            <a href="users.html" class="admin-nav-link">
+              <img src="../../assets/icons/users-brown.svg" alt="users">
+              <span>Users</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="admin-footer-note">
+        <img src="../../assets/icons/shield-brown.svg" alt="admin">
+        <span>Signed in as admin</span>
+      </div>
+    </aside>
+
+    <section class="admin-main">
+      <div class="flex justify-between items-center section-header admin-header">
+        <div>
+          <h1 class="text-cream text-38">Studios</h1>
+          <span class="text-sage-gray">Set up screens and their seat layouts. Customers pick seats from these
+            maps.</span>
+        </div>
+
+        <button type="button" class="brown-btn px-20 mt-40" commandfor="add-schedule" command="show-modal">
+          <img src="../../assets/icons/plus.svg" alt="plus">
+          <span>Add studio</span>
+        </button>
+      </div>
+
+      <div class="schedules-panel">
+        <div class="schedules-filters">
+          <div class="schedules-filter-field">
+            <h2 class="text-charcoal">All studios</h2>
+            <span class="text-slate">2 screens configured</span>
+          </div>
+        </div>
+
+        <div class="schedules-table-wrap">
+          <table class="schedules-table">
+            <thead>
+              <tr>
+                <th>Studio</th>
+                <th>Capacity</th>
+                <th>Showtimes</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Studio 1 - Popcorn Hall</strong>
+                      <span class="text-slate">8 rows × 12 seats · aisle after seat 6</span>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <data>
+                      <div class="pill brown-fill-pill">
+                        <span class="text-charcoal">96 seats</span>
+                      </div>
+                    </data>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <data>
+                      <div class="pill brown-fill-pill">
+                        <span>22 upcoming</span>
+                      </div>
+                    </data>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-actions">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-cell-stack">
+                      <strong class="text-charcoal">Studio 2 - Velvet Room</strong>
+                      <span class="text-slate">6 rows × 10 seats · aisle after seat 5</span>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <data>
+                      <div class="pill brown-fill-pill">
+                        <span class="text-charcoal">60 seats</span>
+                      </div>
+                    </data>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-movie-cell">
+                    <data>
+                      <div class="pill brown-fill-pill">
+                        <span>16 upcoming</span>
+                      </div>
+                    </data>
+                  </div>
+                </td>
+                <td>
+                  <div class="schedule-actions">
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="../public/index.html" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="../public/all-movies.html">Browse all movies</a></li>
+          <li><a href="#">Admin dashboard</a></li>
+          <li><a href="#">Bookings</a></li>
+          <li><a href="#">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+
+  <dialog id="add-schedule" class="overlay-dialog">
+    <form method="dialog" class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/television-black.svg" alt="grid">
+          <span>Add studio</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <div class="showtime-field">
+        <label for="studio-name">Studio name</label>
+        <input id="studio-name" name="studio-name" type="text" class="showtime-price-input"
+          placeholder="e.g. Studio 3 - Rooftop">
+      </div>
+
+      <div class="studio-grid">
+        <div class="showtime-field">
+          <label for="studio-row">Rows</label>
+          <input id="studio-row" name="studio-row" type="number" value="8">
+        </div>
+
+        <div class="showtime-field">
+          <label for="seat-row">Seats per row</label>
+          <input id="seat-row" name="seat-row" type="number" value="10">
+        </div>
+
+        <div class="showtime-field">
+          <label for="studio-aisle">Aisle after seat #</label>
+          <input id="studio-aisle" name="studio-aisle" type="number" value="0">
+          <span class="text-slate text-xs">0 = no aisle</span>
+        </div>
+      </div>
+
+      <div class="seat-grid">
+        <span>Seat layout preview</span>
+        <div class="studio-seat">
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">A</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">B</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">C</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">D</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">E</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+          <div class="seat-row">
+            <span class="seat-row-label text-slate">F</span>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+            <div class="seat-btn is-selected"></div>
+          </div>
+        </div>
+      </div>
+
+      <span class="text-slate text-xs">8 rows × 10 seats = 80 seats total · no aisle</span>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn">Cancel</button>
+        <button type="submit" class="brown-btn showtime-submit-btn bg-brown" form="add-studio">
+          <img src="../../assets/icons/save.svg" alt="save">
+          <span>Add studio</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+  <form action="add-studios.html" id="add-studio"></form>
+</body>
+
+</html>

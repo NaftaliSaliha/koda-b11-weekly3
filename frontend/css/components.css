@@ -1286,3 +1286,25 @@ dialog{
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 15px 14px;
 }
+
+/* STUDIO SEAT */
+.studio-seat{
+  background-color: rgba(201, 194, 179, 1);
+  border: 1px dashed rgba(44, 54, 57, 0.28);
+  padding-block: 15px;
+}
+
+.studio-seat .seat-btn {
+  width: 24px;
+  height: 24px;
+  border: 1px solid rgba(111, 82, 58, 1);
+}
+
+.studio-seat .seat-row {
+  justify-content: center;
+  gap: 4px;
+}
+
+.studio-seat .seat-row:not(:last-child) {
+  margin-bottom: 5px;
+}
