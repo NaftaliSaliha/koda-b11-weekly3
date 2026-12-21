@@ -163,6 +163,10 @@
   background-color: rgba(61, 86, 70, 1);
 }
 
+.bg-dark-green {
+  background-color: rgba(44, 54, 57, 1);
+}
+
 /* RADIUS */
 .rounded-l-28 {
   border-radius: 28px 0 0 28px;
@@ -284,4 +288,8 @@
 
 .w-7 {
   width: 7%;
+}
+
+.w-460 {
+  width: 460px;
 }

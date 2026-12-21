@@ -146,7 +146,7 @@
           <span class="text-sage-gray">Genres and collections customers can filter by on the home page.</span>
         </div>
 
-        <button type="button" class="brown-btn px-20 mt-40" commandfor="add-schedule" command="show-modal">
+        <button type="button" class="brown-btn px-20 mt-40" commandfor="add-category" command="show-modal">
           <img src="../../assets/icons/plus.svg" alt="plus">
           <span>Add category</span>
         </button>
@@ -551,7 +551,7 @@
     </div>
   </footer>
 
-  <dialog id="add-schedule" class="overlay-dialog">
+  <dialog id="add-category" class="overlay-dialog w-460">
     <form method="dialog" class="showtime-modal-form">
       <div class="flex justify-between items-center">
         <h2 class="text-charcoal flex items-center">
@@ -569,6 +569,115 @@
           placeholder="e.g. Documentary">
       </div>
 
+      <div class="showtime-field">
+        <label for="category-name">Preview</label>
+        <div class="preview">
+          <div class="pill bg-beige">
+            <img src="../../assets/icons/tag-black.svg" alt="tag">
+            <span>Category Name</span>
+          </div>
+          <div>
+            <span class="text-slate">How this category looks on movie cards and filters.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="showtime-field">
+        <label for="category-name">Icon</label>
+        <div class="icon-category">
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/thunder.svg" alt="thunder">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/smile.svg" alt="smile">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/love.svg" alt="love">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/compass.svg" alt="compass">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/moon.svg" alt="moon">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/star.svg" alt="star">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/eye.svg" alt="eye">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/map.svg" alt="map">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/home.svg" alt="home">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/cloud.svg" alt="cloud">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/music.svg" alt="music">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/book.svg" alt="book">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/search-black.svg" alt="search">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/medal.svg" alt="medal">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/feather.svg" alt="feather">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/chip.svg" alt="chip">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/camera.svg" alt="camera">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/clock-black.svg" alt="clock">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/headset.svg" alt="headset">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/pulse.svg" alt="pulse">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/anchor.svg" alt="anchor">
+          </button>
+          <button class="flex items-center justify-center" form="add2-category">
+            <img src="../../assets/icons/sun-black.svg" alt="sun">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/bullseye.svg" alt="bullseye">
+          </button>
+        </div>
+      </div>
+
+      <div class="showtime-field">
+        <label for="category-name">Color</label>
+        <div class="color-category">
+          <div>
+            <button class="bg-beige"></button>
+          </div>
+          <button class="bg-ivory"></button>
+          <button class="bg-pale-sage"></button>
+          <button class="bg-light-sand"></button>
+          <button class="bg-soft-sage"></button>
+          <button class="bg-rose"></button>
+          <button class="bg-mist"></button>
+          <button class="bg-tan"></button>
+          <button class="bg-warm-beige"></button>
+          <button class="bg-cream"></button>
+        </div>
+      </div>
+
       <div class="showtime-modal-footer">
         <button type="submit" class="action-btn action-edit-btn">Cancel</button>
         <button type="submit" class="brown-btn showtime-submit-btn bg-brown">
@@ -578,6 +687,8 @@
       </div>
     </form>
   </dialog>
+
+  <form action="add-categories.html" id="add2-category"></form>
 </body>
 
 </html>

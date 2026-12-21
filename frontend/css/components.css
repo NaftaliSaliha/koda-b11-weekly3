@@ -1308,3 +1308,55 @@ dialog{
 .studio-seat .seat-row:not(:last-child) {
   margin-bottom: 5px;
 }
+
+/* CATEGORY */
+.preview {
+  display: flex;
+  background-color: rgba(201, 194, 179, 1);
+  border-radius: 14px;
+  padding: 17px 12px;
+  gap: 14px;
+}
+
+.icon-category {
+  background-color: rgba(233, 229, 220, 1);
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: repeat(8, auto);
+  justify-content: space-evenly;
+  row-gap: 14px;
+  padding-block: 10px;
+}
+
+.icon-category img {
+  width: 18px;
+  height: 18px;
+}
+
+.icon-category > * {
+  width: 38px;
+  height: 38px;
+  background-color: rgba(201, 194, 179, 1);
+  border-radius: 10px;
+  border: none;
+}
+
+.color-category {
+  display: grid;
+  grid-template-columns: repeat(9, auto);
+  row-gap: 8px;
+}
+
+.color-category button {
+  width: 34px;
+  height: 34px;
+  border: 2px solid rgba(44, 54, 57, 0.2);
+  border-radius: 10px;
+}
+
+.color-category > div:first-child {
+  border: 2px solid rgba(44, 54, 57, 1);
+  border-radius: 12px;
+  width: fit-content;
+  padding: 2px 2px 0 2px;
+}
