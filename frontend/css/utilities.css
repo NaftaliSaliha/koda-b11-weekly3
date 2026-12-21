@@ -86,6 +86,10 @@
   color: rgba(162, 123, 92, 1);
 }
 
+.text-light-gray {
+  color: rgba(111, 123, 121, 1);
+}
+
 .text-brown {
   color: rgba(111, 82, 58, 1);
 }
@@ -168,9 +172,25 @@
   border-radius: 0 28px 28px 0;
 }
 
+.rounded-10 {
+  border-radius: 10px;
+}
+
+.rounded-999 {
+  border-radius: 999px;
+}
+
 /* BORDER */
 .border-charcoal{
   border: 1px solid rgba(44, 54, 57, 0.22);
+}
+
+.border-green{
+  border-left: 3px solid rgba(61, 86, 70, 1);
+}
+
+.border-dashed-charcoal {
+  border: 1px dashed rgba(44, 54, 57, 0.32);
 }
 
 /* OPACITY */

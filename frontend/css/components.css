@@ -208,6 +208,12 @@
   border: none;
 }
 
+.light-sand-pill {
+  background-color: rgba(201, 194, 179, 1);
+  color: rgba(78, 91, 91, 1);
+  border: none;
+}
+
 /* DECORATION */
 .brown-border {
   position: absolute;
@@ -1112,4 +1118,171 @@ dialog{
   font-size: 14px;
   line-height: 1.5;
   margin-bottom: 8px;
+}
+
+/* SEAT SELECTION COMPONENTS */
+.seat-summary-card {
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.seat-poster-thumb {
+  width: 86px;
+  height: 128px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.seat-summary-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.studio-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: rgba(78, 91, 91, 1);
+}
+
+.seat-map {
+  background-color: rgba(32, 40, 42, 1);
+  border: 1px solid rgba(220, 215, 201, 0.14);
+  border-radius: 20px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 12px 28px rgba(32, 40, 42, 0.26);
+}
+
+.seat-av-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.seat-av {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.seat-av-item {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px 5px 3px 3px;
+  border: 1px solid rgba(220, 215, 201, 0.25);
+}
+
+.seat-av-item.is-available {
+  background-color: rgba(63, 78, 79, 1);
+}
+
+.seat-av-item.is-selected {
+  background-color: rgba(162, 123, 92, 1);
+  border-color: rgba(162, 123, 92, 1);
+}
+
+.seat-av-item.is-taken {
+  background-color: inherit;
+  border-style: dashed;
+}
+
+.seat-screen-wrap {
+  width: 100%;
+  max-width: 540px;
+  display: flex;
+  justify-content: center;
+}
+
+.seat-screen {
+  width: 100%;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: rgba(44, 54, 57, 1);
+  background: linear-gradient(to bottom, rgba(220, 215, 201, 1), rgba(201, 194, 179, 1));
+  border-radius: 255px 255px 15px 15px;
+}
+
+.seat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.seat-row-label {
+  width: 18px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.seat-aisle {
+  width: 26px;
+}
+
+.seat-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px 9px 5px 5px;
+  border: 1px solid rgba(220, 215, 201, 0.2);
+  background-color: rgba(63, 78, 79, 0.72);
+  color: rgba(220, 215, 201, 0.85);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.seat-btn.is-selected {
+  background-color: rgba(162, 123, 92, 1);
+  border-color: rgba(162, 123, 92, 1);
+  color: rgba(32, 40, 42, 1);
+}
+
+.seat-btn.is-taken {
+  background-color: inherit;
+  border-style: dashed;
+  color: rgba(220, 215, 201, 0.32);
+}
+
+.seat-hint {
+  margin: 0;
+  text-align: center;
+}
+
+.order-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed rgba(44, 54, 57, 0.25);
+}
+
+.order-total-row {
+  padding-top: 10px;
+  border-top: 1px solid rgba(44, 54, 57, 0.16);
+}
+
+.order-apply-btn {
+  padding-block: 10px;
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px 14px;
 }

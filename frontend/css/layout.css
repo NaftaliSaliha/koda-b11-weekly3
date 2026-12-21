@@ -339,3 +339,24 @@ footer > div:last-child {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
+
+/* SEAT SELECTION */
+.seat-page-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  align-items: start;
+  gap: 24px;
+  margin-bottom: 100px;
+}
+
+.seat-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.order-sidebar {
+  position: sticky;
+  top: 24px;
+}

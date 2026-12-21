@@ -40,3 +40,7 @@ button{
 strong{
   font-family: 'Baloo 2', sans-serif;
 }
+
+dialog::-webkit-scrollbar {
+  display: none;
+}
