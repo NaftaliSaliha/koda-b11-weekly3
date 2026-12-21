@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Login page for CinePop">
-  <title>Login</title>
+  <title>Movies</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -85,7 +85,7 @@
             <a href="movies.html" class="admin-nav-link is-active">
               <img src="../../assets/icons/film-black.svg" alt="movies">
               <span>Movies</span>
-              <span class="admin-count">51</span>
+              <span class="admin-count">50</span>
             </a>
           </li>
           <li>
@@ -714,7 +714,87 @@
                 </td>
                 <td>
                   <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
 
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/godfather.png" alt="godfather" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">The Godfather</strong>
+                        <span class="text-slate">R · 2h 55m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-light-sand">
+                        <img src="../../assets/icons/feather.svg" alt="feather">
+                        <span>Drama</span>
+                      </div>
+                      <div class="pill bg-soft-sage">
+                        <img src="../../assets/icons/shield-black.svg" alt="shield">
+                        <span>Crime</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
           </table>
         </div>
 
@@ -724,7 +804,9 @@
           </button>
           <button type="button" class="page-btn is-active">1</button>
           <button type="button" class="page-btn border-charcoal text-charcoal">2</button>
-          <button type="button" class="page-btn border-charcoal text-charcoal">3</button>
+          <form action="movies3.html">
+            <button type="submit" class="page-btn border-charcoal text-charcoal">3</button>
+          </form>
           <button type="submit" class="page-btn border-charcoal text-charcoal">4</button>
           <button type="submit" class="page-btn border-charcoal text-charcoal">5</button>
           <button type="button" class="page-btn border-charcoal text-charcoal">
