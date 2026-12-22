@@ -167,6 +167,38 @@
   background-color: rgba(44, 54, 57, 1);
 }
 
+.bg-sunset-g {
+  background: linear-gradient(to bottom right, rgba(255, 138, 61, 1), rgba(255, 77, 109, 1))
+}
+
+.bg-ocean-g {
+  background: linear-gradient(to bottom right, rgba(62, 139, 255, 1), rgba(22, 199, 182, 1))
+}
+
+.bg-grape-g {
+  background: linear-gradient(to bottom right, rgba(124, 92, 252, 1), rgba(255, 77, 109, 1))
+}
+
+.bg-candy-g {
+  background: linear-gradient(to bottom right, rgba(255, 122, 162, 1), rgba(255, 197, 49, 1))
+}
+
+.bg-forest-g {
+  background: linear-gradient(to bottom right, rgba(35, 168, 98, 1), rgba(22, 199, 182, 1))
+}
+
+.bg-midnight-g {
+  background: linear-gradient(to bottom right, rgba(36, 23, 54, 1), rgba(124, 92, 252, 1))
+}
+
+.bg-ember-g {
+  background: linear-gradient(to bottom right, rgba(229, 72, 77, 1), rgba(255, 138, 61, 1))
+}
+
+.bg-sky-g {
+  background: linear-gradient(to bottom right, rgba(62, 139, 255, 1), rgba(124, 92, 252, 1))
+}
+
 /* RADIUS */
 .rounded-l-28 {
   border-radius: 28px 0 0 28px;
@@ -292,4 +324,8 @@
 
 .w-460 {
   width: 460px;
+}
+
+.w-880 {
+  width: 880px;
 }

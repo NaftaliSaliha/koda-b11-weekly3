@@ -363,6 +363,38 @@ input[type="password"]:not(input[name="confirm-password"]) {
   background-color: rgba(233, 229, 220, 1);
 }
 
+textarea {
+  background-color: rgba(233, 229, 220, 1);
+  border-radius: 10px;
+  height: 96px;
+  border: 1px solid rgba(44, 54, 57, 0.22);
+}
+
+textarea::placeholder {
+  padding: 12px 14px;
+}
+
+input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  vertical-align: bottom;
+  border: 1px solid #E0E0E0;
+}
+
+input[type="file"] {
+  background-color: rgba(201, 194, 179, 1);
+  width: fit-content;
+  border-radius: 999px;
+}
+
+input[type="file"]::file-selector-button {
+  background-color: rgba(162, 123, 92, 1);
+  color: rgba(32, 40, 42, 1);
+  border-radius: 999px;
+  border: none;
+  padding: 7px 12px;
+}
+
 /* BOX */
 .box-black-transparant {
   background-color: rgba(220, 215, 201, 0.06);
@@ -874,7 +906,7 @@ dialog{
 
 .overlay-dialog {
   width: 100%;
-  max-width: 560px;
+  width: 560px;
   background-color: rgba(220, 215, 201, 1);
   border-radius: 28px;
   box-shadow: 0 16px 36px rgba(32, 40, 42, 0.3);
@@ -1321,11 +1353,12 @@ dialog{
 .icon-category {
   background-color: rgba(233, 229, 220, 1);
   border-radius: 14px;
-  display: grid;
-  grid-template-columns: repeat(8, auto);
-  justify-content: space-evenly;
   row-gap: 14px;
   padding-block: 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .icon-category img {
@@ -1341,12 +1374,6 @@ dialog{
   border: none;
 }
 
-.color-category {
-  display: grid;
-  grid-template-columns: repeat(9, auto);
-  row-gap: 8px;
-}
-
 .color-category button {
   width: 34px;
   height: 34px;
@@ -1359,4 +1386,36 @@ dialog{
   border-radius: 12px;
   width: fit-content;
   padding: 2px 2px 0 2px;
+}
+
+.movie-preview {
+  padding: 12px;
+}
+
+.movie-preview > div:first-child {
+  background: linear-gradient(to bottom, rgba(255, 138, 61, 1), rgba(255, 77, 109, 1));
+  height: 102px;
+  width: 68px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.movie-preview > div:first-child > img {
+  height: 32px;
+  width: 32px;
+}
+
+.movie-icon {
+  gap: 8px;
+  justify-content: left;
+  padding-left: 8px;
+}
+
+.brown-rect {
+  width: 17px;
+  height: 17px;
+  background-color: rgba(111, 82, 58, 1);
+  border-radius: 2.5px;
 }

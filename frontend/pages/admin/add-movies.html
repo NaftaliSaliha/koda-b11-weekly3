@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Movies</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <div class="toast-success pill bg-warm-beige">
+    <img src="../../assets/icons/check.svg" alt="success">
+    <span>Movie added to catalog.</span>
+  </div>
+
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="#" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="nav-menu">
+        <ul>
+          <li>
+            <a href="../public/index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li class="active-btn">
+            <a href="#">
+              <img src="../../assets/icons/layout.svg" alt="log-in">
+              Admin panel
+            </a>
+          </li>
+          <li class="user-menu">
+            <button type="button" class="user-pill">
+              <span class="user-avatar baloo2">A</span>
+              <span class="user-meta">
+                <strong class="user-name">Administrator</strong>
+                <span class="user-role cascadia-mono">ADMIN</span>
+              </span>
+              <img src="../../assets/icons/arrow-down-brown.svg" alt="" class="user-chevron">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <span class="admin-eyebrow uppercase cascadia-mono">Box Office</span>
+        <strong class="text-cream text-20">CinePop</strong>
+      </div>
+
+      <nav class="admin-nav">
+        <ul>
+          <li>
+            <a href="dashboard.html" class="admin-nav-link">
+              <img src="../../assets/icons/layout.svg" alt="dashboard">
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="movies.html" class="admin-nav-link is-active">
+              <img src="../../assets/icons/film-black.svg" alt="movies">
+              <span>Movies</span>
+              <span class="admin-count">51</span>
+            </a>
+          </li>
+          <li>
+            <a href="categories.html" class="admin-nav-link">
+              <img src="../../assets/icons/grid-brown.svg" alt="categories">
+              <span>Categories</span>
+              <span class="admin-count">10</span>
+            </a>
+          </li>
+          <li>
+            <a href="studios.html" class="admin-nav-link">
+              <img src="../../assets/icons/television-brown.svg" alt="studios">
+              <span>Studios</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+          <li>
+            <a href="showtimes.html" class="admin-nav-link">
+              <img src="../../assets/icons/calendar-brown.svg" alt="schedules">
+              <span>Schedules</span>
+              <span class="admin-count">42</span>
+            </a>
+          </li>
+          <li>
+            <a href="promos.html" class="admin-nav-link">
+              <img src="../../assets/icons/percent-brown.svg" alt="promos">
+              <span>Promos</span>
+              <span class="admin-count">3</span>
+            </a>
+          </li>
+          <li>
+            <a href="bookings.html" class="admin-nav-link">
+              <img src="../../assets/icons/tag-brown.svg" alt="bookings">
+              <span>Bookings</span>
+              <span class="admin-count">4</span>
+            </a>
+          </li>
+          <li>
+            <a href="users.html" class="admin-nav-link">
+              <img src="../../assets/icons/users-brown.svg" alt="users">
+              <span>Users</span>
+              <span class="admin-count">2</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="admin-footer-note">
+        <img src="../../assets/icons/shield-brown.svg" alt="admin">
+        <span>Signed in as admin</span>
+      </div>
+    </aside>
+
+    <section class="admin-main">
+      <div class="flex justify-between items-center section-header admin-header">
+        <div>
+          <h1 class="text-cream text-38">Movies</h1>
+          <span class="text-sage-gray">Add films to the marquee, edit their details, or hide them from customers.</span>
+        </div>
+
+        <button type="button" class="brown-btn px-20 mt-40">
+          <img src="../../assets/icons/plus.svg" alt="plus" commandfor="add-movie" command="show-modal">
+          <span>Add movie</span>
+        </button>
+      </div>
+
+      <div class="schedules-panel">
+        <div class="schedules-filters">
+          <div class="schedules-filter-field">
+            <h2 class="text-charcoal">All movies</h2>
+            <span class="text-slate">51 titles in the catalog</span>
+          </div>
+        </div>
+
+        <div class="schedules-table-wrap">
+          <table class="schedules-table">
+            <thead>
+              <tr>
+                <th>Movie</th>
+                <th>Categories</th>
+                <th>Showtimes</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/jumbo.png" alt="jumbo" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Jumbo</strong>
+                        <span class="text-slate">PG · 1h 40m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-rose">
+                        <img src="../../assets/icons/star.svg" alt="star">
+                        <span>Animation</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill gray-fill-pill">
+                        <span>No showtimes</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/hope.png" alt="Hope" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Hope</strong>
+                        <span class="text-slate">R · 2h 37m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-pale-sage">
+                        <img src="../../assets/icons/chip.svg" alt="chip">
+                        <span>Sci-Fi</span>
+                      </div>
+                      <div class="pill bg-warm-beige">
+                        <img src="../../assets/icons/pulse.svg" alt="pulse">
+                        <span>Thriller</span>
+                      </div>
+                      <div class="pill bg-light-sand">
+                        <span>+1</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill gray-fill-pill">
+                        <span>No showtimes</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/harry-potter.png" alt="harry-potter" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Harry Potter and the Philosopher's Stone</strong>
+                        <span class="text-slate">PG · 2h 32m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-mist">
+                        <img src="../../assets/icons/compass.svg" alt="compass">
+                        <span>Adventure</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/hexed.png" alt="Hexed" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Hexed</strong>
+                        <span class="text-slate">PG · 1h 43m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-rose">
+                        <img src="../../assets/icons/star.svg" alt="star">
+                        <span>Animation</span>
+                      </div>
+                      <div class="pill bg-mist">
+                        <img src="../../assets/icons/compass.svg" alt="compass">
+                        <span>Adventure</span>
+                      </div>
+                      <div class="pill bg-light-sand">
+                        <span>+1</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/godzilla.png" alt="godzilla" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Godzilla Minus Zero</strong>
+                        <span class="text-slate">R · 2h 15m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-pale-sage">
+                        <img src="../../assets/icons/chip.svg" alt="chip">
+                        <span>Sci-Fi</span>
+                      </div>
+                      <div class="pill bg-soft-sage">
+                        <img src="../../assets/icons/moon.svg" alt="moon">
+                        <span>Horror</span>
+                      </div>
+                      <div class="pill bg-light-sand">
+                        <span>+1</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/inherit.png" alt="inherit" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Inherit</strong>
+                        <span class="text-slate">NR · 2h 8m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-soft-sage">
+                        <img src="../../assets/icons/moon.svg" alt="moon">
+                        <span>Horror</span>
+                      </div>
+                      <div class="pill bg-warm-beige">
+                        <img src="../../assets/icons/pulse.svg" alt="pulse">
+                        <span>Thriller</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/endgame.png" alt="endgame" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Avengers: Endgame</strong>
+                        <span class="text-slate">PG-13 · 3h 1m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-mist">
+                        <img src="../../assets/icons/compass.svg" alt="compass">
+                        <span>Adventure</span>
+                      </div>
+                      <div class="pill bg-pale-sage">
+                        <img src="../../assets/icons/chip.svg" alt="chip">
+                        <span>Sci-Fi</span>
+                      </div>
+                      <div class="pill bg-light-sand">
+                        <span>+1</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill gray-fill-pill">
+                        <span>No showtimes</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/f4.png" alt="f4" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">The Fantastic 4: First Steps</strong>
+                        <span class="text-slate">PG-13 · 1h 55m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-pale-sage">
+                        <img src="../../assets/icons/chip.svg" alt="chip">
+                        <span>Sci-Fi</span>
+                      </div>
+                      <div class="pill bg-mist">
+                        <img src="../../assets/icons/compass.svg" alt="compass">
+                        <span>Adventure</span>
+                      </div>
+                      <div class="pill bg-light-sand">
+                        <span>+1</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/ramayana.png" alt="ramayana" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Ramayana: Rise of a Legend</strong>
+                        <span class="text-slate">PG-13 · 3h 15m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill bg-beige">
+                        <img src="../../assets/icons/thunder.svg" alt="thunder">
+                        <span>Action</span>
+                      </div>
+                      <div class="pill bg-mist">
+                        <img src="../../assets/icons/compass.svg" alt="compass">
+                        <span>Adventure</span>
+                      </div>
+                      <div class="pill bg-light-sand">
+                        <span>+1</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <img src="../../assets/images/single-girl.png" alt="single-girl" class="schedule-thumb">
+                      <div class="schedule-cell-stack">
+                        <strong class="text-charcoal">Sex and the Single Girl</strong>
+                        <span class="text-slate">NR · 1h 50m</span>
+                        <div class="pill green-fill-pill">
+                          <img src="../../assets/icons/eye.svg" alt="eye">
+                          <span>Visible</span>
+                        </div>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="flex flex-wrap gap-10">
+                      <div class="pill">
+                        <img src="../../assets/icons/smile.svg" alt="smile">
+                        <span>Comedy</span>
+                      </div>
+                      <div class="pill bg-tan">
+                        <img src="../../assets/icons/love.svg" alt="love">
+                        <span>Romance</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <data>
+                    <div class="schedule-movie-cell">
+                      <div class="pill brown-fill-pill">
+                        <span>1 upcoming</span>
+                      </div>
+                    </div>
+                  </data>
+                </td>
+                <td>
+                  <div class="flex flex-wrap gap-10">
+                    <button type="button" class="schedules-clear-btn">
+                      <img src="../../assets/icons/external-link.svg" alt="view">
+                      <span>View page</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/pencil.svg" alt="edit">
+                      <span>Edit</span>
+                    </button>
+                    <button type="button" class="action-btn action-edit-btn">
+                      <img src="../../assets/icons/eye-slash.svg" alt="hide">
+                      <span>Hide</span>
+                    </button>
+                    <button type="button" class="action-btn action-delete-btn">
+                      <img src="../../assets/icons/trash-bin.svg" alt="delete">
+                      <span>Delete</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <nav class="pagination-bar">
+          <button type="button" class="page-btn border-charcoal text-charcoal opacity-5">
+            <img src="../../assets/icons/arrow-left-black.svg" alt="arrow-left">
+          </button>
+          <button type="button" class="page-btn is-active">1</button>
+          <button type="button" class="page-btn border-charcoal text-charcoal">2</button>
+          <form action="movies3.html">
+            <button type="submit" class="page-btn border-charcoal text-charcoal">3</button>
+          </form>
+          <button type="submit" class="page-btn border-charcoal text-charcoal">4</button>
+          <button type="submit" class="page-btn border-charcoal text-charcoal">5</button>
+          <button type="button" class="page-btn border-charcoal text-charcoal">
+            <img src="../../assets/icons/arrow-right-black.svg" alt="arrow-right">
+          </button>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="../public/index.html" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="../public/all-movies.html">Browse all movies</a></li>
+          <li><a href="#">Admin dashboard</a></li>
+          <li><a href="#">Bookings</a></li>
+          <li><a href="#">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+
+  <dialog id="add-movie" class="overlay-dialog w-880">
+    <form method="dialog" class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/film-black.svg" alt="calendar">
+          <span>Add movie</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <div class="showtime-field">
+        <label for="movie-title">Title</label>
+        <input id="movie-title" name="movie-title" type="text" class="showtime-price-input"
+          placeholder="e.g. Midnight at Studio 9">
+      </div>
+
+      <div class="showtime-field">
+        <label for="studio-name">Synopsis</label>
+        <textarea name="movie-synopsis" id="movie-synopsis"
+          placeholder="A short hook customers will read on the movie card."></textarea>
+        <span class="text-slate text-xs">Max 600 characters.</span>
+      </div>
+
+      <div class="showtime-grid">
+        <div class="showtime-field">
+          <label for="movie-duration">Duration (minutes)</label>
+          <input id="movie-duration" name="movie-duration" type="number" placeholder="e.g. 112">
+        </div>
+        <div class="showtime-field">
+          <label for="age-rating">Age rating</label>
+          <select id="age-rating" class="filter-select">
+            <option value="PG-13">PG-13</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="showtime-field-full">
+        <label>Categories</label>
+        <div class="flex gap-10 flex-wrap py-12">
+          <div>
+            <input id="action" name="movie-category" type="checkbox" value="Action">
+            <label for="action">Action</label>
+          </div>
+          <div>
+            <input id="comedy" name="movie-category" type="checkbox" value="Comedy">
+            <label for="comedy">Comedy</label>
+          </div>
+          <div>
+            <input id="sci-Fi" name="movie-category" type="checkbox" value="Sci-Fi">
+            <label for="sci-Fi">Sci-Fi</label>
+          </div>
+          <div>
+            <input id="drama" name="movie-category" type="checkbox" value="Drama">
+            <label for="drama">Drama</label>
+          </div>
+          <div>
+            <input id="horror" name="movie-category" type="checkbox" value="Horror">
+            <label for="horror">Horror</label>
+          </div>
+          <div>
+            <input id="animation" name="movie-category" type="checkbox" value="Animation">
+            <label for="animation">Animation</label>
+          </div>
+          <div>
+            <input id="adventure" name="movie-category" type="checkbox" value="Adventure">
+            <label for="adventure">Adventure</label>
+          </div>
+          <div>
+            <input id="romance" name="movie-category" type="checkbox" value="Romance">
+            <label for="romance">Romance</label>
+          </div>
+          <div>
+            <input id="thriller" name="movie-category" type="checkbox" value="Thriller">
+            <label for="thriller">Thriller</label>
+          </div>
+          <div>
+            <input id="crime" name="movie-category" type="checkbox" value="Crime">
+            <label for="crime">Crime</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="showtime-field">
+        <label for="poster-image">Poster Image</label>
+        <input type="file">
+        <span class="text-slate text-xs">The chosen image replaces the poster icon and gradient.</span>
+      </div>
+
+      <div class="showtime-field">
+        <label for="movie-duration">Poster Image URL <span class="text-light-gray text-xs">opsional</span></label>
+        <input id="movie-duration" name="movie-duration" type="text" placeholder="https://example.com/poster.jpg">
+      </div>
+
+      <div class="showtime-field">
+        <span class="font-bold">Preview</span>
+        <div class="preview movie-preview">
+          <div class="">
+            <img src="../../assets/icons/film-brown.svg" alt="film">
+          </div>
+          <div class="flex items-center">
+            <span class="text-slate">Icon "film" on the selected gradient.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="showtime-field">
+        <span class="font-bold">Icon</span>
+        <div class="icon-category movie-icon">
+          <button class="flex items-center justify-center bg-dark-green">
+            <img src="../../assets/icons/film-brown.svg" alt="film">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/thunder.svg" alt="thunder">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/smile.svg" alt="smile">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/love.svg" alt="love">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/compass.svg" alt="compass">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/moon.svg" alt="moon">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/star.svg" alt="star">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/eye.svg" alt="eye">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/map.svg" alt="map">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/home.svg" alt="home">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/cloud.svg" alt="cloud">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/music.svg" alt="music">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/book.svg" alt="book">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/search-black.svg" alt="search">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/medal.svg" alt="medal">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/feather.svg" alt="feather">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/chip.svg" alt="chip">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/camera.svg" alt="camera">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/clock-black.svg" alt="clock">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/headset.svg" alt="headset">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/pulse.svg" alt="pulse">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/anchor.svg" alt="anchor">
+          </button>
+          <button class="flex items-center justify-center" form="add2-category">
+            <img src="../../assets/icons/sun-black.svg" alt="sun">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/bullseye.svg" alt="bullseye">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/recorder.svg" alt="recorder">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/image.svg" alt="image">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/globe.svg" alt="globe">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/shield-black.svg" alt="shield">
+          </button>
+          <button class="flex items-center justify-center">
+            <img src="../../assets/icons/tag-black.svg" alt="tag">
+          </button><button class="flex items-center justify-center">
+            <img src="../../assets/icons/gift.svg" alt="gift">
+          </button>
+          </button><button class="flex items-center justify-center">
+            <img src="../../assets/icons/coffee.svg" alt="coffee">
+          </button>
+          </button><button class="flex items-center justify-center">
+            <img src="../../assets/icons/umbrella.svg" alt="umbrella">
+          </button>
+          </button><button class="flex items-center justify-center">
+            <img src="../../assets/icons/wind.svg" alt="wind">
+          </button>
+          </button><button class="flex items-center justify-center">
+            <img src="../../assets/icons/play-circle.svg" alt="play-circle">
+          </button>
+        </div>
+      </div>
+
+      <div class="showtime-field">
+        <span class="font-bold">Poster gradient</span>
+        <div class="color-category flex gap-10 flex-wrap">
+          <div>
+            <button class="bg-sunset-g"></button>
+          </div>
+          <button class="bg-ocean-g"></button>
+          <button class="bg-grape-g"></button>
+          <button class="bg-candy-g"></button>
+          <button class="bg-forest-g"></button>
+          <button class="bg-midnight-g"></button>
+          <button class="bg-ember-g"></button>
+          <button class="bg-sky-g"></button>
+        </div>
+        <div class="flex gap-10 py-12">
+          <div class="brown-rect"></div>
+          <span class="font-semibold text-xs">Show on Now Showing (visible to customers)</span>
+        </div>
+      </div>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn">Cancel</button>
+        <button type="submit" class="brown-btn showtime-submit-btn bg-brown" form="movie-suc">
+          <img src="../../assets/icons/save.svg" alt="save">
+          <span>Add movie</span>
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+  <form action="add-movies.html" id="movie-suc"></form>
+</body>
+
+</html>
