@@ -167,6 +167,10 @@
   background-color: rgba(44, 54, 57, 1);
 }
 
+.bg-dark-charcoal {
+  background-color: rgba(32, 40, 42, 0.84);
+}
+
 .bg-sunset-g {
   background: linear-gradient(to bottom right, rgba(255, 138, 61, 1), rgba(255, 77, 109, 1))
 }

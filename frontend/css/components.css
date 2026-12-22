@@ -834,10 +834,10 @@ input[type="file"]::file-selector-button {
   gap: 2px;
 }
 
-.schedule-cell-stack strong {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 14px;
-  font-weight: 700;
+.schedule-cell-stack h3 {
+  font-size: 16px;
+  line-height: 19px;
+  color: rgba(220, 215, 201, 1);
 }
 
 .schedule-cell-stack span, .occupancy-cell > span:last-child {

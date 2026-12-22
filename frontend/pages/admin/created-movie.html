@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Jumbo</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+</head>
+
+<body>
+  <header class="baloo2">
+    <div class="container flex items-center">
+      <a href="#" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <div class="nav-menu">
+        <ul>
+          <li>
+            <a href="../public/index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li class="active-btn">
+            <a href="#">
+              <img src="../../assets/icons/layout.svg" alt="log-in">
+              Admin panel
+            </a>
+          </li>
+          <li class="user-menu">
+            <button type="button" class="user-pill">
+              <span class="user-avatar baloo2">A</span>
+              <span class="user-meta">
+                <strong class="user-name">Administrator</strong>
+                <span class="user-role cascadia-mono">ADMIN</span>
+              </span>
+              <img src="../../assets/icons/arrow-down-brown.svg" alt="" class="user-chevron">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mt-40">
+    <section class="movie-detail-hero flex bg-dark-charcoal">
+      <div class="movie-detail-poster">
+        <div class="poster-wrapper">
+          <img src="../../assets/images/jumbo.png" alt="spider-man" class="movie-poster-img">
+          <span class="rating-badge right-12">PG-13</span>
+        </div>
+      </div>
+
+      <div class="movie-detail-info flex-1">
+        <a href="index.html" class="back-link text-sage-gray">
+          <img src="../../assets/icons/arrow-left-brown.svg" alt="back">
+          <span>Now Showing</span>
+        </a>
+
+        <div class="genre-list">
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/chip.svg" alt="sci-fi">
+            <span>Sci-Fi</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/thunder.svg" alt="action">
+            <span>Action</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/compass.svg" alt="adventure">
+            <span>Adventure</span>
+          </div>
+        </div>
+
+        <h1 class="text-cream movie-detail-title">Jumbo</h1>
+
+        <div class="genre-list">
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/star.svg" alt="rated">
+            <span>Rated PG</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/clock-brown.svg" alt="duration">
+            <span>1h 40m</span>
+          </div>
+          <div class="pill movie-meta-pill">
+            <img src="../../assets/icons/calendar-brown.svg" alt="showtime">
+            <span>0 upcoming showtime</span>
+          </div>
+        </div>
+
+        <p class="text-sage-gray movie-detail-synopsis">
+          Don, a chubby boy bullied as "Jumbo", encounters Meri, a spirit seeking help to reunite with her troubled family's spirits. Their journey unfolds.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-12">
+          <a href="all-movies.html" class="brown-btn px-20">
+            <img src="../../assets/icons/film-black.svg" alt="calendar">
+            <span>Browse movies</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="showtimes" class="movie-detail-section">
+      <div class="flex justify-between items-center section-header">
+        <div>
+          <h2 class="text-cream text-38">Showtimes</h2>
+          <span class="text-sage-gray">Upcoming screenings for this film.</span>
+        </div>
+      </div>
+
+      <div class="showtimes-box bg-cream empty-showtimes">
+        <div class="empty-showtimes-icon">
+          <img src="../../assets/icons/calendar-black.svg" alt="calendar">
+        </div>
+        <h3 class="text-charcoal text-20">No upcoming showtimes</h3>
+        <span class="text-slate empty-showtimes-text">This movie has no scheduled screenings right now. Check back soon
+          or explore another film.</span>
+        <div class="flex flex-wrap items-center gap-12">
+          <a href="all-movies.html" class="brown-btn px-20">
+            <img src="../../assets/icons/film-black.svg" alt="calendar">
+            <span>Browse movies</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="movie-detail-section">
+      <div class="section-header">
+        <h2 class="text-cream text-38">More on the marquee</h2>
+        <span class="text-sage-gray">Other films playing at the palace.</span>
+      </div>
+
+      <div class="marquee-grid">
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/batman.png" alt="Avengers: Infinity War" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <h3>Batman: Knightfall Part 2: Knightquest</h3>
+              <span class="text-sage-gray">1h 16m · R · From Rp 45.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/hexed.png" alt="Hexed" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <h3>Hexed</h3>
+              <span class="text-sage-gray">1h 43m · PG · From Rp 55.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/steps.png" alt="Steps" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <h3>Steps</h3>
+              <span class="text-sage-gray">1h 47m · PG · From Rp 55.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+
+        <a href="movie-detail.html" class="marquee-card">
+          <img src="../../assets/images/wildwood.png" alt="wildwood" class="marquee-thumb">
+          <div class="flex flex-col gap-10">
+            <div class="schedule-cell-stack">
+              <h3>Wildwood</h3>
+              <span class="text-sage-gray">2h 12m · PG-13 · From Rp 55.000</span>
+            </div>
+            <span class="marquee-link text-beige text-xs">
+              View film
+              <img src="../../assets/icons/arrow-right-brown.svg" alt="view">
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="#" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="all-movies.html">Browse all movies</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="../admin/showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+</body>
+
+</html>
