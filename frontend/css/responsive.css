@@ -181,4 +181,18 @@
     grid-template-columns: 1fr;
     gap: 12px;
   }
+
+  /* BROWSE ALL MOVIES */
+  main > .section-header {
+    flex-direction: column;
+    margin-top: 12px;
+  }
+
+  .clear-filters-btn {
+    margin-top: 0;
+  }
+
+  .browse-layout {
+    grid-template-columns: 1fr;
+  }
 }

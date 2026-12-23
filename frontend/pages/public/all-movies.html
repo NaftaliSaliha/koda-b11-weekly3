@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Login page for CinePop">
-  <title>Login</title>
+  <title>All Movies</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="../../css/components.css">
   <link rel="stylesheet" href="../../css/layout.css">
   <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
 </head>
 
 <body>
@@ -31,7 +32,11 @@
         <span>CinePop</span>
       </a>
 
-      <div class="nav-menu">
+      <button>
+        <img src="../../assets/icons/menu.svg" alt="menu">
+      </button>
+
+      <div class="nav-menu hide">
         <ul>
           <li>
             <a href="index.html">
@@ -94,16 +99,16 @@
           </div>
 
           <button type="button" class="filter-collapse-btn">
-            Collapse
+            <span class="collapse-label">Collapse</span>
             <img src="../../assets/icons/arrow-up.svg" alt="arrow-up">
           </button>
         </div>
 
-        <p class="text-slate filter-note">
+        <p class="text-slate filter-note hide">
           All active movies are included. Hidden movies never appear.
         </p>
 
-        <form class="filter-form">
+        <form class="filter-form hide">
           <div class="filter-group">
             <label for="movie-search">Search movies</label>
             <input id="movie-search" name="q" type="search" class="filter-search-input"
@@ -557,6 +562,8 @@
       <span class="text-dark-gray">&copy; 2026 CinePop.</span>
     </div>
   </footer>
+
+  <script src="../../js/script.js"></script>
 </body>
 
 </html>
