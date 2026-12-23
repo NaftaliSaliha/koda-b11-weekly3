@@ -234,7 +234,7 @@
     max-width: 560px;
   }
 
-  .showtime-grid {
+  .showtime-grid, .studio-grid {
     grid-template-columns: 1fr;
     gap: 12px;
   }
