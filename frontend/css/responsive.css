@@ -138,34 +138,47 @@
   .movie-card {
     display: grid;
     grid-template-columns: 92px minmax(0, 1fr);
-    grid-template-rows: auto;
-    align-items: start;
     padding: 12px;
     gap: 12px;
-    width: 100%;
-    overflow: visible; /* cegah isi terpotong kalau ada badge/shadow */
+    overflow: visible;
   }
 
   .movie-poster-wrapper {
-    grid-column: 1;
-    grid-row: 1;
-    width: 92px;
-    height: 124px;
-    aspect-ratio: auto;
     border-radius: 12px;
-    flex-shrink: 0;
   }
 
   .movie-card-body {
-    grid-column: 2;
-    grid-row: 1;
-    flex: none;
     padding: 0;
-    min-width: 0;
   }
 
   .movie-poster-wrapper .rating-badge,
   .movie-poster-wrapper .next-showtime-badge {
     display: none;
+  }
+
+  /* MOVIE DETAIL */
+  .movie-detail-hero {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .movie-detail-info h1 {
+    margin-bottom: 20px;
+  }
+
+  .movie-detail-poster {
+    max-width: 250px;
+    margin-inline: auto;
+    box-shadow: none;
+  }
+  
+  .movie-detail-section .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .marquee-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 }
