@@ -204,4 +204,19 @@
   .user-chevron {
     margin-left: auto;
   }
+
+  /* ADMIN PAGES */
+  .admin-shell {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .admin-sidebar {
+    position: static;
+  }
+
+  .schedules-filters {
+    grid-template-columns: 1fr;
+  }
 }
