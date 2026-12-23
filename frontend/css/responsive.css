@@ -68,4 +68,18 @@
   .nav-toggle:checked ~ .nav-menu > ul > li {
     width: 100%;
   }
+
+  .auth-container {
+    display: block;
+    box-shadow: none;
+  }
+
+  .auth-container aside {
+    border-radius: 28px;
+    margin-bottom: 30px;
+  }
+
+  .auth-container section {
+    border-radius: 28px;
+  }
 }
