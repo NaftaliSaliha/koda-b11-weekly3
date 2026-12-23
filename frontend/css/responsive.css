@@ -1,6 +1,7 @@
 @media (max-width: 768px) {
-  h1 {
-    font-size: 28px;
+  h1, .text-70 {
+    font-size: 40px;
+    line-height: 40px;
   }
 
   h2 {
@@ -25,27 +26,23 @@
     flex-wrap: nowrap;
   }
 
-  .nav-icon {
-    display: inline-flex;
-    align-items: center;
-    margin-left: auto;
+  header button:first-of-type {
+    display: block;
     padding: 8px 16px;
     border-radius: 999px;
     background-color: rgba(220, 215, 201, 0.08);
     border: 1px solid rgba(220, 215, 201, 0.28);
-    margin-top: 0;
+  }
+
+  header>div:first-child {
+    justify-content: space-between;
   }
 
   .nav-icon img {
     width: 20px;
   }
 
-  .nav-toggle:not(:checked) ~ .nav-menu {
-    display: none;
-  }
-
-  .nav-toggle:checked ~ .nav-menu {
-    display: block;
+  .nav-menu {
     position: absolute;
     top: 72px;
     left: 0;
@@ -59,14 +56,10 @@
     z-index: 40;
   }
 
-  .nav-toggle:checked ~ .nav-menu ul {
+  .nav-menu > ul {
+    display: flex;
     flex-direction: column;
     align-items: stretch;
-    gap: 8px;
-  }
-
-  .nav-toggle:checked ~ .nav-menu > ul > li {
-    width: 100%;
   }
 
   .auth-container {
@@ -83,8 +76,96 @@
     border-radius: 28px;
   }
 
-  footer > div {
+  footer>div {
     flex-direction: column;
     gap: 25px;
+  }
+
+  /* HERO INDEX */
+  .hero-section {
+    flex-direction: column;
+    gap: 28px;
+    margin-bottom: 56px;
+  }
+
+  .hero-container {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding-bottom: 16px;
+  }
+
+  .hero-section > div:first-child {
+    gap: 20px;
+  }
+
+  .hide {
+    display: none;
+  }
+
+  /* STEP */
+  .steps-grid {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .steps-section {
+    margin-bottom: 50px;
+    margin-top: 80px;
+  }
+
+  /* NOW SHOWING */
+  .now-showing-section {
+    margin-top: 0;
+  }
+
+  .now-showing-section > div:first-child {
+    display: block;
+  }
+
+  .section-header > div:nth-child(2) {
+    margin-top: 20px;
+  }
+
+  .movies-row {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .movie-card {
+    display: grid;
+    grid-template-columns: 92px minmax(0, 1fr);
+    grid-template-rows: auto;
+    align-items: start;
+    padding: 12px;
+    gap: 12px;
+    width: 100%;
+    overflow: visible; /* cegah isi terpotong kalau ada badge/shadow */
+  }
+
+  .movie-poster-wrapper {
+    grid-column: 1;
+    grid-row: 1;
+    width: 92px;
+    height: 124px;
+    aspect-ratio: auto;
+    border-radius: 12px;
+    flex-shrink: 0;
+  }
+
+  .movie-card-body {
+    grid-column: 2;
+    grid-row: 1;
+    flex: none;
+    padding: 0;
+    min-width: 0;
+  }
+
+  .movie-poster-wrapper .rating-badge,
+  .movie-poster-wrapper .next-showtime-badge {
+    display: none;
   }
 }

@@ -1072,7 +1072,6 @@ dialog{
   border: 1px solid rgba(44, 54, 57, 0.22);
   background-color: rgba(233, 229, 220, 1);
   color: rgba(44, 54, 57, 1);
-  cursor: pointer;
 }
 
 .date-tab.is-active {
