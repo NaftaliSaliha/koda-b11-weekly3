@@ -238,4 +238,10 @@
     grid-template-columns: 1fr;
     gap: 12px;
   }
+
+  /* CATEGORY */
+  .icon-category {
+    justify-content: left;
+    padding-left: 10px;
+  }
 }
