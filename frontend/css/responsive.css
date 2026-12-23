@@ -82,4 +82,9 @@
   .auth-container section {
     border-radius: 28px;
   }
+
+  footer > div {
+    flex-direction: column;
+    gap: 25px;
+  }
 }
