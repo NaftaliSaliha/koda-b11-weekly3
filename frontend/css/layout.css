@@ -1,9 +1,18 @@
-.container{
+.container {
   padding: 0 42px;
 }
 
+.nav-toggle,
+.nav-icon {
+  display: none;
+}
+
 header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
   height: 72px;
+  background-color: rgba(44, 54, 57, 0.97);
   border-bottom: 1px solid rgba(220, 215, 201, 0.16);
 }
 
@@ -23,11 +32,11 @@ header .container {
   font-size: 23.2px;
 }
 
-.nav-menu{
+.nav-menu {
   margin-left: auto;
 }
 
-.nav-menu ul{
+.nav-menu ul {
   display: flex;
   gap: 8px;
   align-items: center;
@@ -40,12 +49,13 @@ header .container {
   box-shadow: 0 16px 36px rgba(32, 40, 42, 0.3);
 }
 
-.auth-container > aside, .auth-container > section {
+.auth-container>aside,
+.auth-container>section {
   flex: 1;
   padding: 40px 42px;
 }
 
-.auth-container > aside {
+.auth-container>aside {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -55,7 +65,7 @@ header .container {
   overflow: hidden;
 }
 
-.auth-container > section {
+.auth-container>section {
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -63,21 +73,21 @@ header .container {
   border-radius: 0 28px 28px 0;
 }
 
-.auth-container > section > form {
+.auth-container>section>form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.auth-container > section > form > button {
+.auth-container>section>form>button {
   margin-block: 22px 20px;
 }
 
-.auth-container > section > span:last-child {
+.auth-container>section>span:last-child {
   text-align: center;
 }
 
-.auth-container > section > span:last-child > a {
+.auth-container>section>span:last-child>a {
   text-decoration: underline;
   font-weight: 600;
 }
@@ -88,16 +98,16 @@ footer {
   background-color: rgba(32, 40, 42, 1);
 }
 
-footer > div {
+footer>div {
   display: flex;
   border-bottom: 1px solid rgba(220, 215, 201, 0.16);
 }
 
-footer > div:first-child > div {
+footer>div:first-child>div {
   flex-grow: 1;
 }
 
-footer > div:first-child > div:first-child {
+footer>div:first-child>div:first-child {
   flex-grow: 2;
 }
 
@@ -114,12 +124,12 @@ footer ul {
   margin-bottom: 30px;
 }
 
-footer > div:first-child > div:first-child > span:last-child {
+footer>div:first-child>div:first-child>span:last-child {
   display: block;
   margin-top: 14px;
 }
 
-footer > div:last-child {
+footer>div:last-child {
   padding-block: 18px 24px;
 }
 
@@ -148,7 +158,7 @@ footer > div:last-child {
   padding-bottom: 56px;
 }
 
-.hero-container > .hero-star:first-child {
+.hero-container>.hero-star:first-child {
   position: absolute;
   left: 15%;
   width: 42px;
@@ -159,7 +169,7 @@ footer > div:last-child {
   mask-repeat: no-repeat;
 }
 
-.hero-container > .hero-star:last-child {
+.hero-container>.hero-star:last-child {
   position: absolute;
   bottom: 35px;
   right: 80px;
@@ -203,7 +213,7 @@ footer > div:last-child {
   margin-top: 32px;
 }
 
-.steps-grid > div {
+.steps-grid>div {
   flex: 1 1 0;
   min-width: 0;
 }
@@ -223,7 +233,7 @@ footer > div:last-child {
   gap: 20px;
 }
 
-.movies-row > .movie-card {
+.movies-row>.movie-card {
   flex: 1 1 0;
   min-width: 0;
 }

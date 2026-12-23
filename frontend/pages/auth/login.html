@@ -10,31 +10,61 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
 
   <!-- My Styling -->
   <link rel="stylesheet" href="../../css/style.css">
   <link rel="stylesheet" href="../../css/components.css">
   <link rel="stylesheet" href="../../css/layout.css">
   <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
 </head>
 
 <body>
   <header class="baloo2">
     <div class="container flex items-center">
-      <a href="../public/index.html" class="brand flex items-center">
+      <a href="#" class="brand flex items-center">
         <div class="logo">
           <img src="../../assets/icons/film-black.svg" alt="film">
         </div>
         <span>CinePop</span>
       </a>
 
-      <div class="btn-black-transparant ml-auto">
-        <a href="../public/index.html">
-          <img src="../../assets/icons/arrow-left-brown.svg" alt="arrow-left">
-          Back to home
-        </a>
-      </div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-icon">
+        <img src="../../assets/icons/menu.svg" alt="menu">
+      </label>
+
+      <nav class="nav-menu">
+        <ul>
+          <li class="active-btn">
+            <a href="index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li>
+            <a href="../auth/login.html">
+              <img src="../../assets/icons/sign-in.svg" alt="log-in">
+              Log in
+            </a>
+          </li>
+          <li class="brown-btn">
+            <a href="../auth/register.html">
+              <img src="../../assets/icons/user-plus-black.svg" alt="sign-up">
+              Sign up
+            </a>
+          </li>
+        </ul>
+      </nav>
     </div>
   </header>
 
@@ -112,7 +142,8 @@
           </div>
           <span class="baloo2">CinePop</span>
         </a>
-        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in your pocket.</span>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
       </div>
       <div>
         <h2 class="uppercase text-beige text-xs">Explore</h2>
