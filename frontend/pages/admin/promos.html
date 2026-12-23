@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Login page for CinePop">
-  <title>Login</title>
+  <title>Promos</title>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,19 +19,24 @@
   <link rel="stylesheet" href="../../css/components.css">
   <link rel="stylesheet" href="../../css/layout.css">
   <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
 </head>
 
 <body>
   <header class="baloo2">
     <div class="container flex items-center">
-      <a href="#" class="brand flex items-center">
+      <a href="../public/index.html" class="brand flex items-center">
         <div class="logo">
           <img src="../../assets/icons/film-black.svg" alt="film">
         </div>
         <span>CinePop</span>
       </a>
 
-      <div class="nav-menu">
+      <button>
+        <img src="../../assets/icons/menu.svg" alt="menu">
+      </button>
+
+      <div class="nav-menu hide">
         <ul>
           <li>
             <a href="../public/index.html">
@@ -458,12 +463,9 @@
         <div class="showtime-field">
           <label for="max-discount">Usage limit<span class="text-light-gray">optional</span></label>
           <input id="max-discount" name="max-discount" type="number" placeholder="Unlimited">
+          <span class="text-xs text-charcoal">0 = no minimum.</span>
         </div>
       </div>
-
-      <p class="showtime-note">
-        0 = no minimum.
-      </p>
 
       <div class="showtime-grid">
         <div class="showtime-field">
@@ -496,6 +498,8 @@
   </dialog>
 
   <form action="promos-suc.html" id="promo-suc"></form>
+
+  <script src="../../js/script.js"></script>
 </body>
 
 </html>
