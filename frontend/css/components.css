@@ -1300,12 +1300,16 @@ dialog{
   flex-direction: column;
   gap: 10px;
   padding-bottom: 14px;
-  border-bottom: 1px dashed rgba(44, 54, 57, 0.25);
+  border-bottom: 1px solid rgba(44, 54, 57, 0.25);
+}
+
+.order-breakdown > div:last-child > strong:first-child {
+  font-size: 20px;
 }
 
 .order-total-row {
   padding-top: 10px;
-  border-top: 1px solid rgba(44, 54, 57, 0.16);
+  border-top: 1px dashed rgba(44, 54, 57, 0.16);
 }
 
 .order-apply-btn {

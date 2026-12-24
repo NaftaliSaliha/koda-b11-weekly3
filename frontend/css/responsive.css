@@ -2,7 +2,7 @@
 
   h1,
   .text-70 {
-    font-size: 40px;
+    font-size: 35px;
     line-height: 40px;
   }
 
@@ -243,5 +243,11 @@
   .icon-category {
     justify-content: left;
     padding-left: 10px;
+  }
+
+  /* SEAT */
+  .seat-page-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
 }
