@@ -358,6 +358,90 @@ function createMovie(movie) {
   return tr;
 }
 
+// Pagination
+const limit = 10;
+let currentPage = 1;
+
+function allMovies(list, page, limit) {
+  const totalPage = Math.max(1, Math.ceil(list.length / limit));
+  const defaultPage = Math.min(Math.max(1, page), totalPage);
+  const start = (defaultPage - 1) * limit;
+
+  return {
+    items: list.slice(start, start + limit),
+    currentPage: defaultPage,
+    totalPage: totalPage,
+  };
+}
+
+function paginationBtn(totalPages, activePage) {
+  paginationBar.replaceChildren();
+
+  const prevBtn = document.createElement("button");
+  prevBtn.setAttribute("type", "button");
+  prevBtn.className = "page-btn border-charcoal text-charcoal";
+
+  const prevIcon = document.createElement("img");
+  prevIcon.setAttribute("src", "../../assets/icons/arrow-left-black.svg");
+  prevIcon.setAttribute("alt", "arrow-left");
+  prevBtn.appendChild(prevIcon);
+
+  prevBtn.disabled = activePage <= 1;
+
+  if (prevBtn.disabled) {
+    prevBtn.classList.add("opacity-5");
+  }
+
+  prevBtn.addEventListener("click", function () {
+    moviePerPage(activePage - 1);
+  });
+  paginationBar.appendChild(prevBtn);
+
+  for (let i = 1; i <= totalPages; i++) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = i;
+    if (i === activePage) {
+      btn.className = "page-btn is-active";
+    } else {
+      btn.className = "page-btn border-charcoal text-charcoal";
+    }
+    btn.addEventListener("click", function () {
+      moviePerPage(i);
+    });
+    paginationBar.appendChild(btn);
+  }
+
+  const nextBtn = document.createElement("button");
+  nextBtn.setAttribute("type", "button");
+  nextBtn.className = "page-btn border-charcoal text-charcoal";
+  const nextIcon = document.createElement("img");
+  nextIcon.setAttribute("src", "../../assets/icons/arrow-right-black.svg");
+  nextIcon.setAttribute("alt", "arrow-right");
+  nextBtn.appendChild(nextIcon);
+
+  nextBtn.disabled = activePage >= totalPages;
+  if (nextBtn.disabled) {
+    nextBtn.classList.add("opacity-5");
+  }
+  nextBtn.addEventListener("click", function () {
+    moviePerPage(activePage + 1);
+  });
+  paginationBar.appendChild(nextBtn);
+}
+
+function moviePerPage(page) {
+  const result = allMovies(movies, page, limit);
+  currentPage = result.currentPage;
+
+  movieTable.replaceChildren();
+  for (let i = 0; i < result.items.length; i++) {
+    movieTable.appendChild(createMovie(result.items[i]));
+  }
+
+  paginationBtn(result.totalPage, currentPage);
+}
+
 async function movie() {
   const dataMovie = await nowPlaying();
   const dataGenre = await genreList();
@@ -369,7 +453,7 @@ async function movie() {
 
   for (let i = 0; i < movies.length; i++) {
     const row = createMovie(movies[i]);
-    movieTable.appendChild(row);
+    moviePerPage(1);
   }
 
   if (movieCount) {
