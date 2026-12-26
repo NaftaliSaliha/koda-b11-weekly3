@@ -57,7 +57,7 @@ const seatText = [];
 function seatOrder(total, price, seatText) {
   order.textContent = "Seats (" + total + " \u00D7 Rp 40.000)";
   pricePerSeat.textContent = "Rp " + (price * total);
-  sum.textContent = "Rp " + (price * total);
+
   const img = document.createElement("img");
   img.setAttribute("src", "../../assets/icons/credit-card.svg");
 
@@ -88,52 +88,171 @@ function seatOrder(total, price, seatText) {
   }
 }
 
-seat1.addEventListener("click", function () {
-  if (seat1.getAttribute("class").includes("is-selected") == false) {
-    seat1.classList.add("is-selected");
-    total += 1;
-    selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
-    seatText.push("D4");
-  } else {
-    seat1.classList.remove("is-selected");
-    total -= 1;
-    if (total == 0) {
-      selectedSeat.textContent = "Tap a seat to pick it. Swipe or use arrow keys to move around the map.";
-    } else {
-      selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
-    }
-    
-    const index = seatText.indexOf("D4")
+// seat1.addEventListener("click", function () {
+//   if (seat1.getAttribute("class").includes("is-selected") == false) {
+//     seat1.classList.add("is-selected");
+//     total += 1;
+//     selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
+//     seatText.push("D4");
+//   } else {
+//     seat1.classList.remove("is-selected");
+//     total -= 1;
+//     if (total == 0) {
+//       selectedSeat.textContent = "Tap a seat to pick it. Swipe or use arrow keys to move around the map.";
+//     } else {
+//       selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
+//     }
 
-    if (index != -1) {
-      seatText.splice(index, 1);
-    }
+//     const index = seatText.indexOf("D4")
+
+//     if (index != -1) {
+//       seatText.splice(index, 1);
+//     }
+//   }
+
+//   seatOrder(total, price, seatText);
+// })
+
+// seat2.addEventListener("click", function () {
+//   if (seat2.getAttribute("class").includes("is-selected") == false) {
+//     seat2.classList.add("is-selected");
+//     total += 1;
+//     selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
+//     seatText.push("D5");
+//   } else {
+//     seat2.classList.remove("is-selected");
+//     total -= 1;
+//     if (total == 0) {
+//       selectedSeat.textContent = "Tap a seat to pick it. Swipe or use arrow keys to move around the map.";
+//     } else {
+//       selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
+//     }
+
+//     const index = seatText.indexOf("D5")
+
+//     if (index != -1) {
+//       seatText.splice(index, 1);
+//     }
+//   }
+
+//   seatOrder(total, price, seatText);
+// })
+
+// MOVIE LIST
+const movieTable = document.querySelector("#movie-table tbody");
+const paginationBar = document.querySelector(".pagination-bar");
+const movieCount = document.querySelector(".schedules-filter-field .text-slate");
+
+let movies = [];
+
+function rating(movieId, span) {
+  releaseDate(movieId)
+    .then((data) => {
+      const results = data.results;
+      const us = results.find((item) => item.iso_3166_1 === "US");
+
+      let detail = "";
+
+      if (us && Array.isArray(us.release_dates)) {
+        detail = us.release_dates.find(
+          (e) => e.certification && e.certification.trim()
+        );
+      }
+
+      if (detail) {
+        span.textContent = detail.certification.trim();
+      } else {
+        span.textContent = "NR";
+      }
+    })
+    .catch(() => {
+      span.textContent = "NR";
+    });
+}
+
+function duration(movieId, span) {
+  movieDetail(movieId)
+    .then((data) => {
+      const results = parseInt(data.runtime, 10);
+
+      if (!results || results <= 0) {
+        span.textContent = "-";
+        return;
+      }
+
+      const hour = Math.floor(results / 60);
+      const minute = results % 60;
+
+      if (hour === 0) {
+        span.textContent = minute + "m";
+      } else {
+        span.textContent = hour + "h " + minute + "m";
+      }
+    })
+    .catch(() => {
+      span.textContent = "-";
+    });
+}
+
+function createMovie(movie) {
+  const tr = document.createElement("tr");
+  const td = document.createElement("td");
+  const div = document.createElement("div");
+  div.setAttribute("class", "schedule-movie-cell");
+
+  const img = document.createElement("img");
+  img.setAttribute("class", "schedule-thumb");
+  img.setAttribute("alt", "Movie poster");
+  img.setAttribute("src", "https://image.tmdb.org/t/p/w500" + movie.poster_path);
+
+  const stack = document.createElement("div");
+  stack.setAttribute("class", "schedule-cell-stack");
+
+  const title = document.createElement("strong");
+  title.setAttribute("class", "text-charcoal");
+  title.textContent = movie.title;
+
+  const info = document.createElement("span");
+  info.setAttribute("class", "text-slate");
+  const ratingSpan = document.createElement("span");
+  const durationSpan = document.createElement("span");
+
+  rating(movie.id, ratingSpan);
+  duration(movie.id, durationSpan);
+
+  info.append(ratingSpan, " · ", durationSpan);
+
+  const visible = document.createElement("div");
+  visible.className = "pill green-fill-pill";
+  const eye = document.createElement("img");
+  eye.setAttribute("src", "../../assets/icons/eye.svg");
+  eye.setAttribute("alt", "eye-icon");
+  const visSpan = document.createElement("span");
+  visSpan.textContent = "Visible"
+  visible.append(eye, visSpan);
+
+  stack.append(title, info, visible);
+  div.append(img, stack);
+  td.appendChild(div);
+
+  tr.append(td);
+  return tr;
+}
+
+async function movie() {
+  const data = await nowPlaying();
+  movies = data.results;
+
+  movieTable.replaceChildren();
+
+  for (let i = 0; i < movies.length; i++) {
+    const row = createMovie(movies[i]);
+    movieTable.appendChild(row);
   }
 
-  seatOrder(total, price, seatText);
-})
-
-seat2.addEventListener("click", function () {
-  if (seat2.getAttribute("class").includes("is-selected") == false) {
-    seat2.classList.add("is-selected");
-    total += 1;
-    selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
-    seatText.push("D5");
-  } else {
-    seat2.classList.remove("is-selected");
-    total -= 1;
-    if (total == 0) {
-      selectedSeat.textContent = "Tap a seat to pick it. Swipe or use arrow keys to move around the map.";
-    } else {
-      selectedSeat.textContent = total + " of 8 seats selected. Prices are per seat.";
-    }
-
-    const index = seatText.indexOf("D5")
-
-    if (index != -1) {
-      seatText.splice(index, 1);
-    }
+  if (movieCount) {
+    movieCount.textContent = movies.length + " titles in the catalog";
   }
+}
 
-  seatOrder(total, price, seatText);
-})
+movie().catch((err) => console.error(err));
