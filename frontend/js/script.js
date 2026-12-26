@@ -362,6 +362,24 @@ function createMovie(movie) {
 const limit = 10;
 let currentPage = 1;
 
+function pageUrl() {
+  const url = new URL(window.location.href);
+  const page = url.searchParams.get("page");
+  const num = Number(page);
+
+  if (Number.isInteger(num) && num >= 1) {
+    return num;
+  } else {
+    return 1;
+  }
+}
+
+function setPage(page) {
+  const url = new URL(window.location.href);
+  url.searchParams.set("page", String(page));
+  window.history.pushState({ page: page }, "", url.toString());
+}
+
 function allMovies(list, page, limit) {
   const totalPage = Math.max(1, Math.ceil(list.length / limit));
   const defaultPage = Math.min(Math.max(1, page), totalPage);
@@ -393,7 +411,7 @@ function paginationBtn(totalPages, activePage) {
   }
 
   prevBtn.addEventListener("click", function () {
-    moviePerPage(activePage - 1);
+    moviePerPage(activePage - 1, true);
   });
   paginationBar.appendChild(prevBtn);
 
@@ -407,7 +425,7 @@ function paginationBtn(totalPages, activePage) {
       btn.className = "page-btn border-charcoal text-charcoal";
     }
     btn.addEventListener("click", function () {
-      moviePerPage(i);
+      moviePerPage(i, true);
     });
     paginationBar.appendChild(btn);
   }
@@ -425,18 +443,24 @@ function paginationBtn(totalPages, activePage) {
     nextBtn.classList.add("opacity-5");
   }
   nextBtn.addEventListener("click", function () {
-    moviePerPage(activePage + 1);
+    moviePerPage(activePage + 1, true);
   });
   paginationBar.appendChild(nextBtn);
 }
 
-function moviePerPage(page) {
+function moviePerPage(page, updateUrl) {
   const result = allMovies(movies, page, limit);
   currentPage = result.currentPage;
 
-  movieTable.replaceChildren();
-  for (let i = 0; i < result.items.length; i++) {
-    movieTable.appendChild(createMovie(result.items[i]));
+  if (updateUrl !== false) {
+    setPage(currentPage);
+  }
+
+  if (movieTable) {
+    movieTable.replaceChildren();
+    for (let i = 0; i < result.items.length; i++) {
+      movieTable.appendChild(createMovie(result.items[i]));
+    }
   }
 
   paginationBtn(result.totalPage, currentPage);
@@ -449,16 +473,19 @@ async function movie() {
   movies = dataMovie.results;
   genres = dataGenre.genres;
 
-  movieTable.replaceChildren();
-
-  for (let i = 0; i < movies.length; i++) {
-    const row = createMovie(movies[i]);
-    moviePerPage(1);
-  }
+  const initialPage = pageUrl();
+  moviePerPage(initialPage, true);
 
   if (movieCount) {
     movieCount.textContent = movies.length + " titles in the catalog";
   }
 }
+
+window.addEventListener("popstate", function () {
+  if (movies.length > 0) {
+    const pageHistory = pageUrl();
+    moviePerPage(pageHistory, false);
+  }
+});
 
 movie().catch((err) => console.error(err));
