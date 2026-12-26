@@ -308,7 +308,22 @@ function createMovie(movie) {
   }
 
   tdGenres.appendChild(divGenre);
-  tr.append(td, tdGenres);
+
+  // =============================================================
+  // Showtime
+  const tdShowtime = document.createElement("td");
+  const defaultShowtime = document.createElement("div");
+  defaultShowtime.setAttribute("class", "schedule-movie-cell");
+  const pillShowtime = document.createElement("div");
+  pillShowtime.className = "pill brown-fill-pill";
+  const spanShowtime = document.createElement("span");
+  spanShowtime.textContent = "1 upcoming"
+
+  pillShowtime.append(spanShowtime);
+  defaultShowtime.append(pillShowtime);
+  tdShowtime.append(defaultShowtime);
+
+  tr.append(td, tdGenres, tdShowtime);
   return tr;
 }
 
