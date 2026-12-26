@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Payment</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+
+<body>
+  <header>
+    <div class="container flex items-center">
+      <a href="../public/index.html" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <button>
+        <img src="../../assets/icons/menu.svg" alt="menu">
+      </button>
+
+      <div class="nav-menu hide">
+        <ul>
+          <li class="active-btn">
+            <a href="../public/index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="../../assets/icons/tag-brown.svg" alt="log-in">
+              My Tickets
+            </a>
+          </li>
+          <li class="user-menu">
+            <button type="button" class="user-pill">
+              <span class="user-avatar baloo2">B</span>
+              <span class="user-meta">
+                <strong class="user-name">Bruce</strong>
+                <span class="user-role uppercase">Customer</span>
+              </span>
+              <img src="../../assets/icons/arrow-down-brown.svg" alt="" class="user-chevron">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mt-40 seat-page-layout">
+    <div class="seat-main-col">
+      <section class="showtimes-box bg-cream seat-summary-card">
+        <img src="../../assets/images/doomsday.png" alt="Avengers: Doomsday" class="seat-poster-thumb">
+
+        <div class="seat-summary-body">
+          <div class="flex justify-between items-start gap-12">
+            <div class="genre-list">
+              <div class="pill brown-fill-pill text-charcoal">
+                <img src="../../assets/icons/calendar-black.svg" alt="date">
+                <span>Tue, 22 Dec</span>
+              </div>
+              <div class="pill light-sand-pill">
+                <img src="../../assets/icons/clock-black.svg" alt="time">
+                <span>12:30</span>
+              </div>
+              <div class="pill gray-fill-pill">
+                <span>PG-13</span>
+              </div>
+            </div>
+
+            <a href="detail1.html" class="pill bg-cream">
+              <img src="../../assets/icons/arrow-left-black.svg" alt="back">
+              <span>Movie</span>
+            </a>
+          </div>
+
+          <h1 class="text-charcoal">Avengers: Doomsday</h1>
+
+          <div class="genre-list">
+            <span class="studio-info">
+              <img src="../../assets/icons/television-black.svg" alt="studio">
+              <span>Studio 2 - Velvet Room</span>
+            </span>
+            <span class="studio-info">
+              <img src="../../assets/icons/clock-black.svg" alt="duration">
+              <span>2h 32m</span>
+            </span>
+            <span class="studio-info">
+              <img src="../../assets/icons/credit-card.svg" alt="price">
+              <span>Rp 40.000 / seat</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="showtimes-box bg-cream gap-10">
+        <h2>Choose a payment method</h2>
+        <span class="text-xs text-light-gray">Select how you want to pay for these seats.</span>
+        <div class="radio-payment">
+          <label for="card" class="flex items-center gap-10">
+            <input type="radio">
+            <div>
+              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            </div>
+            <div class="flex flex-col">
+              <strong>Card</strong>
+              <span>Debit or credit card</span>
+            </div>
+          </label>
+          <label for="card" class="flex items-center gap-10">
+            <input type="radio">
+            <div>
+              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            </div>
+            <div class="flex flex-col">
+              <strong>Card</strong>
+              <span>Debit or credit card</span>
+            </div>
+          </label>
+          <label for="card" class="flex items-center gap-10">
+            <input type="radio" >
+            <div>
+              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            </div>
+            <div class="flex flex-col">
+              <strong>Card</strong>
+              <span>Debit or credit card</span>
+            </div>
+          </label>
+          <label for="card" class="flex items-center gap-10">
+            <input type="radio">
+            <div class="flex flex-col">
+              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            </div>
+            <div class="flex flex-col">
+              <strong>Card</strong>
+              <span>Debit or credit card</span>
+            </div>
+          </label>
+        </div>
+      </section>
+    </div>
+
+    <aside class="showtimes-box bg-cream order-sidebar">
+      <div class="flex items-center gap-10">
+        <img src="../../assets/icons/tag-black.svg" alt="order">
+        <h3 class="text-charcoal">Your order</h3>
+      </div>
+
+      <span class="text-slate text-xs">No seats picked yet</span>
+
+      <div class="order-breakdown font-medium">
+        <div class="flex justify-between text-xs text-charcoal">
+          <span>Seats (0 &times; Rp 40.000)</span>
+          <span class="font-semibold">Rp 0</span>
+        </div>
+        <div class="flex justify-between text-xs text-charcoal">
+          <span>Promo discount</span>
+          <span>Rp 0</span>
+        </div>
+        <div class="flex justify-between order-total-row text-charcoal">
+          <strong>Total</strong>
+          <strong class="text-20">Rp 0</strong>
+        </div>
+      </div>
+
+      <form class="flex gap-10 items-center">
+        <input type="text" name="promo" placeholder="Promo code" class="flex-1 rounded-999">
+        <button type="submit" class="brown-btn px-20 order-apply-btn">Apply</button>
+      </form>
+
+      <div class="flex items-center gap-10 flex-wrap">
+        <span class="text-slate text-xs">Try:</span>
+        <button type="button" class="pill bg-light-sand rounded-10 border-dashed-charcoal">
+          <img src="../../assets/icons/percent-black.svg" alt="promo">
+          <span>POPCORN10</span>
+        </button>
+        <button type="button" class="pill bg-light-sand rounded-10 border-dashed-charcoal">
+          <img src="../../assets/icons/tag-black.svg" alt="promo">
+          <span>HEMAT15</span>
+        </button>
+      </div>
+
+      <button type="button" class="brown-btn opacity-5">
+        Select seats to continue
+      </button>
+
+      <div class="showtimes-note">
+        <img src="../../assets/icons/shield-black.svg" alt="payment">
+        <span class="text-slate text-xs">Payment comes next: choose a payment method on the payment page.</span>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="#" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="index.html">Now Showing</a></li>
+          <li><a href="all-movies.html">Browse all movies</a></li>
+          <li><a href="../auth/login.html">Log in</a></li>
+          <li><a href="../auth/register.html">Sign up</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin Panel</a></li>
+          <li><a href="../admin/showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+
+  <script src="../../js/script.js"></script>
+</body>
+
+</html>

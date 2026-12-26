@@ -363,6 +363,11 @@ input[type="password"]:not(input[name="confirm-password"]) {
   background-color: rgba(233, 229, 220, 1);
 }
 
+input[type="radio"] {
+  width: 20px;
+  height: 20px;
+}
+
 textarea {
   background-color: rgba(233, 229, 220, 1);
   border-radius: 10px;
@@ -1364,17 +1369,20 @@ dialog{
   gap: 12px;
 }
 
-.icon-category img {
+.icon-category img, .radio-payment img {
   width: 18px;
   height: 18px;
 }
 
-.icon-category > * {
+.icon-category > *, .radio-payment > label > div:first-of-type {
   width: 38px;
   height: 38px;
   background-color: rgba(201, 194, 179, 1);
   border-radius: 10px;
   border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .color-category button {
@@ -1421,4 +1429,17 @@ dialog{
   height: 17px;
   background-color: rgba(111, 82, 58, 1);
   border-radius: 2.5px;
+}
+
+.radio-payment {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 12px;
+}
+
+.radio-payment > * {
+  background-color: rgba(233, 229, 220, 1);
+  border: 1px solid rgba(111, 82, 58, 1);
+  border-radius: 14px;
+  padding: 10px;
 }
