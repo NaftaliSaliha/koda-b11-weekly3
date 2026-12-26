@@ -194,6 +194,43 @@ function duration(movieId, span) {
     });
 }
 
+const genreStyle = {
+  28: { bg: "bg-beige", icon: "thunder.svg" },
+  12: { bg: "bg-mist", icon: "compass.svg" },
+  16: { bg: "bg-rose", icon: "star.svg" },
+  35: { bg: "", icon: "smile.svg" },
+  80: { bg: "bg-soft-sage", icon: "shield-black.svg" },
+  18: { bg: "bg-light-sand", icon: "feather.svg" },
+  10751: { bg: "bg-tan", icon: "love.svg" },
+  27: { bg: "bg-soft-beige", icon: "moon.svg" },
+  878: { bg: "bg-pale-sage", icon: "chip.svg" },
+  53: { bg: "bg-warm-beige", icon: "pulse.svg" },
+};
+
+const defaultGenre = {
+  bg: "bg-light-sand",
+  icon: "tag-black.svg"
+};
+
+let genres = [];
+
+function pill(text, className, iconSrc) {
+  const pill = document.createElement("span");
+  pill.className = "pill " + className;
+
+  if (iconSrc) {
+    const icon = document.createElement("img");
+    icon.setAttribute("src", iconSrc);
+    icon.setAttribute("alt", text);
+    pill.appendChild(icon);
+  }
+
+  const span = document.createElement("span");
+  span.textContent = text;
+  pill.appendChild(span);
+  return pill;
+}
+
 function createMovie(movie) {
   const tr = document.createElement("tr");
   const td = document.createElement("td");
@@ -235,13 +272,52 @@ function createMovie(movie) {
   div.append(img, stack);
   td.appendChild(div);
 
-  tr.append(td);
+  // =============================================================
+  // Categories
+  const tdGenres = document.createElement("td");
+  const divGenre = document.createElement("div");
+  divGenre.className = "flex flex-wrap gap-10";
+
+  const ids = movie.genre_ids || [];
+  const moreGenre = ids.length > 2;
+  const visibleGenre = ids.slice(0, 2);
+  const remaining = ids.length - 2;
+
+  for (let i = 0; i < visibleGenre.length; i++) {
+    const id = visibleGenre[i];
+    const genre = genres.find((item) => item.id === id);
+    const style = genreStyle[id] || defaultGenre;
+    let label = "Genre " + id;
+
+    if (genre) {
+      label = genre.name;
+    }
+
+    const bgClass = style.bg || defaultGenre.bg;
+
+    divGenre.appendChild(
+      pill(label, bgClass, "../../assets/icons/" + style.icon)
+    );
+  }
+
+  if (moreGenre) {
+    if (remaining > 0) {
+      const morePill = pill("+" + remaining, defaultGenre.bg);
+      divGenre.appendChild(morePill);
+    }
+  }
+
+  tdGenres.appendChild(divGenre);
+  tr.append(td, tdGenres);
   return tr;
 }
 
 async function movie() {
-  const data = await nowPlaying();
-  movies = data.results;
+  const dataMovie = await nowPlaying();
+  const dataGenre = await genreList();
+
+  movies = dataMovie.results;
+  genres = dataGenre.genres;
 
   movieTable.replaceChildren();
 

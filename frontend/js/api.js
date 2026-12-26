@@ -26,3 +26,10 @@ function movieDetail(movieId) {
     options
   ).then((res) => res.json());
 }
+
+function genreList() {
+  return fetch(
+    "https://api.themoviedb.org/3/genre/movie/list?language=en",
+    options
+  ).then((res) => res.json());
+}
