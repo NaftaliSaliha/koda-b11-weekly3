@@ -231,6 +231,24 @@ function pill(text, className, iconSrc) {
   return pill;
 }
 
+function actionBtn(text, className, iconSrc) {
+  const btn = document.createElement("button");
+  btn.setAttribute("type", "button");
+  btn.className = "action-btn " + className;
+
+  if (iconSrc) {
+    const icon = document.createElement("img");
+    icon.setAttribute("src", iconSrc);
+    icon.setAttribute("alt", text);
+    btn.appendChild(icon);
+  }
+
+  const span = document.createElement("span");
+  span.textContent = text;
+  btn.appendChild(span);
+  return btn;
+}
+
 function createMovie(movie) {
   const tr = document.createElement("tr");
   const td = document.createElement("td");
@@ -323,7 +341,20 @@ function createMovie(movie) {
   defaultShowtime.append(pillShowtime);
   tdShowtime.append(defaultShowtime);
 
-  tr.append(td, tdGenres, tdShowtime);
+  // =============================================================
+  // Action Btn
+  const tdActions = document.createElement("td");
+  const actionsWrap = document.createElement("div");
+  actionsWrap.className = "flex flex-wrap gap-10";
+  actionsWrap.append(
+    actionBtn("View page", "schedules-clear-btn", "../../assets/icons/external-link.svg"),
+    actionBtn("Edit", "action-edit-btn", "../../assets/icons/pencil.svg"),
+    actionBtn("Hide", "action-edit-btn", "../../assets/icons/eye-slash.svg"),
+    actionBtn("Delete", "action-delete-btn", "../../assets/icons/trash-bin.svg")
+  );
+  tdActions.appendChild(actionsWrap);
+
+  tr.append(td, tdGenres, tdShowtime, tdActions);
   return tr;
 }
 
