@@ -368,3 +368,10 @@ footer > div:last-child {
   position: sticky;
   top: 24px;
 }
+
+.order-sidebar span:first-of-type {
+  width: fit-content;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
