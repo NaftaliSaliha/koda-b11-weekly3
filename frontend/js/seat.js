@@ -9,12 +9,35 @@ const span = document.querySelector(".order-sidebar > span:first-of-type");
 const promoForm = document.querySelector(".order-sidebar > form:first-of-type");
 const promoInput = document.querySelector('.order-sidebar input[name="promo"]');
 const promoBtns = document.querySelectorAll(".order-sidebar button.pill");
+const orderForm = document.querySelector('.order-sidebar form[action="payment.html"]');
+const showtimesNote = document.querySelector(".order-sidebar .showtimes-note");
 
 let total = 0;
 let price = 40000;
 const maxSeats = 8;
 const seatText = [];
 let promo = "";
+let lastDiscount = 0;
+
+const alertBox = document.createElement("div");
+alertBox.setAttribute("class", "toast-promo");
+
+const alertImg = document.createElement("img");
+alertImg.setAttribute("src", "../../assets/icons/check.svg");
+alertImg.setAttribute("alt", "check");
+
+const alertSpan = document.createElement("span");
+alertBox.appendChild(alertImg);
+alertBox.appendChild(alertSpan);
+
+const orderNotice = document.createElement("div");
+const sidebar = orderForm.parentNode;
+sidebar.appendChild(orderNotice);
+orderNotice.appendChild(orderForm);
+
+if (showtimesNote) {
+  sidebar.appendChild(showtimesNote);
+}
 
 function seatOrder(total, price, seatText) {
   const subtotal = price * total;
@@ -32,6 +55,7 @@ function seatOrder(total, price, seatText) {
     }
   }
 
+  lastDiscount = discount;
   const finalTotal = subtotal - discount;
 
   order.textContent = "Seats (" + total + " \u00D7 Rp 40.000)";
@@ -72,7 +96,7 @@ function seatOrder(total, price, seatText) {
 
 seats.forEach((seat) => {
   seat.addEventListener("click", function () {
-    const row = seat.closest(".seat-row").querySelector(".seat-row-label").textContent;
+    const row = seat.parentNode.querySelector(".seat-row-label").textContent;
     const label = row + seat.textContent;
 
     if (seat.getAttribute("class").includes("is-selected") === false) {
@@ -115,6 +139,16 @@ function applyPromo(code) {
 
   seatOrder(total, price, seatText);
 }
+
+promoForm.addEventListener("submit", function (e) {
+  e.preventDefault();
+  applyPromo(promoInput.value);
+
+  if (promo !== "") {
+    alertSpan.textContent = promo + " applied, saving Rp " + lastDiscount.toLocaleString("id-ID");
+    orderNotice.prepend(alertBox);
+  }
+});
 
 promoBtns.forEach((btn) => {
   btn.addEventListener("click", function () {

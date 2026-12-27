@@ -1034,6 +1034,26 @@ dialog{
   box-shadow: 0 8px 20px rgba(32, 40, 42, 0.22);
 }
 
+.toast-promo {
+  height: 46px;
+  border-radius: 14px;
+  border: none;
+  border-left: 4px solid rgba(61, 86, 70, 1);
+  color: rgba(44, 54, 57, 1);
+  background-color: rgba(210, 219, 210, 1);
+  display: flex;
+  font-size: 12px;
+  align-items: center;
+  gap: 10px;
+  padding-left: 10px;
+  margin-bottom: 10px;
+}
+
+.toast-promo img {
+  width: 15px;
+  height: 15px;
+}
+
 /* MOVIE DETAIL COMPONENTS */
 .back-link {
   display: inline-flex;
