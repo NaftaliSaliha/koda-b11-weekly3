@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>Payment Confirmed</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+
+<body>
+  <header>
+    <div class="container flex items-center">
+      <a href="../public/index.html" class="brand flex items-center">
+        <div class="logo">
+          <img src="../../assets/icons/film-black.svg" alt="film">
+        </div>
+        <span>CinePop</span>
+      </a>
+
+      <button>
+        <img src="../../assets/icons/menu.svg" alt="menu">
+      </button>
+
+      <div class="nav-menu hide">
+        <ul>
+          <li class="active-btn">
+            <a href="../public/index.html">
+              <img src="../../assets/icons/film-brown.svg" alt="film">
+              Now Showing
+            </a>
+          </li>
+          <li>
+            <a href="../public/all-movies.html">
+              <img src="../../assets/icons/search-brown.svg" alt="search">
+              Search movies
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <img src="../../assets/icons/tag-brown.svg" alt="my tickets">
+              My Tickets
+            </a>
+          </li>
+          <li class="user-menu">
+            <button type="button" class="user-pill">
+              <span class="user-avatar baloo2">B</span>
+              <span class="user-meta">
+                <strong class="user-name">Bruce</strong>
+                <span class="user-role uppercase">Customer</span>
+              </span>
+              <img src="../../assets/icons/arrow-down-brown.svg" alt="arrow-down" class="user-chevron">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mt-40 confirm-page">
+    <div class="confirm-hero flex flex-col items-center">
+      <div class="confirm-check-icon">
+        <img src="../../assets/icons/check-circle.svg" alt="check">
+      </div>
+      <h1 class="text-cream text-38">Payment confirmed!</h1>
+      <p class="text-sage-gray">
+        Booking CP-DNKMN9 is confirmed with Card. 2 seats at 12:30.
+      </p>
+    </div>
+
+    <article class="confirm-ticket">
+      <div class="confirm-ticket-top">
+        <div>
+          <h3 class="text-cream text-20">Avengers: Doomsday</h3>
+          <span class="text-sage-gray uppercase text-xs">Tue, 22 Dec &bull; 12:30</span>
+        </div>
+
+        <div class="pill bg-ivory">
+          <img src="../../assets/icons/check.svg" alt="confirm">
+          <span>Confirmed</span>
+        </div>
+      </div>
+
+      <div class="confirm-ticket-bottom">
+        <div class="flex flex-col">
+          <div class="confirm-label">
+            <img src="../../assets/icons/tag-black.svg" alt="booking code">
+            <span class="uppercase">Booking code</span>
+          </div>
+          <strong class="cascadia-mono text-charcoal confirm-code">CP-DNKMN9</strong>
+        </div>
+
+        <div class="confirm-grid">
+          <div class="flex flex-col">
+            <div class="confirm-label">
+              <img src="../../assets/icons/calendar-black.svg" alt="date">
+              <span class="uppercase">Date</span>
+            </div>
+            <strong class="text-charcoal space-grotesk">Tuesday, 22 December 2026</strong>
+          </div>
+
+          <div class="flex flex-col">
+            <div class="confirm-label">
+              <img src="../../assets/icons/clock-black.svg" alt="showtime">
+              <span class="uppercase">Showtime</span>
+            </div>
+            <strong class="text-charcoal space-grotesk">12:30</strong>
+          </div>
+
+          <div class="flex flex-col">
+            <div class="confirm-label">
+              <img src="../../assets/icons/television-black.svg" alt="studio">
+              <span class="uppercase">Studio</span>
+            </div>
+            <strong class="text-charcoal space-grotesk">Studio 2 - Velvet Room</strong>
+          </div>
+
+          <div class="flex flex-col">
+            <div class="confirm-label">
+              <img src="../../assets/icons/credit-card.svg" alt="total paid">
+              <span class="uppercase">Total paid</span>
+            </div>
+            <strong class="text-charcoal space-grotesk">Rp 72.000</strong>
+          </div>
+
+          <div class="flex flex-col">
+            <div class="confirm-label">
+              <img src="../../assets/icons/credit-card.svg" alt="payment method">
+              <span class="uppercase">Payment method</span>
+            </div>
+            <strong class="text-charcoal space-grotesk">Card</strong>
+          </div>
+        </div>
+
+        <div class="confirm-seats">
+          <div class="confirm-label">
+            <img src="../../assets/icons/grid-black.svg" alt="seats">
+            <span class="uppercase">Seats</span>
+          </div>
+          <div class="flex gap-10">
+            <span class="pill dark-green-pill">D4</span>
+            <span class="pill dark-green-pill">D5</span>
+          </div>
+        </div>
+
+        <div class="confirm-price-row">
+          <span class="text-slate text-xs">
+            2 seats &times; Rp 40.000 &bull; POPCORN10 - Rp 8.000
+          </span>
+          <strong class="text-charcoal text-20">Rp 72.000</strong>
+        </div>
+
+        <div class="confirm-barcode"></div>
+
+        <p class="text-slate text-xs confirm-ticket-note">
+          Show this code at the door and arrive 10 minutes before showtime.
+        </p>
+      </div>
+    </article>
+
+    <div class="confirm-actions flex items-center justify-center gap-12">
+      <a href="#" class="brown-btn px-20">
+        <img src="../../assets/icons/tag-black.svg" alt="my tickets">
+        My Tickets
+      </a>
+
+      <button type="button" class="sand-btn confirm-print-btn">
+        <img src="../../assets/icons/printer.svg" alt="print">
+        Print ticket
+      </button>
+
+      <a href="../public/all-movies.html" class="back-link text-cream space-grotesk">
+        <img src="../../assets/icons/arrow-left-brown.svg" alt="back">
+        Back to movies
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <div>
+        <a href="../public/index.html" class="brand flex items-center">
+          <div class="logo">
+            <img src="../../assets/icons/film-black.svg" alt="film">
+          </div>
+          <span class="baloo2">CinePop</span>
+        </a>
+        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
+          your pocket.</span>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Explore</h2>
+        <ul>
+          <li><a href="../public/index.html">Now Showing</a></li>
+          <li><a href="../public/all-movies.html">Browse all movies</a></li>
+          <li><a href="#">My Tickets</a></li>
+          <li><a href="#">Profile</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="uppercase text-beige text-xs">Box Office</h2>
+        <ul>
+          <li><a href="#">Admin panel</a></li>
+          <li><a href="../admin/showtimes.html">Schedules</a></li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
+    </div>
+  </footer>
+
+  <script src="../../js/script.js"></script>
+</body>
+
+</html>

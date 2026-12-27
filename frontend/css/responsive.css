@@ -28,7 +28,7 @@
     flex-wrap: nowrap;
   }
 
-  header > div > button:first-of-type {
+  header>div>button:first-of-type {
     display: block;
     border: none;
     background: none;
@@ -220,12 +220,12 @@
     grid-template-columns: 1fr;
   }
 
-  .admin-main > div:first-child {
+  .admin-main>div:first-child {
     flex-direction: column;
     align-items: stretch;
   }
 
-  .admin-main > div:first-child > button {
+  .admin-main>div:first-child>button {
     margin-top: 0px;
   }
 
@@ -234,7 +234,8 @@
     max-width: 560px;
   }
 
-  .showtime-grid, .studio-grid {
+  .showtime-grid,
+  .studio-grid {
     grid-template-columns: 1fr;
     gap: 12px;
   }
@@ -249,5 +250,20 @@
   .seat-page-layout {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  /* CONFIRM PAYMENT */
+  .confirm-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .confirm-ticket-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .confirm-price-row {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

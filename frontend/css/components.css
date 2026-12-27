@@ -1479,3 +1479,164 @@ dialog{
   border-radius: 14px;
   padding: 10px;
 }
+
+/* PAYMENT CONFIRM */
+.confirm-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.confirm-hero {
+  text-align: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.confirm-hero p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.confirm-check-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background-color: rgba(162, 123, 92, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.confirm-check-icon img {
+  width: 35px;
+  height: 35px;
+}
+
+.confirm-ticket {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(32, 40, 42, 0.26);
+}
+
+.confirm-ticket-top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 24px;
+  background-color: rgba(63, 78, 79, 1);
+}
+
+.confirm-ticket-top::before,
+.confirm-ticket-top::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background-color: rgba(44, 54, 57, 1);
+}
+
+.confirm-ticket-top::before {
+  left: -10px;
+}
+
+.confirm-ticket-top::after {
+  right: -10px;
+}
+
+.confirm-ticket-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  background-color: rgba(220, 215, 201, 1);
+  border-top: 2px dashed rgba(44, 54, 57, 0.35);
+}
+
+.confirm-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(78, 91, 91, 1);
+  margin-bottom: 4px;
+}
+
+.confirm-label img {
+  width: 10px;
+  height: 10px;
+}
+
+.confirm-code {
+  display: flex;
+  flex-direction: column;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.confirm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.confirm-seats {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.confirm-seats .pill {
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.confirm-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(44, 54, 57, 0.28);
+}
+
+.confirm-barcode {
+  width: 100%;
+  height: 42px;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(44, 54, 57, 1) 0,
+    rgba(44, 54, 57, 1) 2px,
+    rgba(44, 54, 57, 0) 2px,
+    rgba(44, 54, 57, 0) 4px,
+    rgba(44, 54, 57, 1) 4px,
+    rgba(44, 54, 57, 1) 8px,
+    rgba(44, 54, 57, 0) 8px,
+    rgba(44, 54, 57, 0) 10px,
+    rgba(44, 54, 57, 1) 10px,
+    rgba(44, 54, 57, 1) 12px,
+    rgba(44, 54, 57, 0) 12px,
+    rgba(44, 54, 57, 0) 16px
+  );
+  border-radius: 8px;
+  opacity: 82%;
+}
+
+.confirm-ticket-note {
+  margin: 0;
+  text-align: center;
+}
+
+.confirm-actions {
+  margin-top: 24px;
+}
