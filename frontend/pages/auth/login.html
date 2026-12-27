@@ -97,7 +97,12 @@
         <label for="email" class="text-charcoal font-semibold">Email address</label>
         <input type="email" name="email" id="email" placeholder="you@example.com">
         <label for="password" class="text-charcoal font-semibold">Password</label>
-        <input type="password" name="password" id="password" placeholder="Your password">
+        <div class="password-field">
+          <input type="password" name="password" id="password" placeholder="Your password">
+          <button type="button" class="toggle-password">
+            <img src="../../assets/icons/eye.svg" alt="toggle password">
+          </button>
+        </div>
         <button type="submit" class="brown-btn">Log in</button>
       </form>
       <span class="text-slate">New to CinePop?
@@ -139,6 +144,8 @@
       <span class="text-dark-gray">&copy; 2026 CinePop.</span>
     </div>
   </footer>
+
+  <script src="../../js/password.js"></script>
 </body>
 
 </html>

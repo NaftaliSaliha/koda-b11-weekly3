@@ -357,12 +357,6 @@ input {
   padding: 13px 15px;
 }
 
-input[type="password"]:not(input[name="confirm-password"]) {
-  background: url(../assets/icons/eye.svg) no-repeat;
-  background-position: right 15px center;
-  background-color: rgba(233, 229, 220, 1);
-}
-
 input[type="radio"] {
   width: 20px;
   height: 20px;
@@ -398,6 +392,28 @@ input[type="file"]::file-selector-button {
   border-radius: 999px;
   border: none;
   padding: 7px 12px;
+}
+
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-field input[type="password"],
+.password-field input[type="text"] {
+  width: 100%;
+  padding-right: 44px;
+  background-color: rgba(233, 229, 220, 1);
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
 }
 
 /* BOX */
