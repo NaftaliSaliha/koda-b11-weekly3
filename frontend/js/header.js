@@ -36,7 +36,7 @@ if (header.getAttribute("id") === "auth") {
   homeLink.prepend(arrowImg);
   btnContainer.append(homeLink);
   div.append(brandLink, btnContainer);
-} else if (header.getAttribute("id") === "admin") {
+} else if (header.getAttribute("id") === "admin" || header.getAttribute("id") === "user") {
   const btnMenu = document.createElement("button");
   const iconMenu = document.createElement("img");
   iconMenu.setAttribute("src", "../../assets/icons/menu.svg");
@@ -46,32 +46,72 @@ if (header.getAttribute("id") === "auth") {
 
   const divNav = document.createElement("div");
   divNav.setAttribute("class", "nav-menu hide");
-  
+
   const ulNav = document.createElement("ul");
-  
-  const navItems = [
-    {
-      href: "../public/index.html",
-      icon: "../../assets/icons/film-brown.svg",
-      alt: "film",
-      label: "Now Showing",
-      active: false,
-    },
-    {
-      href: "all-movies.html",
-      icon: "../../assets/icons/search-brown.svg",
-      alt: "search",
-      label: "Search movies",
-      active: false,
-    },
-    {
-      href: "#",
-      icon: "../../assets/icons/layout.svg",
-      alt: "log-in",
-      label: "Admin panel",
-      active: true,
-    },
-  ];
+
+  let navItems = [];
+  let avatarText = "";
+  let userNameText = "";
+  let userRoleText = "";
+  let roleClass = "";
+
+  if (header.getAttribute("id") === "admin") {
+    navItems = [
+      {
+        href: "../public/index.html",
+        icon: "../../assets/icons/film-brown.svg",
+        alt: "film",
+        label: "Now Showing",
+        active: false,
+      },
+      {
+        href: "all-movies.html",
+        icon: "../../assets/icons/search-brown.svg",
+        alt: "search",
+        label: "Search movies",
+        active: false,
+      },
+      {
+        href: "#",
+        icon: "../../assets/icons/layout.svg",
+        alt: "log-in",
+        label: "Admin panel",
+        active: true,
+      },
+    ];
+    avatarText = "A";
+    userNameText = "Administrator";
+    userRoleText = "ADMIN";
+    roleClass = "user-role cascadia-mono";
+  } else {
+    navItems = [
+      {
+        href: "../public/index.html",
+        icon: "../../assets/icons/film-brown.svg",
+        alt: "film",
+        label: "Now Showing",
+        active: true,
+      },
+      {
+        href: "all-movies.html",
+        icon: "../../assets/icons/search-brown.svg",
+        alt: "search",
+        label: "Search movies",
+        active: false,
+      },
+      {
+        href: "#",
+        icon: "../../assets/icons/tag-brown.svg",
+        alt: "log-in",
+        label: "My Tickets",
+        active: false,
+      },
+    ];
+    avatarText = "B";
+    userNameText = "Bruce";
+    userRoleText = "Customer";
+    roleClass = "user-role uppercase";
+  }
 
   navItems.forEach((item) => {
     const li = document.createElement("li");
@@ -100,18 +140,18 @@ if (header.getAttribute("id") === "auth") {
 
   const avatar = document.createElement("span");
   avatar.setAttribute("class", "user-avatar baloo2");
-  avatar.textContent = "A";
+  avatar.textContent = avatarText;
 
   const userInfo = document.createElement("span");
   userInfo.setAttribute("class", "user-meta");
 
   const userName = document.createElement("strong");
   userName.setAttribute("class", "user-name");
-  userName.textContent = "Administrator";
+  userName.textContent = userNameText;
 
   const userRole = document.createElement("span");
-  userRole.setAttribute("class", "user-role cascadia-mono");
-  userRole.textContent = "ADMIN";
+  userRole.setAttribute("class", roleClass);
+  userRole.textContent = userRoleText;
 
   userInfo.append(userName, userRole);
 

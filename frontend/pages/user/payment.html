@@ -23,52 +23,7 @@
 </head>
 
 <body>
-  <header>
-    <div class="container flex items-center">
-      <a href="../public/index.html" class="brand flex items-center">
-        <div class="logo">
-          <img src="../../assets/icons/film-black.svg" alt="film">
-        </div>
-        <span>CinePop</span>
-      </a>
-
-      <button>
-        <img src="../../assets/icons/menu.svg" alt="menu">
-      </button>
-
-      <div class="nav-menu hide">
-        <ul>
-          <li class="active-btn">
-            <a href="../public/index.html">
-              <img src="../../assets/icons/film-brown.svg" alt="film">
-              Now Showing
-            </a>
-          </li>
-          <li>
-            <a href="all-movies.html">
-              <img src="../../assets/icons/search-brown.svg" alt="search">
-              Search movies
-            </a>
-          </li>
-          <li>
-            <a href="#">
-              <img src="../../assets/icons/tag-brown.svg" alt="log-in">
-              My Tickets
-            </a>
-          </li>
-          <li class="user-menu">
-            <button type="button" class="user-pill">
-              <span class="user-avatar baloo2">B</span>
-              <span class="user-meta">
-                <strong class="user-name">Bruce</strong>
-                <span class="user-role uppercase">Customer</span>
-              </span>
-              <img src="../../assets/icons/arrow-down-brown.svg" alt="" class="user-chevron">
-            </button>
-          </li>
-        </ul>
-      </div>
-    </div>
+  <header id="user">
   </header>
 
   <main class="container mt-40 seat-page-layout">
@@ -122,7 +77,7 @@
         <span class="text-xs text-light-gray">Select how you want to pay for these seats.</span>
         <div class="radio-payment">
           <label for="card" class="flex items-center gap-10">
-            <input type="radio">
+            <input type="radio" name="payment-method">
             <div>
               <img src="../../assets/icons/grid-black.svg" alt="credit-card">
             </div>
@@ -132,7 +87,7 @@
             </div>
           </label>
           <label for="card" class="flex items-center gap-10">
-            <input type="radio">
+            <input type="radio" name="payment-method">
             <div>
               <img src="../../assets/icons/grid-black.svg" alt="credit-card">
             </div>
@@ -142,7 +97,7 @@
             </div>
           </label>
           <label for="card" class="flex items-center gap-10">
-            <input type="radio" >
+            <input type="radio" name="payment-method">
             <div>
               <img src="../../assets/icons/grid-black.svg" alt="credit-card">
             </div>
@@ -152,7 +107,7 @@
             </div>
           </label>
           <label for="card" class="flex items-center gap-10">
-            <input type="radio">
+            <input type="radio" name="payment-method">
             <div class="flex flex-col">
               <img src="../../assets/icons/grid-black.svg" alt="credit-card">
             </div>
@@ -253,6 +208,7 @@
     </div>
   </footer>
 
+  <script src="../../js/header.js"></script>
   <script src="../../js/script.js"></script>
 </body>
 
