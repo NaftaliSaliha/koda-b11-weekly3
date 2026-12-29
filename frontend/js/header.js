@@ -1,171 +1,225 @@
 const header = document.querySelector("header");
 
-const div = document.createElement("div");
-div.setAttribute("class", "container flex items-center");
+function createImg(src, alt, cls) {
+  const img = document.createElement("img");
+  img.setAttribute("src", src);
+  img.setAttribute("alt", alt);
+  if (cls !== "") {
+    img.setAttribute("class", cls);
+  }
+  return img;
+}
 
-const brandLink = document.createElement("a");
-brandLink.setAttribute("class", "brand flex items-center");
-brandLink.setAttribute("href", "../public/index.html");
+function brand(href) {
+  const link = document.createElement("a");
+  link.setAttribute("class", "brand flex items-center");
+  link.setAttribute("href", href);
 
-const logo = document.createElement("div");
-logo.setAttribute("class", "logo");
+  const logo = document.createElement("div");
+  logo.setAttribute("class", "logo");
+  logo.append(createImg("../../assets/icons/film-black.svg", "film", ""));
 
-const logoImg = document.createElement("img");
-logoImg.setAttribute("src", "../../assets/icons/film-black.svg");
-logoImg.setAttribute("alt", "film");
+  const span = document.createElement("span");
+  span.textContent = "CinePop";
 
-logo.append(logoImg);
+  link.append(logo, span);
+  return link;
+}
 
-const logoSpan = document.createElement("span");
-logoSpan.textContent = "CinePop";
+function navItem(item) {
+  const li = document.createElement("li");
+  if (item.className !== "") {
+    li.setAttribute("class", item.className);
+  }
 
-brandLink.append(logo, logoSpan);
+  const link = document.createElement("a");
+  link.setAttribute("href", item.href);
+  link.append(
+    createImg(item.icon, item.alt, ""),
+    document.createTextNode(" " + item.label)
+  );
 
-if (header.getAttribute("id") === "auth") {
-  const btnContainer = document.createElement("div");
-  btnContainer.setAttribute("class", "btn-black-transparant ml-auto");
+  li.append(link);
+  return li;
+}
+
+function userItem(userData) {
+  const li = document.createElement("li");
+  li.setAttribute("class", "user-menu");
+
+  const button = document.createElement("button");
+  button.setAttribute("type", "button");
+  button.setAttribute("class", "user-pill");
+
+  const avatar = document.createElement("span");
+  avatar.setAttribute("class", "user-avatar baloo2");
+  avatar.textContent = userData.avatar;
+
+  const info = document.createElement("span");
+  info.setAttribute("class", "user-meta");
+
+  const name = document.createElement("strong");
+  name.setAttribute("class", "user-name");
+  name.textContent = userData.name;
+
+  const role = document.createElement("span");
+  role.setAttribute("class", userData.roleClass);
+  role.textContent = userData.role;
+
+  info.append(name, role);
+
+  const arrow = createImg("../../assets/icons/arrow-down-brown.svg", "", "user-chevron");
+
+  button.append(avatar, info, arrow);
+  li.append(button);
+  return li;
+}
+
+function addAuth(box) {
+  box.append(brand("../public/index.html"));
+
+  const btnBox = document.createElement("div");
+  btnBox.setAttribute("class", "btn-black-transparant ml-auto");
 
   const homeLink = document.createElement("a");
   homeLink.setAttribute("href", "../public/index.html");
   homeLink.textContent = "Back to home";
-
-  const arrowImg = document.createElement("img");
-  arrowImg.setAttribute("src", "../../assets/icons/arrow-left-brown.svg");
-  arrowImg.setAttribute("alt", "arrow-left");
-
-  homeLink.prepend(arrowImg);
-  btnContainer.append(homeLink);
-  div.append(brandLink, btnContainer);
-} else if (header.getAttribute("id") === "admin" || header.getAttribute("id") === "user") {
-  const btnMenu = document.createElement("button");
-  const iconMenu = document.createElement("img");
-  iconMenu.setAttribute("src", "../../assets/icons/menu.svg");
-  iconMenu.setAttribute("alt", "menu");
-
-  btnMenu.append(iconMenu);
-
-  const divNav = document.createElement("div");
-  divNav.setAttribute("class", "nav-menu hide");
-
-  const ulNav = document.createElement("ul");
-
-  let navItems = [];
-  let avatarText = "";
-  let userNameText = "";
-  let userRoleText = "";
-  let roleClass = "";
-
-  if (header.getAttribute("id") === "admin") {
-    navItems = [
-      {
-        href: "../public/index.html",
-        icon: "../../assets/icons/film-brown.svg",
-        alt: "film",
-        label: "Now Showing",
-        active: false,
-      },
-      {
-        href: "all-movies.html",
-        icon: "../../assets/icons/search-brown.svg",
-        alt: "search",
-        label: "Search movies",
-        active: false,
-      },
-      {
-        href: "#",
-        icon: "../../assets/icons/layout.svg",
-        alt: "log-in",
-        label: "Admin panel",
-        active: true,
-      },
-    ];
-    avatarText = "A";
-    userNameText = "Administrator";
-    userRoleText = "ADMIN";
-    roleClass = "user-role cascadia-mono";
-  } else {
-    navItems = [
-      {
-        href: "../public/index.html",
-        icon: "../../assets/icons/film-brown.svg",
-        alt: "film",
-        label: "Now Showing",
-        active: true,
-      },
-      {
-        href: "all-movies.html",
-        icon: "../../assets/icons/search-brown.svg",
-        alt: "search",
-        label: "Search movies",
-        active: false,
-      },
-      {
-        href: "#",
-        icon: "../../assets/icons/tag-brown.svg",
-        alt: "log-in",
-        label: "My Tickets",
-        active: false,
-      },
-    ];
-    avatarText = "B";
-    userNameText = "Bruce";
-    userRoleText = "Customer";
-    roleClass = "user-role uppercase";
-  }
-
-  navItems.forEach((item) => {
-    const li = document.createElement("li");
-    if (item.active) {
-      li.setAttribute("class", "active-btn");
-    }
-
-    const link = document.createElement("a");
-    link.setAttribute("href", item.href);
-
-    const icon = document.createElement("img");
-    icon.setAttribute("src", item.icon);
-    icon.setAttribute("alt", item.alt);
-
-    link.append(icon, document.createTextNode(" " + item.label));
-    li.append(link);
-    ulNav.append(li);
-  });
-
-  const userLi = document.createElement("li");
-  userLi.setAttribute("class", "user-menu");
-
-  const userBtn = document.createElement("button");
-  userBtn.setAttribute("type", "button");
-  userBtn.setAttribute("class", "user-pill");
-
-  const avatar = document.createElement("span");
-  avatar.setAttribute("class", "user-avatar baloo2");
-  avatar.textContent = avatarText;
-
-  const userInfo = document.createElement("span");
-  userInfo.setAttribute("class", "user-meta");
-
-  const userName = document.createElement("strong");
-  userName.setAttribute("class", "user-name");
-  userName.textContent = userNameText;
-
-  const userRole = document.createElement("span");
-  userRole.setAttribute("class", roleClass);
-  userRole.textContent = userRoleText;
-
-  userInfo.append(userName, userRole);
-
-  const arrowDown = document.createElement("img");
-  arrowDown.setAttribute("src", "../../assets/icons/arrow-down-brown.svg");
-  arrowDown.setAttribute("alt", "");
-  arrowDown.setAttribute("class", "user-chevron");
-
-  userBtn.append(avatar, userInfo, arrowDown);
-  userLi.append(userBtn);
-  ulNav.append(userLi);
-
-  divNav.append(ulNav);
-  div.append(brandLink, btnMenu, divNav);
+  homeLink.prepend(createImg("../../assets/icons/arrow-left-brown.svg", "arrow-left", ""));
+  btnBox.append(homeLink);
+  box.append(btnBox);
 }
 
-header.append(div);
+function addMenu(box, roleName, isAllMovies) {
+  let brandHref = "../public/index.html";
+  let nowShowingClass = "";
+  let searchClass = "";
+  let adminClass = "";
+  let userData = {};
+
+  if (roleName === "public") {
+    brandHref = "index.html";
+    if (isAllMovies) {
+      searchClass = "active-btn";
+    } else {
+      nowShowingClass = "active-btn";
+    }
+  } else if (roleName === "user") {
+    nowShowingClass = "active-btn";
+    userData = {
+      avatar: "B",
+      name: "Bruce",
+      role: "Customer",
+      roleClass: "user-role uppercase"
+    };
+  } else if (roleName === "admin") {
+    adminClass = "active-btn";
+    userData = {
+      avatar: "A",
+      name: "Administrator",
+      role: "ADMIN",
+      roleClass: "user-role cascadia-mono"
+    };
+  }
+
+  box.append(brand(brandHref));
+
+  const toggleBtn = document.createElement("button");
+  toggleBtn.setAttribute("type", "button");
+  toggleBtn.append(createImg("../../assets/icons/menu.svg", "menu", ""));
+
+  const nav = document.createElement("nav");
+  nav.setAttribute("class", "nav-menu hide");
+
+  const list = document.createElement("ul");
+
+  if (roleName === "public") {
+    list.append(
+      navItem({
+        href: "index.html",
+        icon: "../../assets/icons/film-brown.svg",
+        alt: "film",
+        label: "Now Showing",
+        className: nowShowingClass
+      }),
+      navItem({
+        href: "all-movies.html",
+        icon: "../../assets/icons/search-brown.svg",
+        alt: "search",
+        label: "Search movies",
+        className: searchClass
+      }),
+      navItem({
+        href: "../auth/login.html",
+        icon: "../../assets/icons/sign-in.svg",
+        alt: "log-in",
+        label: "Log in",
+        className: ""
+      }),
+      navItem({
+        href: "../auth/register.html",
+        icon: "../../assets/icons/user-plus-black.svg",
+        alt: "sign-up",
+        label: "Sign up",
+        className: "brown-btn"
+      })
+    );
+  } else {
+    list.append(
+      navItem({
+        href: "../public/index.html",
+        icon: "../../assets/icons/film-brown.svg",
+        alt: "film",
+        label: "Now Showing",
+        className: nowShowingClass
+      }),
+      navItem({
+        href: "all-movies.html",
+        icon: "../../assets/icons/search-brown.svg",
+        alt: "search",
+        label: "Search movies",
+        className: ""
+      })
+    );
+
+    if (roleName === "admin") {
+      list.append(
+        navItem({
+          href: "#",
+          icon: "../../assets/icons/layout.svg",
+          alt: "log-in",
+          label: "Admin panel",
+          className: adminClass
+        })
+      );
+    } else {
+      list.append(
+        navItem({
+          href: "#",
+          icon: "../../assets/icons/tag-brown.svg",
+          alt: "log-in",
+          label: "My Tickets",
+          className: ""
+        })
+      );
+    }
+
+    list.append(userItem(userData));
+  }
+
+  nav.append(list);
+  box.append(toggleBtn, nav);
+}
+
+const container = document.createElement("div");
+container.setAttribute("class", "container flex items-center");
+
+if (header.getAttribute("id") === "auth") {
+  addAuth(container);
+} else if (header.getAttribute("id") === "admin" || header.getAttribute("id") === "user") {
+  addMenu(container, header.getAttribute("id"), false);
+} else if (header.getAttribute("id") === "public" || header.getAttribute("id") === "public all-movies") {
+  const isAllMovies = header.getAttribute("id") === "public all-movies";
+  addMenu(container, "public", isAllMovies);
+}
+
+header.replaceChildren(container);
