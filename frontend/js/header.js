@@ -1,3 +1,4 @@
+const body = document.querySelector("body");
 const header = document.querySelector("header");
 
 function createImg(src, alt, cls) {
@@ -219,12 +220,12 @@ function addMenu(box, roleName, isAllMovies) {
 const container = document.createElement("div");
 container.setAttribute("class", "container flex items-center");
 
-if (header.getAttribute("id") === "auth") {
+if (body.getAttribute("id") === "auth") {
   addAuth(container);
-} else if (header.getAttribute("id") === "admin" || header.getAttribute("id") === "user") {
-  addMenu(container, header.getAttribute("id"), false);
-} else if (header.getAttribute("id") === "public" || header.getAttribute("id") === "public all-movies") {
-  const isAllMovies = header.getAttribute("id") === "public all-movies";
+} else if (body.getAttribute("id") === "admin" || body.getAttribute("id") === "user") {
+  addMenu(container, body.getAttribute("id"), false);
+} else if (body.getAttribute("id") === "public" || body.getAttribute("id") === "public all-movies") {
+  const isAllMovies = body.getAttribute("id") === "public all-movies";
   addMenu(container, "public", isAllMovies);
 }
 

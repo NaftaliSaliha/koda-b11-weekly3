@@ -22,8 +22,8 @@
   <link rel="stylesheet" href="../../css/responsive.css">
 </head>
 
-<body>
-  <header id="admin">
+<body id="admin">
+  <header>
   </header>
 
   <main class="admin-shell">
@@ -142,38 +142,6 @@
   </main>
 
   <footer>
-    <div>
-      <div>
-        <a href="../public/index.html" class="brand flex items-center">
-          <div class="logo">
-            <img src="../../assets/icons/film-black.svg" alt="film">
-          </div>
-          <span class="baloo2">CinePop</span>
-        </a>
-        <span class="text-sage-gray">Pick tonight's movie, choose your seat, and walk in <br> with a ticket already in
-          your pocket.</span>
-      </div>
-      <div>
-        <h2 class="uppercase text-beige text-xs">Explore</h2>
-        <ul>
-          <li><a href="index.html">Now Showing</a></li>
-          <li><a href="../public/all-movies.html">Browse all movies</a></li>
-          <li><a href="#">Admin dashboard</a></li>
-          <li><a href="#">Bookings</a></li>
-          <li><a href="#">Profile</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="uppercase text-beige text-xs">Box Office</h2>
-        <ul>
-          <li><a href="#">Admin Panel</a></li>
-          <li><a href="showtimes.html">Schedules</a></li>
-        </ul>
-      </div>
-    </div>
-    <div>
-      <span class="text-dark-gray">&copy; 2026 CinePop.</span>
-    </div>
   </footer>
 
   <dialog id="add-movie" class="overlay-dialog w-880">
@@ -427,10 +395,11 @@
 
   <form action="add-movies.html" id="movie-suc"></form>
 
-  <script src="../../js/header.js"></script>
+  <script type="module" src="../../js/header.js"></script>
+  <script type="module" src="../../js/script.js"></script>
+  <script type="module" src="../../js/footer.js"></script>
   <script src="../../js/api.js"></script>
   <script src="../../js/movies.js"></script>
-  <script src="../../js/script.js"></script>
 </body>
 
 </html>
