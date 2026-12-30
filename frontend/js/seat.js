@@ -4,12 +4,11 @@ const order = document.querySelector(".order-breakdown > div > span:first-child"
 const pricePerSeat = document.querySelector(".order-breakdown > div > span:last-child");
 const discountText = document.querySelector(".order-breakdown > div:nth-child(2) > span:last-child");
 const sum = document.querySelector(".order-breakdown > div:last-child > strong:last-child");
-const orderBtn = document.querySelector('.order-sidebar form[action="payment.html"] button');
+const orderBtn = document.querySelector("#payBtn");
 const span = document.querySelector(".order-sidebar > span:first-of-type");
 const promoForm = document.querySelector(".order-sidebar > form:first-of-type");
 const promoInput = document.querySelector('.order-sidebar input[name="promo"]');
 const promoBtns = document.querySelectorAll(".order-sidebar button.pill");
-const orderForm = document.querySelector('.order-sidebar form[action="payment.html"]');
 const showtimesNote = document.querySelector(".order-sidebar .showtimes-note");
 
 let total = 0;
@@ -31,9 +30,9 @@ alertBox.appendChild(alertImg);
 alertBox.appendChild(alertSpan);
 
 const orderNotice = document.createElement("div");
-const sidebar = orderForm.parentNode;
+const sidebar = orderBtn.parentNode;
 sidebar.appendChild(orderNotice);
-orderNotice.appendChild(orderForm);
+orderNotice.appendChild(orderBtn);
 
 if (showtimesNote) {
   sidebar.appendChild(showtimesNote);
@@ -155,3 +154,27 @@ promoBtns.forEach((btn) => {
     applyPromo(btn.querySelector("span").textContent);
   });
 });
+
+// Payment
+const detail = JSON.parse(window.localStorage.getItem("detail")) || []
+
+orderBtn.addEventListener("click", function (event) {
+  event.preventDefault();
+
+  const subtotal = price * total;
+  const finalTotal = subtotal - lastDiscount;
+
+  const data = {
+    seats: [...seatText],
+    seatCount: total,
+    pricePerSeat: price,
+    subtotal: subtotal,
+    promo: promo,
+    discount: lastDiscount,
+    total: finalTotal
+  };
+
+  detail.push(data);
+  window.localStorage.setItem("detail", JSON.stringify(detail));
+  window.location.href = "./payment.html";
+})
