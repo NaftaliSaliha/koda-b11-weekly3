@@ -101,12 +101,8 @@ footer > div {
   border-bottom: 1px solid rgba(220, 215, 201, 0.16);
 }
 
-footer > div:first-child > div {
+footer > div:first-child > *{
   flex-grow: 1;
-}
-
-footer > div:first-child > div:first-child {
-  flex-grow: 2;
 }
 
 footer a {

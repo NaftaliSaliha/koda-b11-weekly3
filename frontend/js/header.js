@@ -28,16 +28,22 @@ function brand(href) {
 
 function navItem(item) {
   const li = document.createElement("li");
-  if (item.className !== "") {
-    li.setAttribute("class", item.className);
+  if (item.className) {
+    li.className = item.className;
   }
 
   const link = document.createElement("a");
-  link.setAttribute("href", item.href);
-  link.append(
-    createImg(item.icon, item.alt, ""),
-    document.createTextNode(" " + item.label)
-  );
+  link.href = item.href;
+
+  if (item.icon) {
+    const altText = item.alt;
+    link.append(
+      createImg(item.icon, altText, ""),
+      document.createTextNode(" " + item.label)
+    );
+  } else {
+    link.textContent = item.label;
+  }
 
   li.append(link);
   return li;
@@ -223,3 +229,5 @@ if (header.getAttribute("id") === "auth") {
 }
 
 header.replaceChildren(container);
+
+export { brand, navItem }

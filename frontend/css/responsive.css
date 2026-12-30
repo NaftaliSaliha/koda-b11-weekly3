@@ -77,6 +77,10 @@
     gap: 25px;
   }
 
+  footer>div:first-child>div:first-child>span {
+    width: 100%;
+  }
+
   /* HERO INDEX */
   .hero-section {
     flex-direction: column;
