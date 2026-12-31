@@ -76,9 +76,9 @@
         <h2>Choose a payment method</h2>
         <span class="text-xs text-light-gray">Select how you want to pay for these seats.</span>
         <div class="radio-payment">
-          <label class="flex items-center gap-10">
-            <input type="radio" name="payment-method">
-            <div class="bg-light-sand">
+          <label class="flex items-center gap-10 bg-beige">
+            <input type="radio" name="payment-method" checked>
+            <div class="bg-cream">
               <img src="../../assets/icons/credit-card-black.svg" alt="credit-card">
             </div>
             <div class="flex flex-col">
@@ -126,7 +126,7 @@
         <h3 class="text-charcoal">Your order</h3>
       </div>
 
-      <span class="text-slate text-xs">No seats picked yet</span>
+      <span class="text-slate text-xs" id="selected-seat">No seats picked yet</span>
 
       <div class="order-breakdown font-medium">
         <div class="flex justify-between text-xs text-charcoal">
@@ -139,11 +139,11 @@
         </div>
         <div class="flex justify-between order-total-row text-charcoal">
           <strong>Total</strong>
-          <strong class="text-20">Rp 0</strong>
+          <strong class="text-20" id="total">Rp 0</strong>
         </div>
       </div>
 
-      <button type="submit" class="brown-btn w-100" id="payBtn">
+      <button type="button" class="brown-btn w-100" id="pay-btn">
         <img src="../../assets/icons/credit-card-black.svg" alt="credit-card">
         <span>Confirm payment</span>
       </button>

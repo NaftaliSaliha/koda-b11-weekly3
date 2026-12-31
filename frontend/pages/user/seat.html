@@ -200,7 +200,7 @@
         <h3 class="text-charcoal">Your order</h3>
       </div>
 
-      <span class="text-slate text-xs">No seats picked yet</span>
+      <span class="text-slate text-xs" id="selected-seat">No seats picked yet</span>
 
       <div class="order-breakdown font-medium">
         <div class="flex justify-between text-xs text-charcoal">
@@ -213,7 +213,7 @@
         </div>
         <div class="flex justify-between order-total-row text-charcoal">
           <strong>Total</strong>
-          <strong class="text-20">Rp 0</strong>
+          <strong class="text-20" id="total">Rp 0</strong>
         </div>
       </div>
 
@@ -234,7 +234,7 @@
         </button>
       </div>
 
-      <button type="submit" class="brown-btn opacity-5 w-100" id="payBtn">
+      <button type="submit" class="brown-btn opacity-5 w-100" id="pay-btn">
         Select seats to continue
       </button>
 

@@ -86,18 +86,18 @@
 
           <div class="flex flex-col">
             <div class="confirm-label">
-              <img src="../../assets/icons/credit-card.svg" alt="total paid">
+              <img src="../../assets/icons/credit-card-black.svg" alt="total paid">
               <span class="uppercase">Total paid</span>
             </div>
-            <strong class="text-charcoal space-grotesk">Rp 72.000</strong>
+            <strong class="text-charcoal space-grotesk" id="total">Rp 72.000</strong>
           </div>
 
           <div class="flex flex-col">
             <div class="confirm-label">
-              <img src="../../assets/icons/credit-card.svg" alt="payment method">
+              <img src="../../assets/icons/credit-card-black.svg" alt="payment method">
               <span class="uppercase">Payment method</span>
             </div>
-            <strong class="text-charcoal space-grotesk">Card</strong>
+            <strong class="text-charcoal space-grotesk" id="pay-method">Card</strong>
           </div>
         </div>
 
@@ -107,8 +107,7 @@
             <span class="uppercase">Seats</span>
           </div>
           <div class="flex gap-10">
-            <span class="pill dark-green-pill">D4</span>
-            <span class="pill dark-green-pill">D5</span>
+            <span id="selected-seat" class="flex gap-10"></span>
           </div>
         </div>
 
@@ -149,6 +148,7 @@
   </footer>
 
   <script type="module" src="../../js/header.js"></script>
+  <script type="module" src="../../js/payment.js"></script>
   <script type="module" src="../../js/script.js"></script>
   <script type="module" src="../../js/footer.js"></script>
 </body>
