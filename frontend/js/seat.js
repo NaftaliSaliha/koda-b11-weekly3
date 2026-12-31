@@ -151,7 +151,7 @@ promoBtns.forEach((btn) => {
 });
 
 // Payment
-const bookingDetail = JSON.parse(window.localStorage.getItem("bookingDetail")) || []
+const ticketDetails = JSON.parse(window.localStorage.getItem("ticketDetails")) || []
 
 orderBtn.addEventListener("click", function (event) {
   event.preventDefault();
@@ -168,7 +168,7 @@ orderBtn.addEventListener("click", function (event) {
     total: finalTotal
   };
 
-  bookingDetail.push(data);
-  window.localStorage.setItem("bookingDetail", JSON.stringify(bookingDetail));
+  ticketDetails.push(data);
+  window.localStorage.setItem("ticketDetails", JSON.stringify(ticketDetails));
   window.location.href = "./payment.html";
 })

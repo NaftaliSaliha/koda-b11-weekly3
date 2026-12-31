@@ -1,7 +1,7 @@
 import { seatPill } from "./utils.js";
 
-const bookingDetail = JSON.parse(window.localStorage.getItem("bookingDetail")) || [];
-const data = bookingDetail[bookingDetail.length - 1]
+const ticketDetails = JSON.parse(window.localStorage.getItem("ticketDetails")) || [];
+const data = ticketDetails[ticketDetails.length - 1]
 
 const orderSidebar = document.querySelector(".order-sidebar");
 const seatSelected = document.querySelector("#selected-seat");
@@ -78,8 +78,8 @@ if (orderBtn) {
       data.payMethod = selectMethod.querySelector("div:last-of-type > strong").textContent;
     }
 
-    bookingDetail[bookingDetail.length - 1] = data;
-    window.localStorage.setItem("bookingDetail", JSON.stringify(bookingDetail));
+    ticketDetails[ticketDetails.length - 1] = data;
+    window.localStorage.setItem("ticketDetails", JSON.stringify(ticketDetails));
     window.location.href = "./payment-confirm.html";
   })
 } else {

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>My Tickets</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body id="user">
+  <header>
+  </header>
+
+  <main class="container mt-34 mb-24">
+    <div class="flex">
+      <div class="pill brown-pill uppercase">
+        <img src="../../assets/icons/tag-brown.svg" alt="movie finder">
+        <span>My tickets</span>
+      </div>
+    </div>
+
+    <div class="flex justify-between items-end section-header">
+      <div>
+        <h1 class="text-cream text-38 font-bold">My Tickets</h1>
+        <span class="text-sage-gray">Every booking you have made: view the ticket, print it, or cancel an upcoming
+          show.</span>
+        <span class="text-sage-gray block mt-5" id="all-tkt-dtl">4 bookings · 4 confirmed · 0 cancelled · Rp 362.000
+          spent</span>
+      </div>
+
+      <div class="btn-black-transparant clear-filters-btn self-start mt-10" id="tkt-sts-btn">
+        <button type="button" class="px-2.5">All</button>
+        <button type="button" class="px-2.5">Confirmed</button>
+        <button type="button" class="px-2.5">Cancelled</button>
+      </div>
+    </div>
+
+    <section class="grid grid-cols-3 gap-5">
+      <div class="confirm-ticket">
+        <div class="confirm-ticket-top">
+          <div>
+            <span class="text-sage-gray font-bold cascadia-mono">CP-DNKMN9</span>
+          </div>
+          <div class="pill bg-cream">
+            <img src="../../assets/icons/check.svg" alt="confirm">
+            <span>Confirmed</span>
+          </div>
+        </div>
+        <div class="confirm-ticket-bottom">
+          <div class="flex flex-col">
+            <h3 class="font-bold text-charcoal confirm-code">Avengers: Doomsday</h3>
+          </div>
+          <div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/calendar-black.svg" alt="date">
+                <span>Tue, 22 Dec 2026 · 12:30</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/television-black.svg" alt="studio">
+                <span>Studio 2 - Velvet Room</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/percent-black.svg" alt="total paid">
+                <span>Promo POPCORN10 · saved Rp 8.000</span>
+              </div>
+            </div>
+          </div>
+          <div class="confirm-seats">
+            <div class="flex gap-10">
+              <span id="selected-seat" class="flex gap-2">
+                <span class="pill dark-green-pill">D4</span>
+                <span class="pill dark-green-pill">D5</span>
+              </span>
+            </div>
+          </div>
+          <div class="confirm-price-row">
+            <div class="flex flex-col">
+              <span class="text-slate text-xs space-grotesk uppercase font-bold">Total paid</span>
+              <strong class="text-charcoal text-20">Rp 72.000</strong>
+            </div>
+            <button type="button" class="sand-btn confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/tag-black.svg" alt="tag">
+              View ticket
+            </button>
+            <button type="button" class="brown-btn px-5 text-cream confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/times-circle.svg" alt="tag">
+              Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="confirm-ticket">
+        <div class="confirm-ticket-top">
+          <div>
+            <span class="text-sage-gray font-bold cascadia-mono">CP-DNKMN9</span>
+          </div>
+          <div class="pill bg-cream">
+            <img src="../../assets/icons/check.svg" alt="confirm">
+            <span>Confirmed</span>
+          </div>
+        </div>
+        <div class="confirm-ticket-bottom">
+          <div class="flex flex-col">
+            <h3 class="font-bold text-charcoal confirm-code">Avengers: Doomsday</h3>
+          </div>
+          <div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/calendar-black.svg" alt="date">
+                <span>Tue, 22 Dec 2026 · 12:30</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/television-black.svg" alt="studio">
+                <span>Studio 2 - Velvet Room</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/percent-black.svg" alt="total paid">
+                <span>Promo POPCORN10 · saved Rp 8.000</span>
+              </div>
+            </div>
+          </div>
+          <div class="confirm-seats">
+            <div class="flex gap-10">
+              <span id="selected-seat" class="flex gap-2">
+                <span class="pill dark-green-pill">D4</span>
+                <span class="pill dark-green-pill">D5</span>
+              </span>
+            </div>
+          </div>
+          <div class="confirm-price-row">
+            <div class="flex flex-col">
+              <span class="text-slate text-xs space-grotesk uppercase font-bold">Total paid</span>
+              <strong class="text-charcoal text-20">Rp 72.000</strong>
+            </div>
+            <button type="button" class="sand-btn confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/tag-black.svg" alt="tag">
+              View ticket
+            </button>
+            <button type="button" class="brown-btn px-5 text-cream confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/times-circle.svg" alt="tag">
+              Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="confirm-ticket">
+        <div class="confirm-ticket-top">
+          <div>
+            <span class="text-sage-gray font-bold cascadia-mono">CP-DNKMN9</span>
+          </div>
+          <div class="pill bg-cream">
+            <img src="../../assets/icons/check.svg" alt="confirm">
+            <span>Confirmed</span>
+          </div>
+        </div>
+        <div class="confirm-ticket-bottom">
+          <div class="flex flex-col">
+            <h3 class="font-bold text-charcoal confirm-code">Avengers: Doomsday</h3>
+          </div>
+          <div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/calendar-black.svg" alt="date">
+                <span>Tue, 22 Dec 2026 · 12:30</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/television-black.svg" alt="studio">
+                <span>Studio 2 - Velvet Room</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/percent-black.svg" alt="total paid">
+                <span>Promo POPCORN10 · saved Rp 8.000</span>
+              </div>
+            </div>
+          </div>
+          <div class="confirm-seats">
+            <div class="flex gap-10">
+              <span id="selected-seat" class="flex gap-2">
+                <span class="pill dark-green-pill">D4</span>
+                <span class="pill dark-green-pill">D5</span>
+              </span>
+            </div>
+          </div>
+          <div class="confirm-price-row">
+            <div class="flex flex-col">
+              <span class="text-slate text-xs space-grotesk uppercase font-bold">Total paid</span>
+              <strong class="text-charcoal text-20">Rp 72.000</strong>
+            </div>
+            <button type="button" class="sand-btn confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/tag-black.svg" alt="tag">
+              View ticket
+            </button>
+            <button type="button" class="brown-btn px-5 text-cream confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/times-circle.svg" alt="tag">
+              Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="confirm-ticket">
+        <div class="confirm-ticket-top">
+          <div>
+            <span class="text-sage-gray font-bold cascadia-mono">CP-DNKMN9</span>
+          </div>
+          <div class="pill bg-cream">
+            <img src="../../assets/icons/check.svg" alt="confirm">
+            <span>Confirmed</span>
+          </div>
+        </div>
+        <div class="confirm-ticket-bottom">
+          <div class="flex flex-col">
+            <h3 class="font-bold text-charcoal confirm-code">Avengers: Doomsday</h3>
+          </div>
+          <div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/calendar-black.svg" alt="date">
+                <span>Tue, 22 Dec 2026 · 12:30</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/television-black.svg" alt="studio">
+                <span>Studio 2 - Velvet Room</span>
+              </div>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/percent-black.svg" alt="total paid">
+                <span>Promo POPCORN10 · saved Rp 8.000</span>
+              </div>
+            </div>
+          </div>
+          <div class="confirm-seats">
+            <div class="flex gap-10">
+              <span id="selected-seat" class="flex gap-2">
+                <span class="pill dark-green-pill">D4</span>
+                <span class="pill dark-green-pill">D5</span>
+              </span>
+            </div>
+          </div>
+          <div class="confirm-price-row">
+            <div class="flex flex-col">
+              <span class="text-slate text-xs space-grotesk uppercase font-bold">Total paid</span>
+              <strong class="text-charcoal text-20">Rp 72.000</strong>
+            </div>
+            <button type="button" class="sand-btn confirm-print-btn border border-stone-800 border-opacity-20 text-xs ml-32">
+              <img src="../../assets/icons/tag-black.svg" alt="tag">
+              View ticket
+            </button>
+            <button type="button" class="brown-btn px-5 text-cream confirm-print-btn border border-stone-800 border-opacity-20 text-xs">
+              <img src="../../assets/icons/times-circle.svg" alt="tag">
+              Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  </footer>
+
+  <script type="module" src="../../js/header.js"></script>
+  <script type="module" src="../../js/script.js"></script>
+  <script type="module" src="../../js/footer.js"></script>
+</body>
+
+</html>

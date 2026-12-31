@@ -149,7 +149,7 @@ function addMenu(box, roleName, isAllMovies) {
         className: nowShowingClass
       }),
       navItem({
-        href: "all-movies.html",
+        href: "../public/all-movies.html",
         icon: "../../assets/icons/search-brown.svg",
         alt: "search",
         label: "Search movies",
@@ -180,7 +180,7 @@ function addMenu(box, roleName, isAllMovies) {
         className: nowShowingClass
       }),
       navItem({
-        href: "all-movies.html",
+        href: "../public/all-movies.html",
         icon: "../../assets/icons/search-brown.svg",
         alt: "search",
         label: "Search movies",
