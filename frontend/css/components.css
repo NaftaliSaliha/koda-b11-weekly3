@@ -43,12 +43,9 @@
 
 .brown-btn,
 .sand-btn {
+  border: none;
   border-radius: 999px;
   box-shadow: 0 2px 6px rgba(32, 40, 42, 0.18);
-}
-
-#pay-conf-tkt .sand-btn {
-  border: none;
 }
 
 .brown-btn {
@@ -62,7 +59,6 @@
   padding: 12px 20px;
   align-self: flex-start;
   color: rgba(44, 54, 57, 1);
-  margin-left: 80px;
 }
 
 .brown-btn a,
