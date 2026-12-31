@@ -1,3 +1,5 @@
+import { seatPill } from "./utils.js";
+
 const seats = document.querySelectorAll(".seat-grid .seat-btn:not(.is-taken)");
 const selectedSeat = document.querySelector(".seat-map > p:last-child");
 const order = document.querySelector(".order-breakdown > div > span:first-child");
@@ -38,7 +40,7 @@ if (showtimesNote) {
   sidebar.appendChild(showtimesNote);
 }
 
-function seatOrder(total, price, seatText) {
+function seatOrder(total, price) {
   const subtotal = price * total;
   let discount = 0;
 
@@ -69,17 +71,10 @@ function seatOrder(total, price, seatText) {
   sum.textContent = "Rp " + finalTotal.toLocaleString("id-ID");
 
   const img = document.createElement("img");
-  img.setAttribute("src", "../../assets/icons/credit-card.svg");
+  img.setAttribute("src", "../../assets/icons/credit-card-black.svg");
 
   if (total !== 0) {
-    span.textContent = "";
-
-    seatText.forEach((e) => {
-      const span2 = document.createElement("span");
-      span2.textContent = e;
-      span2.setAttribute("class", "pill dark-green-pill");
-      span.appendChild(span2);
-    });
+    seatPill(span, seatText);
 
     orderBtn.classList.remove("opacity-5");
     orderBtn.textContent = "Continue to payment";
@@ -156,7 +151,7 @@ promoBtns.forEach((btn) => {
 });
 
 // Payment
-const detail = JSON.parse(window.localStorage.getItem("detail")) || []
+const bookingDetail = JSON.parse(window.localStorage.getItem("bookingDetail")) || []
 
 orderBtn.addEventListener("click", function (event) {
   event.preventDefault();
@@ -167,14 +162,13 @@ orderBtn.addEventListener("click", function (event) {
   const data = {
     seats: [...seatText],
     seatCount: total,
-    pricePerSeat: price,
     subtotal: subtotal,
     promo: promo,
     discount: lastDiscount,
     total: finalTotal
   };
 
-  detail.push(data);
-  window.localStorage.setItem("detail", JSON.stringify(detail));
+  bookingDetail.push(data);
+  window.localStorage.setItem("bookingDetail", JSON.stringify(bookingDetail));
   window.location.href = "./payment.html";
 })

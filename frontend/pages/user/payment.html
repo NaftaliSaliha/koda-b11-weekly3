@@ -47,7 +47,7 @@
               </div>
             </div>
 
-            <a href="detail1.html" class="pill bg-cream">
+            <a href="../public/detail1.html" class="pill bg-cream">
               <img src="../../assets/icons/arrow-left-black.svg" alt="back">
               <span>Movie</span>
             </a>
@@ -65,7 +65,7 @@
               <span>2h 32m</span>
             </span>
             <span class="studio-info">
-              <img src="../../assets/icons/credit-card.svg" alt="price">
+              <img src="../../assets/icons/credit-card-black.svg" alt="price">
               <span>Rp 40.000 / seat</span>
             </span>
           </div>
@@ -76,44 +76,44 @@
         <h2>Choose a payment method</h2>
         <span class="text-xs text-light-gray">Select how you want to pay for these seats.</span>
         <div class="radio-payment">
-          <label for="card" class="flex items-center gap-10">
+          <label class="flex items-center gap-10">
             <input type="radio" name="payment-method">
-            <div>
-              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            <div class="bg-light-sand">
+              <img src="../../assets/icons/credit-card-black.svg" alt="credit-card">
             </div>
             <div class="flex flex-col">
               <strong>Card</strong>
-              <span>Debit or credit card</span>
+              <span class="text-slate">Debit or credit card</span>
             </div>
           </label>
-          <label for="card" class="flex items-center gap-10">
+          <label class="flex items-center gap-10">
             <input type="radio" name="payment-method">
-            <div>
-              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            <div class="bg-light-sand">
+              <img src="../../assets/icons/dollar.svg" alt="dollar">
             </div>
             <div class="flex flex-col">
-              <strong>Card</strong>
-              <span>Debit or credit card</span>
+              <strong>Bank transfer</strong>
+              <span class="text-slate">Transfer from your bank app</span>
             </div>
           </label>
-          <label for="card" class="flex items-center gap-10">
+          <label class="flex items-center gap-10">
             <input type="radio" name="payment-method">
-            <div>
-              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            <div class="bg-light-sand">
+              <img src="../../assets/icons/grid-black.svg" alt="grid">
             </div>
             <div class="flex flex-col">
-              <strong>Card</strong>
-              <span>Debit or credit card</span>
+              <strong>QRIS</strong>
+              <span class="text-slate">Scan with any QRIS-enabled app</span>
             </div>
           </label>
-          <label for="card" class="flex items-center gap-10">
+          <label class="flex items-center gap-10">
             <input type="radio" name="payment-method">
-            <div class="flex flex-col">
-              <img src="../../assets/icons/grid-black.svg" alt="credit-card">
+            <div class="bg-light-sand">
+              <img src="../../assets/icons/phone.svg" alt="phone">
             </div>
             <div class="flex flex-col">
-              <strong>Card</strong>
-              <span>Debit or credit card</span>
+              <strong>E-wallet</strong>
+              <span class="text-slate">GoPay, OVO, DANA, or ShopeePay</span>
             </div>
           </label>
         </div>
@@ -143,29 +143,10 @@
         </div>
       </div>
 
-      <form class="flex gap-10 items-center">
-        <input type="text" name="promo" placeholder="Promo code" class="flex-1 rounded-999">
-        <button type="submit" class="brown-btn px-20 order-apply-btn">Apply</button>
-      </form>
-
-      <div class="flex items-center gap-10 flex-wrap">
-        <span class="text-slate text-xs">Try:</span>
-        <button type="button" class="pill bg-light-sand rounded-10 border-dashed-charcoal">
-          <img src="../../assets/icons/percent-black.svg" alt="promo">
-          <span>POPCORN10</span>
-        </button>
-        <button type="button" class="pill bg-light-sand rounded-10 border-dashed-charcoal">
-          <img src="../../assets/icons/tag-black.svg" alt="promo">
-          <span>HEMAT15</span>
-        </button>
-      </div>
-
-      <form action="payment-confirm.html">
-        <button type="submit" class="brown-btn w-100">
-          <img src="../../assets/icons/credit-card.svg" alt="credit-card">
-          <span>Confirm payment</span>
-        </button>
-      </form>
+      <button type="submit" class="brown-btn w-100" id="payBtn">
+        <img src="../../assets/icons/credit-card-black.svg" alt="credit-card">
+        <span>Confirm payment</span>
+      </button>
 
       <div class="showtimes-note">
         <img src="../../assets/icons/shield-black.svg" alt="payment">
@@ -179,6 +160,7 @@
 
   <script type="module" src="../../js/header.js"></script>
   <script type="module" src="../../js/script.js"></script>
+  <script type="module" src="../../js/payment.js"></script>
   <script type="module" src="../../js/footer.js"></script>
 </body>
 
