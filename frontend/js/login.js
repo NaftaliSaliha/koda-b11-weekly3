@@ -19,8 +19,9 @@ login.on("submit", function (event) {
   }
 
   const user = {
-    name: findUser.name,
+    fullName: findUser["full-name"],
     email: findUser.email,
+    role: findUser.role
   }
 
   window.localStorage.setItem("currentUser", JSON.stringify(user));

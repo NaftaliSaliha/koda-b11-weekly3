@@ -8,6 +8,7 @@ regis.on("submit", function (event) {
 
   const form = new URLSearchParams($(this).serialize());
   const data = Object.fromEntries(form.entries());
+  data.role = "customer";
 
   users.push(data);
   window.localStorage.setItem("users", JSON.stringify(users));

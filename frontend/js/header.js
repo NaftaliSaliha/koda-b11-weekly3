@@ -1,3 +1,4 @@
+const currentUser = JSON.parse(window.localStorage.getItem("currentUser")) || null;
 const body = document.querySelector("body");
 const header = document.querySelector("header");
 
@@ -113,9 +114,9 @@ function addMenu(box, roleName, isAllMovies) {
   } else if (roleName === "user") {
     nowShowingClass = "active-btn";
     userData = {
-      avatar: "B",
-      name: "Bruce",
-      role: "Customer",
+      avatar: currentUser.fullName.at(0),
+      name: currentUser.fullName,
+      role: currentUser.role,
       roleClass: "user-role uppercase"
     };
   } else if (roleName === "admin") {
@@ -222,6 +223,8 @@ container.setAttribute("class", "container flex items-center");
 
 if (body.getAttribute("id") === "auth") {
   addAuth(container);
+} else if (currentUser) {
+  addMenu(container, "user", false);
 } else if (body.getAttribute("id") === "admin" || body.getAttribute("id") === "user") {
   addMenu(container, body.getAttribute("id"), false);
 } else if (body.getAttribute("id") === "public" || body.getAttribute("id") === "public all-movies") {
