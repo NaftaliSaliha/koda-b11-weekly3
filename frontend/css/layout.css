@@ -235,10 +235,14 @@ footer > div:last-child {
 /* BROWSE ALL MOVIES */
 .browse-layout {
   display: grid;
-  grid-template-columns: 272px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   align-items: start;
   gap: 24px;
   margin-bottom: 120px;
+}
+
+.profile {
+  grid-template-columns: 320px minmax(0, 1fr);
 }
 
 .browse-results {

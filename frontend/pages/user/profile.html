@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login page for CinePop">
+  <title>My Tickets</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+
+  <!-- My Styling -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/utilities.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body id="user">
+  <header>
+  </header>
+
+  <main class="container mt-34 mb-24">
+    <div class="flex">
+      <div class="pill brown-pill uppercase">
+        <img src="../../assets/icons/user-cream.svg" alt="movie finder">
+        <span>My account</span>
+      </div>
+    </div>
+
+    <div class="flex justify-between items-end section-header">
+      <div>
+        <h1 class="text-cream text-38 font-bold">Your profile</h1>
+        <span class="text-sage-gray">Update your personal details, photo, email address, and password.</span>
+      </div>
+    </div>
+
+    <div class="browse-layout profile">
+      <aside class="filter-panel">
+        <div class="flex flex-col items-center gap-1.5 mb-5">
+          <div class="confirm-check-icon avatar-shadow">
+            <span>B</span>
+          </div>
+
+          <h2 class="font-bold text-2xl text-charcoal">Bruce</h2>
+          <span class="text-slate">bruce@cinepop.net</span>
+          <div class="pill brown-fill-pill self-center mt-4">
+            <img src="../../assets/icons/user.svg" alt="user">
+            <span>Customer</span>
+          </div>
+        </div>
+        <div class="border-t-2 border-dashed border-gray-800 border-opacity-20 pt-5">
+          <div class="flex gap-1.5 text-slate">
+            <img src="../../assets/icons/calendar-black.svg" alt="calendar" class="opacity-60 w-3 h-3">
+            <span class="uppercase text-xs">Member since</span>
+          </div>
+          <span class="font-semibold text-sm">Thu, 17 Dec 2026</span>
+        </div>
+      </aside>
+
+      <section class="seat-summary-card">
+        <form class="filter-panel mb-5">
+          <div class="flex gap-2 items-center">
+            <img src="../../assets/icons/user.svg" alt="user" class="w-5 h-5">
+            <h2 class="font-bold text-xl text-charcoal">Personal info</h2>
+          </div>
+          <span class="text-slate">Your name, phone number, and profile photo.</span>
+          <div class="bg-ivory border border-stone-600 border-opacity-30 flex rounded-2xl mt-4">
+            <div class="confirm-check-icon avatar-shadow-edit mx-4 my-auto">
+              <span>B</span>
+            </div>
+            <div class="flex flex-col gap-2 my-4">
+              <span class="font-semibold text-sm">Profile photo</span>
+              <span class="text-slate text-xs">PNG, JPEG, or WebP up to 5 MB. Your photo is cropped to a square.</span>
+              <div class="flex gap-2">
+                <button class="brown-btn py-2 px-3">
+                  <img src="../../assets/icons/upload.svg" alt="upload">
+                  <span class="text-xs">Upload photo</span>
+                </button>
+                <button class="sand-btn py-2 px-3">
+                  <img src="../../assets/icons/trash-bin-black.svg" alt="upload">
+                  <span class="text-xs">Remove photo</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2.5">
+            <label for="full-name">Full name</label>
+            <input type="full-name" name="full-name" id="full-name" value="Bruce" class="py-3 px-3.5">
+            <span class="text-slate font-xs">Between 2 and 60 characters.</span>
+
+            <label for="phone-number">Phone number<span class="text-slate">(optional)</span></label>
+            <input type="text" name="phone-number" id="phone-number" placeholder="e.g. +62 812-3456-7890"
+              class="py-3 px-3.5">
+            <span class="text-slate font-xs">Digits, spaces, + and - are allowed. Leave empty to remove it.</span>
+
+            <button class="brown-btn py-2 px-3 self-start mt-4">
+              <img src="../../assets/icons/save.svg" alt="save" class="w-4 h-4">
+              <span>Save personal info</span>
+            </button>
+          </div>
+        </form>
+
+        <form class="filter-panel mb-5">
+          <div class="flex gap-2 items-center">
+            <img src="../../assets/icons/envelope-brown.svg" alt="e-mail" class="w-5 h-5">
+            <h2 class="font-bold text-xl text-charcoal">Email address</h2>
+          </div>
+          <span class="text-slate">Change the email address you use to sign in.</span>
+          <div class="flex flex-col gap-2.5">
+            <label for="email">Current email</label>
+            <input type="email" name="email" id="email" value="bruce@cinepop.net" class="py-3 px-3.5 bg-light-sand" disabled>
+
+            <label for="email">New email address</label>
+            <input type="email" name="email" id="email" placeholder="you@example.com" class="py-3 px-3.5">
+            <span class="text-slate">You will use this email to log in from now on.</span>
+
+            <label for="password">Current password</label>
+            <div class="password-field">
+              <input type="password" name="password" id="password" placeholder="Your password" class="py-3 px-3.5">
+              <button type="button" class="toggle-password">
+                <img src="../../assets/icons/eye.svg" alt="toggle password">
+              </button>
+            </div>
+
+            <button class="brown-btn py-2 px-3 self-start mt-4">
+              <img src="../../assets/icons/envelope-black.svg" alt="save" class="w-4 h-4">
+              <span>Update email</span>
+            </button>
+          </div>
+        </form>
+
+        <form class="filter-panel">
+          <div class="flex gap-2 items-center">
+            <img src="../../assets/icons/lock.svg" alt="lock" class="w-5 h-5">
+            <h2 class="font-bold text-xl text-charcoal">Password</h2>
+          </div>
+          <span class="text-slate">Choose a new password for your account.</span>
+          <div class="flex flex-col gap-2.5">
+            <label for="current-password">Current password</label>
+            <input type="password" name="current-password" id="current-password" placeholder="Your current password" class="py-3 px-3.5">
+
+            <label for="new-password">New password</label>
+            <div class="password-field">
+              <input type="password" name="new-password" id="new-password" placeholder="At least 6 characters" class="py-3 px-3.5">
+              <button type="button" class="toggle-password">
+                <img src="../../assets/icons/eye.svg" alt="toggle password">
+              </button>
+            </div>
+
+            <label for="confirm-password">Confirm new password</label>
+            <div class="password-field">
+              <input type="password" name="confirm-password" id="confirm-password" placeholder="Repeat your new password" class="py-3 px-3.5">
+              <button type="button" class="toggle-password">
+                <img src="../../assets/icons/eye.svg" alt="toggle password">
+              </button>
+            </div>
+
+            <button class="brown-btn py-2 px-3 self-start mt-4">
+              <img src="../../assets/icons/film-black.svg" alt="save" class="w-4 h-4">
+              <span>Update password</span>
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+  </footer>
+
+  <script type="module" src="../../js/header.js"></script>
+  <script src="../../js/password.js"></script>
+  <script type="module" src="../../js/script.js"></script>
+  <script type="module" src="../../js/footer.js"></script>
+</body>
+
+</html>

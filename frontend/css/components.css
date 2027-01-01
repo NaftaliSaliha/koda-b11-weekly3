@@ -1692,3 +1692,11 @@ dialog{
 .user-dropdown-item:hover {
   background-color: rgba(220, 215, 201, 0.1);
 }
+
+.confirm-check-icon.avatar-shadow {
+  box-shadow: 0 0 0 4px rgba(233, 229, 220, 1);
+}
+
+.avatar-shadow-edit {
+  box-shadow: 0 0 0 3px rgba(220, 215, 201, 1);
+}
