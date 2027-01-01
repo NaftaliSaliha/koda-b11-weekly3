@@ -1652,3 +1652,43 @@ dialog{
 #tkt-sts-btn > button:nth-child(2) {
   border-inline: 1px solid rgba(220, 215, 201, 0.3);
 }
+
+.user-menu.is-open .user-chevron {
+  transform: rotate(180deg);
+}
+
+.user-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  min-width: 210px;
+  padding: 8px;
+  border-radius: 14px;
+  background-color: rgba(32, 40, 42, 1);
+  border: 1px solid rgba(220, 215, 201, 0.16);
+  box-shadow: 0 8px 20px rgba(32, 40, 42, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 50;
+}
+
+.user-dropdown.hide {
+  display: none;
+}
+
+.user-dropdown-item {
+  display: flex;
+  gap: 10px;
+  padding: 10px 14px;
+  color: rgba(220, 215, 201, 1);
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  border-radius: 10px;
+}
+
+.user-dropdown-item:hover {
+  background-color: rgba(220, 215, 201, 0.1);
+}

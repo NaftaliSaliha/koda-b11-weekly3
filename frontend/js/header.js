@@ -53,7 +53,7 @@ function navItem(item) {
 
 function userItem(userData) {
   const li = document.createElement("li");
-  li.setAttribute("class", "user-menu");
+  li.setAttribute("class", "user-menu relative");
 
   const button = document.createElement("button");
   button.setAttribute("type", "button");
@@ -77,9 +77,35 @@ function userItem(userData) {
   info.append(name, role);
 
   const arrow = createImg("../../assets/icons/arrow-down-brown.svg", "", "user-chevron");
-
   button.append(avatar, info, arrow);
-  li.append(button);
+
+  const dropdown = document.createElement("div");
+  dropdown.setAttribute("class", "user-dropdown hide");
+
+  const profileLink = document.createElement("a");
+  profileLink.setAttribute("href", "../user/profile.html");
+  profileLink.setAttribute("class", "user-dropdown-item");
+  profileLink.append(createImg("../../assets/icons/user-cream.svg", "profile", ""), document.createTextNode("Profile"));
+
+  const logoutBtn = document.createElement("button");
+  logoutBtn.setAttribute("type", "button");
+  logoutBtn.setAttribute("class", "user-dropdown-item user-logout-btn");
+  logoutBtn.append(createImg("../../assets/icons/log-out.svg", "log-out", ""), document.createTextNode("Log out"));
+
+  logoutBtn.addEventListener("click", function () {
+    window.localStorage.removeItem("currentUser");
+    window.location.href = "../public/index.html";
+  });
+
+  dropdown.append(profileLink, logoutBtn);
+
+  button.addEventListener("click", function () {
+    const open = !dropdown.classList.contains("hide");
+    dropdown.classList.toggle("hide", open);
+    li.classList.toggle("is-open", !open);
+  });
+
+  li.append(button, dropdown);
   return li;
 }
 
@@ -113,10 +139,19 @@ function addMenu(box, roleName, isAllMovies) {
     }
   } else if (roleName === "user") {
     nowShowingClass = "active-btn";
+
+    let fullName = "Bruce";
+    let role = "Customer";
+
+    if (currentUser) {
+      fullName = currentUser.fullName;
+      role = currentUser.role;
+    }
+
     userData = {
-      avatar: currentUser.fullName.at(0),
-      name: currentUser.fullName,
-      role: currentUser.role,
+      avatar: fullName.at(0).toUpperCase(),
+      name: fullName,
+      role: role,
       roleClass: "user-role uppercase"
     };
   } else if (roleName === "admin") {
