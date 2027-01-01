@@ -42,6 +42,11 @@
         <h1 class="text-cream text-38 font-bold">Your profile</h1>
         <span class="text-sage-gray">Update your personal details, photo, email address, and password.</span>
       </div>
+
+      <a href="../public/index.html" class="btn-black-transparant clear-filters-btn self-start mt-10">
+        <img src="../../assets/icons/arrow-left-brown.svg" alt="back">
+        Back to movies
+      </a>
     </div>
 
     <div class="browse-layout profile">
@@ -63,12 +68,12 @@
             <img src="../../assets/icons/calendar-black.svg" alt="calendar" class="opacity-60 w-3 h-3">
             <span class="uppercase text-xs">Member since</span>
           </div>
-          <span class="font-semibold text-sm">Thu, 17 Dec 2026</span>
+          <span class="font-semibold text-sm" id="start">Thu, 17 Dec 2026</span>
         </div>
       </aside>
 
       <section class="seat-summary-card">
-        <form class="filter-panel mb-5">
+        <form class="filter-panel mb-5" id="personal-form">
           <div class="flex gap-2 items-center">
             <img src="../../assets/icons/user.svg" alt="user" class="w-5 h-5">
             <h2 class="font-bold text-xl text-charcoal">Personal info</h2>
@@ -111,7 +116,7 @@
           </div>
         </form>
 
-        <form class="filter-panel mb-5">
+        <form class="filter-panel mb-5" id="email-form">
           <div class="flex gap-2 items-center">
             <img src="../../assets/icons/envelope-brown.svg" alt="e-mail" class="w-5 h-5">
             <h2 class="font-bold text-xl text-charcoal">Email address</h2>
@@ -119,10 +124,11 @@
           <span class="text-slate">Change the email address you use to sign in.</span>
           <div class="flex flex-col gap-2.5">
             <label for="email">Current email</label>
-            <input type="email" name="email" id="email" value="bruce@cinepop.net" class="py-3 px-3.5 bg-light-sand" disabled>
+            <input type="email" name="email" id="email" value="bruce@cinepop.net" class="py-3 px-3.5 bg-light-sand"
+              disabled>
 
-            <label for="email">New email address</label>
-            <input type="email" name="email" id="email" placeholder="you@example.com" class="py-3 px-3.5">
+            <label for="new-email">New email address</label>
+            <input type="email" name="new-email" id="new-email" placeholder="you@example.com" class="py-3 px-3.5">
             <span class="text-slate">You will use this email to log in from now on.</span>
 
             <label for="password">Current password</label>
@@ -140,7 +146,7 @@
           </div>
         </form>
 
-        <form class="filter-panel">
+        <form class="filter-panel" id="password-form">
           <div class="flex gap-2 items-center">
             <img src="../../assets/icons/lock.svg" alt="lock" class="w-5 h-5">
             <h2 class="font-bold text-xl text-charcoal">Password</h2>
@@ -148,11 +154,13 @@
           <span class="text-slate">Choose a new password for your account.</span>
           <div class="flex flex-col gap-2.5">
             <label for="current-password">Current password</label>
-            <input type="password" name="current-password" id="current-password" placeholder="Your current password" class="py-3 px-3.5">
+            <input type="password" name="current-password" id="current-password" placeholder="Your current password"
+              class="py-3 px-3.5">
 
             <label for="new-password">New password</label>
             <div class="password-field">
-              <input type="password" name="new-password" id="new-password" placeholder="At least 6 characters" class="py-3 px-3.5">
+              <input type="password" name="new-password" id="new-password" placeholder="At least 6 characters"
+                class="py-3 px-3.5">
               <button type="button" class="toggle-password">
                 <img src="../../assets/icons/eye.svg" alt="toggle password">
               </button>
@@ -160,7 +168,8 @@
 
             <label for="confirm-password">Confirm new password</label>
             <div class="password-field">
-              <input type="password" name="confirm-password" id="confirm-password" placeholder="Repeat your new password" class="py-3 px-3.5">
+              <input type="password" name="confirm-password" id="confirm-password"
+                placeholder="Repeat your new password" class="py-3 px-3.5">
               <button type="button" class="toggle-password">
                 <img src="../../assets/icons/eye.svg" alt="toggle password">
               </button>
@@ -180,6 +189,7 @@
   </footer>
 
   <script type="module" src="../../js/header.js"></script>
+  <script type="module" src="../../js/profile.js"></script>
   <script src="../../js/password.js"></script>
   <script type="module" src="../../js/script.js"></script>
   <script type="module" src="../../js/footer.js"></script>
