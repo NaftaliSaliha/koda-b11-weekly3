@@ -63,6 +63,22 @@ ticketDetails.forEach(e => {
   const total = $("<strong>").addClass("text-charcoal text-20").text("Rp " + Number(e.total).toLocaleString("id-ID"));
 
   const viewBtn = $("<button>").attr("type", "button").addClass("action-btn action-edit-btn py-3.5 px-5 text-xs ml-20");
+  const dialog = $("#view").get(0);
+  const close = $("#close");
+  const closeImg = $("#closeImg");
+
+  viewBtn.on("click", function () {
+    dialog.showModal();
+  })
+
+  close.on("click", function () {
+    dialog.close();
+  })
+
+  closeImg.on("click", function () {
+    dialog.close();
+  })
+
   const viewIcon = $("<img>").attr("src", "../../assets/icons/tag-black.svg");
   viewIcon.attr("alt", "tag")
   viewBtn.append(viewIcon, " View ticket");

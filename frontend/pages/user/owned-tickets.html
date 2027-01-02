@@ -87,7 +87,8 @@
               <span class="text-slate text-xs space-grotesk uppercase font-bold">Total paid</span>
               <strong class="text-charcoal text-20">Rp 72.000</strong>
             </div>
-            <button type="button" class="action-btn action-edit-btn py-3.5 px-5 text-xs ml-20">
+            <button type="button" class="action-btn action-edit-btn py-3.5 px-5 text-xs ml-20" commandfor="view"
+              command="show-modal">
               <img src="../../assets/icons/tag-black.svg" alt="tag">
               View ticket
             </button>
@@ -103,6 +104,106 @@
 
   <footer>
   </footer>
+
+  <dialog id="view" class="overlay-dialog">
+    <div class="showtime-modal-form">
+      <div class="flex justify-between items-center">
+        <h2 class="text-charcoal flex items-center">
+          <img src="../../assets/icons/tag-black.svg" alt="tag">
+          <span class="font-bold text-xl baloo2">Your ticket</span>
+        </h2>
+        <button type="submit" class="action-btn action-edit-btn showtime-close-btn" id="closeImg">
+          <img src="../../assets/icons/times.svg" alt="Close">
+        </button>
+      </div>
+
+      <div class="confirm-ticket mb-5">
+        <div class="confirm-ticket-top">
+          <div>
+            <h3 class="text-cream text-20 font-bold">Avengers: Doomsday</h3>
+            <span class="text-sage-gray uppercase text-xs">Tue, 22 Dec &bull; 12:30</span>
+          </div>
+          <div class="pill bg-ivory">
+            <img src="../../assets/icons/check.svg" alt="confirm">
+            <span>Confirmed</span>
+          </div>
+        </div>
+        <div class="confirm-ticket-bottom">
+          <div class="flex flex-col">
+            <div class="confirm-label">
+              <img src="../../assets/icons/tag-black.svg" alt="booking code">
+              <span class="uppercase">Booking code</span>
+            </div>
+            <strong class="cascadia-mono text-charcoal confirm-code">CP-DNKMN9</strong>
+          </div>
+          <div class="confirm-grid">
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/calendar-black.svg" alt="date">
+                <span class="uppercase">Date</span>
+              </div>
+              <strong class="text-charcoal space-grotesk">Tuesday, 22 December 2026</strong>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/clock-black.svg" alt="showtime">
+                <span class="uppercase">Showtime</span>
+              </div>
+              <strong class="text-charcoal space-grotesk">12:30</strong>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/television-black.svg" alt="studio">
+                <span class="uppercase">Studio</span>
+              </div>
+              <strong class="text-charcoal space-grotesk">Studio 2 - Velvet Room</strong>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/credit-card-black.svg" alt="total paid">
+                <span class="uppercase">Total paid</span>
+              </div>
+              <strong class="text-charcoal space-grotesk" id="total">Rp 72.000</strong>
+            </div>
+            <div class="flex flex-col">
+              <div class="confirm-label">
+                <img src="../../assets/icons/credit-card-black.svg" alt="payment method">
+                <span class="uppercase">Payment method</span>
+              </div>
+              <strong class="text-charcoal space-grotesk" id="pay-method">Card</strong>
+            </div>
+          </div>
+          <div class="confirm-seats">
+            <div class="confirm-label">
+              <img src="../../assets/icons/grid-black.svg" alt="seats">
+              <span class="uppercase">Seats</span>
+            </div>
+            <div class="flex gap-10">
+              <span id="selected-seat" class="flex gap-10"></span>
+            </div>
+          </div>
+          <div class="confirm-price-row">
+            <span class="text-slate text-xs">
+              2 seats &times; Rp 40.000 &bull; POPCORN10 - Rp 8.000
+            </span>
+            <strong class="text-charcoal text-20">Rp 72.000</strong>
+          </div>
+          <div class="confirm-barcode"></div>
+          <p class="text-slate text-xs confirm-ticket-note">
+            Show this code at the door and arrive 10 minutes before showtime.
+          </p>
+        </div>
+      </div>
+
+      <div class="showtime-modal-footer">
+        <button type="submit" class="action-btn action-edit-btn px-5" id="close">Close</button>
+        <button type="submit" class="brown-btn showtime-submit-btn bg-brown" form="movie-suc">
+          <img src="../../assets/icons/printer.svg" alt="print">
+          <span>Print ticket</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
 
   <script type="module" src="../../js/header.js"></script>
   <script type="module" src="../../js/script.js"></script>

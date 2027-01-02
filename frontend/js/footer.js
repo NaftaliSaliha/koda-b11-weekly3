@@ -63,11 +63,11 @@ if (footerId === "admin") {
 } else if (footerId === "user") {
   items.push(
     navItem({
-      href: "#",
+      href: "../user/owned-tickets.html",
       label: "My Tickets",
     }),
     navItem({
-      href: "#",
+      href: "../user/profile.html",
       label: "Profile",
     })
   );
